@@ -1,0 +1,57 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+          Unserial Token To Gross in case of Recipt                     
+                                                  Season :2020-21
+FROM DATE  :20/12/2018    TO DATE 20/01/2023  TIME :04:08
+DATE       :20/12/2022                                                                 Page No.:1
+==============================================================================================================================================
+ Sno.  CentreCode/Name            TruckNo         ChallanNo    TareDate  Time  Remarks
+==============================================================================================================================================
+    1          86 TIRMASAHUN      WB397563           860003  12/18/2021 3:32:  Token is Out of Sequence-Back -17 Token Receipt:10 - 10               
+    2          95 PAKARIYAR       JH12C9235          950011  12/18/2021 3:34:  Token is Out of Sequence-Back -16 Token Receipt:10 - 10               
+    3         196 SIKANDARPUR     UP83AT0525        1960012  12/18/2021 2:44:  Token is Out of Sequence-Back -23 Token Receipt:10 - 10               
+    4         168 SEEYAR          WB23B4887         1680017  12/18/2021 2:25:  Token is Out of Sequence-Back -13 Token Receipt:10 - 10               
+    5          18 RAMLACHHAN-A    BR29GA9822         180012  12/17/2021 8:59:  Token is Out of Sequence-Back -46 Token Receipt:10 - 10               
+    6         112 PAINA/MARKARA   UP62T4971         1120016  12/17/2021 11:34  Token is Out of Sequence-Back -11 Token Receipt:10 - 10               
+    7          18 RAMLACHHAN-A    UP52F3918          180016  12/20/2021 4:28:  Token is Out of Sequence-Back -19 Token Receipt:10 - 10               
+    8         178 PARASIYA MISKAR UP60T5095         1780015  12/22/2021 3:39:  Token is Out of Sequence-Advance 13 Token Receipt:10 - 10             
+    9         138 KARAUDI         TR1023            1380013  12/22/2021 4:02:  Token is Out of Sequence-Advance 15 Token Receipt:10 - 10             
+   10          28 BHALUANI        TR1016             280009  12/22/2021 3:20:  Token is Out of Sequence-Advance 13 Token Receipt:10 - 10             
+   11         168 SEEYAR          UP60J3909         1680029  12/22/2021 2:41:  Token is Out of Sequence-Back -13 Token Receipt:10 - 10               
+   12          14 RUDRAPUR        UP52F5699          140028  12/21/2021 4:06:  Token is Out of Sequence-Back -50 Token Receipt:10 - 10               
+   13         115 BANKATA         UP52F4184         1150022  12/21/2021 9:50:  Token is Out of Sequence-Back -16 Token Receipt:10 - 10               
+   14         265 BAITALPUR GATE  UP52F5451         2650022  12/22/2021 6:23:  Token is Out of Sequence-Advance 17 Token Receipt:10 - 10             
+   15          18 RAMLACHHAN-A    BR29GA9822         180020  12/21/2021 9:38:  Token is Out of Sequence-Back -12 Token Receipt:10 - 10               
+   16          85 BAJARAHA        BR11G0954          850039  12/22/2021 12:18  Token is Out of Sequence-Advance 19 Token Receipt:10 - 10             
+   17           4 RAMPUR BUZURG   TR1005              40029  12/22/2021 11:31  Token is Out of Sequence-Advance 18 Token Receipt:10 - 10             
+   18          91 SUTAWAR         UP54T4950          910036  12/22/2021 12:20  Token is Out of Sequence-Advance 20 Token Receipt:10 - 10             
+   19          88 LAR ROAD/PINDI  UP62T4971          880011  12/22/2021 12:45  Token is Out of Sequence-Advance 21 Token Receipt:10 - 10             
+   20          15 AKATAHA         UP64H1836          150027  12/24/2021 5:33:  Token is Out of Sequence-Advance 12 Token Receipt:10 - 10             
+   21          99 BASHGHATI       TR1003             990020  12/24/2021 3:07:  Token is Out of Sequence-Advance 17 Token Receipt:10 - 10             
+   22           6 SOHANPUR        TR1002              60037  12/24/2021 1:22:  Token is Out of Sequence-Back -25 Token Receipt:10 - 10               
+   23         171 BAITALPUR DAKSH UP53DT1424        1710035  12/24/2021 1:51:  Token is Out of Sequence-Advance 11 Token Receipt:10 - 10             
+   24         128 BAITALPUR GATE  UP60J4980         1280037  12/24/2021 4:03:  Token is Out of Sequence-Advance 19 Token Receipt:10 - 10             
+   25         265 BAITALPUR GATE  UP52F3315         2650025  12/24/2021 1:29:  Token is Out of Sequence-Advance 15 Token Receipt:10 - 10             
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+          Unserial Token To Gross in case of Recipt                     
+                                                  Season :2020-21
+FROM DATE  :20/12/2018    TO DATE 20/01/2023  TIME :04:08
+DATE       :20/12/2022                                                                 Page No.:2
+==============================================================================================================================================
+ Sno.  CentreCode/Name            TruckNo         ChallanNo    TareDate  Time  Remarks
+==============================================================================================================================================
+   26         196 SIKANDARPUR     UP83AT0525        1960022  12/24/2021 2:42:  Token is Out of Sequence-Advance 16 Token Receipt:10 - 10             
+   27         263 SUNDARPUR       JH02Q2279         2630020  12/24/2021 3:57:  Token is Out of Sequence-Advance 14 Token Receipt:10 - 10             
+   28         128 BAITALPUR GATE  UP60AT3459        1280036  12/24/2021 4:19:  Token is Out of Sequence-Advance 18 Token Receipt:10 - 10             
+   29         264 KANCHANPUR C    UP52F7105         2640001  12/24/2021 1:31:  Token is Out of Sequence-Advance 21 Token Receipt:10 - 10             
+   30         115 BANKATA         UP53BT4647        1150031  12/24/2021 11:46  Token is Out of Sequence-Back -11 Token Receipt:10 - 10               
+   31          14 RUDRAPUR        UP52F6593          140036  12/25/2021 1:12:  Token is Out of Sequence-Advance 28 Token Receipt:10 - 10             
+   32          44 RUCHAPAR        UP62T2465          440023  12/25/2021 12:58  Token is Out of Sequence-Advance 19 Token Receipt:10 - 10             
+   33          95 PAKARIYAR       BR01GB9750         950017  12/25/2021 12:59  Token is Out of Sequence-Advance 18 Token Receipt:10 - 10             
+   34         178 PARASIYA MISKAR UP60AT4895        1780019  12/25/2021 12:35  Token is Out of Sequence-Advance 21 Token Receipt:10 - 10             
+   35          86 TIRMASAHUN      WB15A4770          860013  12/25/2021 12:21  Token is Out of Sequence-Advance 17 Token Receipt:10 - 10             
+   36         253 KANKAPURA  B    UP64T6023         2530067  12/25/2021 12:01  Token is Out of Sequence-Advance 16 Token Receipt:10 - 10             

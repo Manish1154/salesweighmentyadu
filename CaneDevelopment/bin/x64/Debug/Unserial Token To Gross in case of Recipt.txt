@@ -1,0 +1,11 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+          Unserial Token To Gross in case of Recipt                     
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                 Page No.:1
+==============================================================================================================================================
+ Sno.  CentreCode/Name            TruckNo         ChallanNo    TareDate  Time  Remarks
+==============================================================================================================================================
+    1         401 MODEL CENTRE B  UP22T2860         4010001  02/03/2024 14:56  Token is Out of Sequence-Back -292 Token Receipt:10 - 10              

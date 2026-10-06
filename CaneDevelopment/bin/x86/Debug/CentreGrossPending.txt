@@ -1,0 +1,12 @@
+
+     Token issued but no gross weighment taken place  - Centre Cane
+
+From Date: 03/03/2020     TO Date: 03/03/2023     Time: 12:52          
+Run Date : 03-03-2023                                                       Page: 1
+------------------------------------------------------------------------------------------
+<-------- Token ---------                               Challan   Truck No.  Token
+Number    Date       Time  Centre Code and Name         Number    Truck No.  Clerk
+------------------------------------------------------------------------------------------
+       75 DD/02/YYYY 1129    171 BAITALPUR DAKSHANI      320142   TR1008     DKP       
+       76 DD/02/YYYY 1134    128 BAITALPUR GATE - A      230134   BR283182   SNY       
+       77 DD/02/YYYY 1234    128 BAITALPUR GATE - A      840054   BR25A4449  TY        

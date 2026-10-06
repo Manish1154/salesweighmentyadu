@@ -1,0 +1,13 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+                                      Truck Transit Report                   
+                                                  Season :2023-24
+FROM DATE  :31/10/2023    TO DATE 05/11/2023  TIME :02:28
+DATE       :05/11/2023                                                                      Page No.:1
+-------------------------------------------------------------------------------------------------------------------
+Sno.  CentreCode/CenterName        Challanno      TruckNo  ClerkCode   ClerkName          DeparturerDateTime     
+
+-------------------------------------------------------------------------------------------------------------------
+   1         401 MODEL CENTRE B      4010002    UP22T2860  114         DEEPAK KUMAR S/O D   05-11-2023 00:00
+

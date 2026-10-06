@@ -1,0 +1,47 @@
+G:\Weightment\Bajaj Smart Weight\CloseError\bin\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\CloseError\bin\Debug\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\CloseError\bin\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\CloseError\bin\Debug\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\CloseError\obj\Debug\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\bin\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\bin\Debug\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\obj\Debug\CloseError.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\obj\Debug\CloseError.exe
+G:\Weightment\Bajaj Smart Weight SQL\CloseError\obj\Debug\CloseError.pdb
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\bin\Debug\CloseError.exe
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\bin\Debug\CloseError.pdb
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\obj\Debug\CloseError.csproj.AssemblyReference.cache
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\obj\Debug\CloseError.exe
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\CloseError\obj\Debug\CloseError.pdb
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\bin\Debug\CloseError.exe
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\bin\Debug\CloseError.pdb
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\obj\Debug\CloseError.csprojAssemblyReference.cache
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\obj\Debug\CloseError.exe
+D:\SQLWeightment\16.23Oct2023 weight\CloseError\obj\Debug\CloseError.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\bin\Debug\CloseError.exe
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\bin\Debug\CloseError.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\obj\Debug\CloseError.csproj.AssemblyReference.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\obj\Debug\CloseError.exe
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\CloseError\obj\Debug\CloseError.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\bin\Debug\CloseError.exe
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\bin\Debug\CloseError.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.csproj.AssemblyReference.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.exe
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\bin\Debug\CloseError.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\bin\Debug\CloseError.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\CloseError\obj\Debug\CloseError.pdb

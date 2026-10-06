@@ -1,0 +1,11 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Actual Tare weight is More than Max. Tare weight in case of Recipt                     
+                                                  Season :2022-23
+FROM DATE  :24/10/2022    TO DATE 24/11/2023  TIME :05:46
+DATE       :24/10/2023                                                                      Page No.:1
+=====================================================================================================================
+Sno. CentreCode/Name                TruckNo.             Tare   Tare Date  Time  MaxTareWt.    Actual   Diff.in
+                                                         Slip                                Tare Wt.   TareWt. ====================================================================================================================
+    1     171  BAITALPUR DAKSH      BR283182            10011  23/10/2023 00:00       50.00     45.00     -5.00

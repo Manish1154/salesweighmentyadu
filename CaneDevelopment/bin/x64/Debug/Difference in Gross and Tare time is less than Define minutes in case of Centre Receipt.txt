@@ -1,0 +1,14 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+     Difference in Gross and Tare time is less than Define minutes in case of Centre Receipt                 
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+-------------------------------------------------------------------------------------------------------------------------------------------------
+  Sno. Truck Number C_Code/Name               Challan      Gross  Gross Date Time  Gross  Remarks 
+                                               Number       Slip                  Weight            
+-------------------------------------------------------------------------------------------------------------------------------------------------
+    1    UP20AT1605    501 MODEL CENTRE C     1502107      20284 28/02/2024 11:17  85.00  Mintues Diff:4 Min Gap Gross-Tare:10                                  
+    2    UP20AT3515     98 AT GATE               1002      20285 01/03/2024 16:10  85.00  Mintues Diff:1 Min Gap Gross-Tare:10                                  
+    3     UP22T2860    401 MODEL CENTRE B     4010001      20286 02/03/2024 14:53  25.00  Mintues Diff:3 Min Gap Gross-Tare:10                                  

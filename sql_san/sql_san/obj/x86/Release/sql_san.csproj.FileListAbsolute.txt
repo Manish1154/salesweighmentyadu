@@ -1,0 +1,35 @@
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.csprojResolveAssemblyReference.cache
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.helpdialog.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.SForm.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.san_grid.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.san_required.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.splace.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.information_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.Lbl_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.listboxhelp.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.sql_san.s_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.reportgrid.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.Resource.resources
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.csproj.GenerateResource.Cache
+D:\programms\pradeep\sql_san\bin\Release\sql_san.dll
+D:\programms\pradeep\sql_san\bin\Release\sql_san.pdb
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.dll
+D:\programms\pradeep\sql_san\obj\x86\Release\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\bin\Release\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\bin\Release\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.helpdialog.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.SForm.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.san_grid.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.san_required.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.splace.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.information_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.Lbl_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.listboxhelp.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.sql_san.s_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.reportgrid.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.Resource.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.csproj.GenerateResource.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Release\sql_san.pdb

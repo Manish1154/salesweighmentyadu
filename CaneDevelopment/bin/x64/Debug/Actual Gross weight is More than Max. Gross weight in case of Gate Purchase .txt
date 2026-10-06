@@ -1,0 +1,111 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Actual Gross weight is More than Max. Gross weight in case of Gate Purchase                     
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:10
+DATE       :31/01/2026                                                                      Page No.:1
+===============================================================================================================================================
+  Sno.       Date  MillPurchy  VillCode  GrowerCode/Name                IndentNo.  CentreName       ModeSupply     Remarks 
+                                             Father Name                                                                             
+===============================================================================================================================================
+    1  07/11/2023    1002775     10065    20501218 RANVEER SINGH    100143172829  MILL GATE        TRIPLLER-2     Gross Wt:120.9 Max Gross Wt:100         
+                                                    BHARAT SINGH   
+    2  07/11/2023    1003305     10200    28701557 VIPIN KUMAR      100883173211  MILL GATE        CART-18        Gross Wt:107.2 Max Gross Wt:100         
+                                                    JAYRAM SINGH   
+    3  08/11/2023    1004082     10027    20309015 SANTOSH          100573177788  MILL GATE        CART-18        Gross Wt:103.75 Max Gross Wt:100        
+                                                    GAJENDRA       
+    4  08/11/2023    1004240     10101    20714071 PRAVENDRA        100083176446  MILL GATE        TRIPLLER-2     Gross Wt:105.65 Max Gross Wt:100        
+                                                    CHIRANJI       
+    5  08/11/2023    1004505     10014    28710996 DAVENDRA SINGH   100153176118  MILL GATE        TRIPLLER-2     Gross Wt:103 Max Gross Wt:100           
+                                                    BABU SINGH     
+    6  08/11/2023    1004419     10060       12392 VIPIN            100003173457  MILL GATE        TRIPLLER-2     Gross Wt:104.1 Max Gross Wt:100         
+                                                    NIHAL          
+    7  08/11/2023    1004529     10028           9 NIRMLA           100813175521  MILL GATE        CART-18        Gross Wt:116.6 Max Gross Wt:100         
+                                                    SATYAVEER      
+    8  09/11/2023    1005201     10170    20707054 HARI SINGH       100663179092  MILL GATE        TRIPLLER-2     Gross Wt:147.85 Max Gross Wt:100        
+                                                    KHEM SINGH     
+    9  10/11/2023    1006836     10138           5 DEEPAK MAHESWAR  100103179812  MILL GATE        TRIPLLER-2     Gross Wt:103.95 Max Gross Wt:100        
+                                                    ANANDBARDHAN MA
+   10  11/11/2023    1007303     10002    20710241 MANGLESH         100943178484  MILL GATE        CART-18        Gross Wt:114.55 Max Gross Wt:100        
+                                                    HERGULAL       
+   11  11/11/2023    1007629     10014    20601361 BHDEV SINGH      101573171448  MILL GATE        TRIPLLER-2     Gross Wt:100.55 Max Gross Wt:100        
+                                                    MUNNA SINGH    
+   12  11/11/2023    1007691     10070    20310147 AJAV SINGH       101873170971  MILL GATE        CART-18        Gross Wt:100.15 Max Gross Wt:100        
+                                                    RAM KUMAR SINGH
+   13  11/11/2023    1007819     10197          28 SHAHANAWAZ       101463176501  MILL GATE        TRIPLLER-2     Gross Wt:149 Max Gross Wt:100           
+                                                    MUNIR AHAMAD   
+   14  11/11/2023    1008049     10065    20501010 DILAVAR SINGH    101933170918  MILL GATE        TRIPLLER-2     Gross Wt:107.65 Max Gross Wt:100        
+                                                    RAJPAL SINGH   
+   15  11/11/2023    1008417     10045    20701063 NARENDRA KUMAR   101643172887  MILL GATE        TRIPLLER-2     Gross Wt:103.55 Max Gross Wt:100        
+                                                    BHOOP SINGH    
+   16  12/11/2023    1008654     10077       17184 JAGPAL SINGH     101523176205  MILL GATE        CART-18        Gross Wt:124.7 Max Gross Wt:100         
+                                                    GOVINAD SINGH  
+   17  12/11/2023    1008759     10003           1 RAMOTAR SINGH    101653173465  MILL GATE        TRIPLLER-2     Gross Wt:111 Max Gross Wt:100           
+                                                    RAJPAL SINGH   
+   18  12/11/2023    1009531     10065    28708339 ASHA RANI        101143172987  MILL GATE        TRIPLLER-2     Gross Wt:107.5 Max Gross Wt:100         
+                                                    RAJENDRA SINGH 
+   19  12/11/2023    1009621     10169        5121 JAYKESH          101503175059  MILL GATE        CART-18        Gross Wt:117.8 Max Gross Wt:100         
+                                                    LEKHA          
+   20  13/11/2023    1009733     10224    20711183 VIJAYLAXMI       101793175229  MILL GATE        CART-18        Gross Wt:100.3 Max Gross Wt:100         
+                                                    MAHENDRAPAL SIN
+   21  14/11/2023    1010595     10122          76 SANJU SHARMA     100013174316  MILL GATE        TRIPLLER-2     Gross Wt:100.8 Max Gross Wt:100         
+                                                    PAWAN SHARMA   
+   22  14/11/2023    1011043     10173       91834 RAKESH           100283171158  MILL GATE        CART-18        Gross Wt:168 Max Gross Wt:100           
+                                                    MUNNU          
+   23  14/11/2023    1011194     10231    20903145 RAJENDRA SINGH   100443170623  MILL GATE        CART-18        Gross Wt:107.4 Max Gross Wt:100         
+                                                    GAJPAT         
+   24  14/11/2023    1011414     10205    21902107 CHARAN SINGH     102163170942  MILL GATE        TRIPLLER-2     Gross Wt:115.2 Max Gross Wt:100         
+                                                    YADRAM SINGH   
+   25  15/11/2023    1011637     10067       14751 CHANDER PAL SIN  100853170196  MILL GATE        CART-18        Gross Wt:102.9 Max Gross Wt:100         
+                                                    JALAM SINGH    
+   26  15/11/2023    1012002     10155       16580 SAMAR SINGH      101823178920  MILL GATE        TRIPLLER-2     Gross Wt:103.3 Max Gross Wt:100         
+                                                    PARVEEN SINGH  
+
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Actual Gross weight is More than Max. Gross weight in case of Gate Purchase                     
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:10
+DATE       :31/01/2026                                                                      Page No.:2
+===============================================================================================================================================
+  Sno.       Date  MillPurchy  VillCode  GrowerCode/Name                IndentNo.  CentreName       ModeSupply     Remarks 
+                                             Father Name                                                                             
+===============================================================================================================================================
+   27  15/11/2023    1012362     10177    20004802 VIJAY PAL SINGH  101883178062  MILL GATE        TRIPLLER-2     Gross Wt:134.55 Max Gross Wt:100        
+                                                    BUDDHU SINGH   
+   28  15/11/2023    1012469     10054       11929 SURASH SINGH     101963179150  MILL GATE        CART-18        Gross Wt:117.3 Max Gross Wt:100         
+                                                    CHHTER SINGH   
+   29  16/11/2023    1013335     10199    20801068 NAUBAT SINGH     101813179605  MILL GATE        CART-18        Gross Wt:116.05 Max Gross Wt:100        
+                                                    HARVANSH SINGH 
+   30  16/11/2023    1013431     10173       99964 REETAL MALIK     102583170326  MILL GATE        TRIPLLER-2     Gross Wt:116.35 Max Gross Wt:100        
+                                                    SUMIT KUMAR    
+   31  16/11/2023    1013491     10231    20803082 SHER SINGH       100293173265  MILL GATE        CART-18        Gross Wt:100.3 Max Gross Wt:100         
+                                                    MOOL CHAND     
+   32  16/11/2023    1013531     10199    20801190 BABURAM SHARMA   100883175350  MILL GATE        CART-18        Gross Wt:101.95 Max Gross Wt:100        
+                                                    FAKIR CHAND SHA
+   33  17/11/2023    1014858     10027    20309076 GAJENDRA         100373177983  MILL GATE        CART-18        Gross Wt:162.75 Max Gross Wt:100        
+                                                    MAHAAVEER      
+   34  17/11/2023    1014844     10229    20207075 DAYARAM SINGH    101803179637  MILL GATE        TRIPLLER-2     Gross Wt:113 Max Gross Wt:100           
+                                                    LAKHAN SINGH   
+   35  17/11/2023    1014846     10065    20501212 ANARO DEVI       100243177131  MILL GATE        TRIPLLER-2     Gross Wt:105 Max Gross Wt:100           
+                                                    MOOLCHAND      
+   36  18/11/2023    1014901     10012    20908031 SHYAM KALI       102153171946  AT GATE          TRIPLLER-2     Gross Wt:109.95 Max Gross Wt:100        
+                                                    RAMPAL         
+   37  18/11/2023    1015221     10130    20102175 JAYPAL SINGH     100723175794  MILL GATE        CART-18        Gross Wt:113.15 Max Gross Wt:100        
+                                                    RAMCHANDER SING
+   38  18/11/2023    1015223     10094    28704465 NAJIM KHAN       100433176439  MILL GATE        TRIPLLER-2     Gross Wt:104.4 Max Gross Wt:100         
+                                                    AMIR ALAM      
+   39  18/11/2023    1015365     10064    28712262 KAMLASH SINGH    100233179583  MILL GATE        TRIPLLER-2     Gross Wt:101.65 Max Gross Wt:100        
+                                                    NARENDRA PAL SI
+   40  19/11/2023    1015490     10170          50 RAHUL KUMAR      102803177218  MILL GATE        TRIPLLER-2     Gross Wt:118.4 Max Gross Wt:100         
+                                                    DAYARAM SINGH  
+   41  19/11/2023    1015775     10064    28709373 URMILA DEVI      100103177111  MILL GATE        TRIPLLER-2     Gross Wt:122.1 Max Gross Wt:100         
+                                                    LAL BAHADUR    
+   42  19/11/2023    1016076     10085    28708874 ANKIT KUMAR      102513176876  MILL GATE        TRIPLLER-2     Gross Wt:104.75 Max Gross Wt:100        
+                                                    BRAJ PAL SINGH 
+   43  19/11/2023    1016327     10067       44123 TEJPAL           100603178140  MILL GATE        TRIPLLER-2     Gross Wt:109.05 Max Gross Wt:100        
+                                                    KLHAMANI       
+   44  20/11/2023    1017146     10064    20504117 YOGENDRA         102023176706  MILL GATE        TRIPLLER-2     Gross Wt:103.05 Max Gross Wt:100        
+                                                    NAUBAHAR       

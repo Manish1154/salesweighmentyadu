@@ -1,0 +1,17 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Difference in Gross and Tare time is More than X Hours in case of Gate Purchase                     
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+=======================================================================================================================================================
+Sno. VillCode  GrowerCode/Name             Indent No.      Gross   GrossDate  Time       Gross         Tare     Remarks      
+                     FATHERNAME                             Slip                        Weight         Slip                  
+=======================================================================================================================================================
+    1 10141   5532   SANJEEV KUMAR       101503172629     301077  10/11/2023 18:47       60.30      1009098     Mintues Diff:2713 Max Gap Gross-Tare:1500         
+
+                     BALVEER SINGH  
+    2 10028  20721   MAHIPAL SINGH       101023175371     206548  11/11/2023 17:08       66.65      1009240     Mintues Diff:1540 Max Gap Gross-Tare:1500         
+
+                     BALVANT SINGH  

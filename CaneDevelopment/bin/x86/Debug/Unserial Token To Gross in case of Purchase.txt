@@ -1,0 +1,25 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+          Unserial Token To Gross in case of Purchase                     
+                                                  Season :2020-21
+FROM DATE  :20/12/2011    TO DATE 20/01/2023  TIME :04:07
+DATE       :20/12/2022                                                                 Page No.:1
+==============================================================================================================================================================
+Sno.   VillCode Growcode/Name                      TokenNo.   TokenDate  Time  ModeCode/Name            IndentNo  Remarks
+                   FatherName                                                                                          
+==============================================================================================================================================================
+    1      4018      440 KUSHUM DEVI                    959  12/20/2021 9:26:         1 CART             7100232  Token is Out of Sequence-Advance 23 Token Purchase:10 - 200           
+                         BYASH CHOUDHARY
+    2       129      440 RAMBILASH                   103210  12/21/2021 6:23:         2 TROLLEY-40  100169364232  Token is Out of Sequence-Advance 162 Token Purchase:10 - 200          
+                         AMARJIT        
+    3        19       52 PARSHURAM                     1044  12/21/2021 2:39:         1 CART        100159366365  Token is Out of Sequence-Advance 14 Token Purchase:10 - 200           
+                         RAMANAD        
+    4      4050     4127 KALINDI DEVI                103052  12/20/2021 6:33:         4 TROLLEY-60       8103183  Token is Out of Sequence-Back -203 Token Purchase:10 - 200            
+                         DINA NATH YADAV
+    5      4053       23 SARAL BHAGAT                103352  12/21/2021 7:27:         4 TROLLEY-60       8102547  Token is Out of Sequence-Advance 193 Token Purchase:10 - 200          
+                         RAMPUJAN       
+    6      4050     4128 VIDYAVATI DEVI              103043  12/20/2021 6:17:         4 TROLLEY-60       8103185  Token is Out of Sequence-Back -212 Token Purchase:10 - 200            
+                         RAJNATH YADAV  
+    7        73      104 RAMNARESH                   103032  12/20/2021 5:05:         2 TROLLEY-40  100099365651  Token is Out of Sequence-Advance 16 Token Purchase:10 - 200           
+                         RAMKISHUN      

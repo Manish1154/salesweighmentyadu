@@ -1,0 +1,12 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+       Difference in Gross and Tare time is Less than X Minut in case of Gate Purchase                    
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+=========================================================================================================================================================
+Sno. VillCode  GrCode/Name               Indent No.      Gross  GrossDate  Time   Gross        Tare  Remark
+                                                          Slip                   Weight        Slip        
+                                                                                                           =========================================================================================================================================================
+    1   10002       1 BABU RAM              1218514     214298  28/02/2024 15:58  78.00     1017306  Mintues Diff:1 Min Gap Gross-Tare:1               

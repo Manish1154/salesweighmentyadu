@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9b1cdb6a3f1d44b098cdf0d8e47badc5" Name="Diagram1" ZoomLevel="15">
+        <EntityTypeShape EntityType="VibrantLib.actiongroup" Width="1.5" PointX="3.75" PointY="29.625" />
+        <EntityTypeShape EntityType="VibrantLib.activity" Width="1.5" PointX="0.75" PointY="10.25" />
+        <EntityTypeShape EntityType="VibrantLib.activity_type" Width="1.5" PointX="1.5" PointY="5.375" />
+        <EntityTypeShape EntityType="VibrantLib.Bank" Width="1.5" PointX="13.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.BANK_FORMAT" Width="1.5" PointX="2.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.Boolean_Parameter" Width="1.5" PointX="11" PointY="9" />
+        <EntityTypeShape EntityType="VibrantLib.BorderRate" Width="1.5" PointX="14" PointY="23.5" />
+        <EntityTypeShape EntityType="VibrantLib.BorderTree" Width="1.5" PointX="10.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.CalSetting" Width="1.5" PointX="13" PointY="1" />
+        <EntityTypeShape EntityType="VibrantLib.CalSettingC" Width="1.5" PointX="10.75" PointY="1.125" />
+        <EntityTypeShape EntityType="VibrantLib.cardnumber" Width="1.5" PointX="13.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.CashAdvancePayment" Width="1.5" PointX="15.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.CashPaymentOpen" Width="1.5" PointX="15.75" PointY="6.75" />
+        <EntityTypeShape EntityType="VibrantLib.CDF_Req" Width="1.5" PointX="15.75" PointY="10.75" />
+        <EntityTypeShape EntityType="VibrantLib.Centre" Width="1.5" PointX="11.75" PointY="14" />
+        <EntityTypeShape EntityType="VibrantLib.CentreClerk" Width="1.5" PointX="17.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.Chemical" Width="1.5" PointX="17.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.CIRCLE" Width="1.5" PointX="17.75" PointY="9.75" />
+        <EntityTypeShape EntityType="VibrantLib.Contract" Width="1.5" PointX="17.75" PointY="14.75" />
+        <EntityTypeShape EntityType="VibrantLib.CROP" Width="1.5" PointX="13.75" PointY="18.75" />
+        <EntityTypeShape EntityType="VibrantLib.Crop_Condition" Width="1.5" PointX="19.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.Deduction" Width="1.5" PointX="19.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.DeductionType" Width="1.5" PointX="8.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.Division" Width="1.5" PointX="19.75" PointY="9.75" />
+        <EntityTypeShape EntityType="VibrantLib.Expenses_Entry" Width="1.5" PointX="19.75" PointY="14.75" />
+        <EntityTypeShape EntityType="VibrantLib.FACTORYRATE" Width="1.5" PointX="16.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.FAMILY" Width="1.5" PointX="18.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.Fertilizer" Width="1.5" PointX="20.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.File" Width="1.5" PointX="21.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.formaction" Width="1.5" PointX="3.75" PointY="23.875" />
+        <EntityTypeShape EntityType="VibrantLib.Gashti" Width="1.5" PointX="21.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.Gross" Width="1.5" PointX="22.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.grouprole" Width="1.5" PointX="9" PointY="26.625" />
+        <EntityTypeShape EntityType="VibrantLib.Grower" Width="1.5" PointX="23.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.GrowerBond" Width="1.5" PointX="0.75" PointY="24.75" />
+        <EntityTypeShape EntityType="VibrantLib.HHC_CentreGross" Width="1.5" PointX="24.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.HHCVIS_MachineID" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.HHCWT_TCPREQUEST" Width="1.5" PointX="25.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.HHCWT_TCPREQUEST_DETAILS" Width="1.5" PointX="25.75" PointY="3.75" />
+        <EntityTypeShape EntityType="VibrantLib.HISTORY" Width="1.5" PointX="25.75" PointY="10.75" />
+        <EntityTypeShape EntityType="VibrantLib.HologramNo" Width="1.5" PointX="25.75" PointY="15.75" />
+        <EntityTypeShape EntityType="VibrantLib.indentFamily" Width="1.5" PointX="26.75" PointY="19.75" />
+        <EntityTypeShape EntityType="VibrantLib.IRRIGATION" Width="1.5" PointX="5.75" PointY="2.375" />
+        <EntityTypeShape EntityType="VibrantLib.ISSUED" Width="1.5" PointX="26.75" PointY="22.75" />
+        <EntityTypeShape EntityType="VibrantLib.IssuedBackup" Width="1.5" PointX="27.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.Katta" Width="1.5" PointX="27.75" PointY="6.75" />
+        <EntityTypeShape EntityType="VibrantLib.KHASRA" Width="1.5" PointX="8" PointY="1.125" />
+        <EntityTypeShape EntityType="VibrantLib.LOAD_BILL_PAY" Width="1.5" PointX="27.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.LoaderBill" Width="1.5" PointX="13.75" PointY="28.75" />
+        <EntityTypeShape EntityType="VibrantLib.Loan" Width="1.5" PointX="15.75" PointY="28.75" />
+        <EntityTypeShape EntityType="VibrantLib.Loan_Ded" Width="1.5" PointX="28.75" PointY="16.75" />
+        <EntityTypeShape EntityType="VibrantLib.LoanType" Width="1.5" PointX="28.75" PointY="22.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_GROSS" Width="1.5" PointX="28.75" PointY="27.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_GROWER" Width="1.5" PointX="30.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_ISSUED" Width="1.5" PointX="8.75" PointY="30.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_MILLPUR" Width="1.5" PointX="20.75" PointY="30.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_Mode" Width="1.5" PointX="30.75" PointY="21.75" />
+        <EntityTypeShape EntityType="VibrantLib.Log_PurchasePay" Width="1.5" PointX="22.75" PointY="30.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_PURCHYMODIFICATION" Width="1.5" PointX="30.75" PointY="29.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_TGross" Width="1.5" PointX="32.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_TOKEN" Width="1.5" PointX="32.75" PointY="11.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_TTARE" Width="1.5" PointX="32.75" PointY="21.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_TTOKEN" Width="1.5" PointX="24.75" PointY="32.75" />
+        <EntityTypeShape EntityType="VibrantLib.LOG_VILLAGE" Width="1.5" PointX="2.75" PointY="33.75" />
+        <EntityTypeShape EntityType="VibrantLib.Main_Bank" Width="1.5" PointX="34.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.message" Width="1.5" PointX="34.75" PointY="6.75" />
+        <EntityTypeShape EntityType="VibrantLib.MILL_PUR" Width="1.5" PointX="34.75" PointY="10.75" />
+        <EntityTypeShape EntityType="VibrantLib.Mode" Width="1.5" PointX="34.75" PointY="28.75" />
+        <EntityTypeShape EntityType="VibrantLib.Mon_Rcpt" Width="1.5" PointX="30.75" PointY="34.75" />
+        <EntityTypeShape EntityType="VibrantLib.Numeric_Parameter" Width="1.5" PointX="13.75" PointY="35.75" />
+        <EntityTypeShape EntityType="VibrantLib.OFFICER" Width="1.5" PointX="15.75" PointY="35.75" />
+        <EntityTypeShape EntityType="VibrantLib.Officer_Category" Width="1.5" PointX="5.75" PointY="8.75" />
+        <EntityTypeShape EntityType="VibrantLib.Operator" Width="1.5" PointX="17.75" PointY="35.75" />
+        <EntityTypeShape EntityType="VibrantLib.PARAMETER_GROUP" Width="1.5" PointX="8.75" PointY="9" />
+        <EntityTypeShape EntityType="VibrantLib.parameter" Width="1.5" PointX="32.75" PointY="35.75" />
+        <EntityTypeShape EntityType="VibrantLib.PAYMENT" Width="1.5" PointX="34.75" PointY="35.75" />
+        <EntityTypeShape EntityType="VibrantLib.PaymentRecieptEntry" Width="1.5" PointX="36.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.Planting" Width="1.5" PointX="36.75" PointY="5.75" />
+        <EntityTypeShape EntityType="VibrantLib.PriorityCalendering" Width="1.5" PointX="36.75" PointY="11.75" />
+        <EntityTypeShape EntityType="VibrantLib.PRO_NOTES" Width="1.5" PointX="36.75" PointY="14.75" />
+        <EntityTypeShape EntityType="VibrantLib.PurchasePay" Width="1.5" PointX="36.75" PointY="31.75" />
+        <EntityTypeShape EntityType="VibrantLib.PURCHY_FORMAT" Width="1.5" PointX="4.75" PointY="37.75" />
+        <EntityTypeShape EntityType="VibrantLib.PURCHYWISELOAN" Width="1.5" PointX="38.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.reason" Width="1.5" PointX="38.75" PointY="5.75" />
+        <EntityTypeShape EntityType="VibrantLib.Receipt" Width="1.5" PointX="38.75" PointY="9.75" />
+        <EntityTypeShape EntityType="VibrantLib.REMARK" Width="1.5" PointX="10.75" PointY="38.75" />
+        <EntityTypeShape EntityType="VibrantLib.Season" Width="1.5" PointX="38.75" PointY="21.75" />
+        <EntityTypeShape EntityType="VibrantLib.SEED_GATEPASS" Width="1.5" PointX="9" PointY="15.625" />
+        <EntityTypeShape EntityType="VibrantLib.SEED_INDENT" Width="1.5" PointX="26.75" PointY="38.75" />
+        <EntityTypeShape EntityType="VibrantLib.Seed_issue_slip_entry" Width="1.5" PointX="12.75" PointY="39.75" />
+        <EntityTypeShape EntityType="VibrantLib.SEED_RESERVATION" Width="1.5" PointX="3" PointY="17.25" />
+        <EntityTypeShape EntityType="VibrantLib.Seed_Transporter" Width="1.5" PointX="17.75" PointY="39.75" />
+        <EntityTypeShape EntityType="VibrantLib.SeedDistibution" Width="1.5" PointX="40.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.SeedPurchase" Width="1.5" PointX="40.75" PointY="6.75" />
+        <EntityTypeShape EntityType="VibrantLib.SeedSupplier" Width="1.5" PointX="40.75" PointY="11.75" />
+        <EntityTypeShape EntityType="VibrantLib.Sheet" Width="1.5" PointX="14.75" PointY="40.75" />
+        <EntityTypeShape EntityType="VibrantLib.Society" Width="1.5" PointX="40.75" PointY="16.75" />
+        <EntityTypeShape EntityType="VibrantLib.SOIL" Width="1.5" PointX="5.75" PointY="33.625" />
+        <EntityTypeShape EntityType="VibrantLib.SoilData" Width="1.5" PointX="40.75" PointY="31.75" />
+        <EntityTypeShape EntityType="VibrantLib.ST_AT_CNT" Width="1.5" PointX="40.75" PointY="38.75" />
+        <EntityTypeShape EntityType="VibrantLib.St_Receipt" Width="1.5" PointX="4.75" PointY="41.75" />
+        <EntityTypeShape EntityType="VibrantLib.SUBSIDY" Width="1.5" PointX="6" PointY="11.25" />
+        <EntityTypeShape EntityType="VibrantLib.SUBSIDY_TYPE" Width="1.5" PointX="3.75" PointY="7.5" />
+        <EntityTypeShape EntityType="VibrantLib.sysdiagram" Width="1.5" PointX="42.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.TARGET" Width="1.5" PointX="3" PointY="12" />
+        <EntityTypeShape EntityType="VibrantLib.Tehsil" Width="1.5" PointX="42.75" PointY="3.75" />
+        <EntityTypeShape EntityType="VibrantLib.Token" Width="1.5" PointX="6.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.TRANS_BILL_PAY" Width="1.5" PointX="42.75" PointY="7.75" />
+        <EntityTypeShape EntityType="VibrantLib.TRANS_RATE" Width="1.5" PointX="8.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.Transporter" Width="1.5" PointX="42.75" PointY="11.75" />
+        <EntityTypeShape EntityType="VibrantLib.TransporterBill" Width="1.5" PointX="42.75" PointY="15.75" />
+        <EntityTypeShape EntityType="VibrantLib.Truck" Width="1.5" PointX="42.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.TTare" Width="1.5" PointX="22.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.Ttoken" Width="1.5" PointX="42.75" PointY="25.75" />
+        <EntityTypeShape EntityType="VibrantLib.usergroup" Width="1.5" PointX="6" PointY="22.5" />
+        <EntityTypeShape EntityType="VibrantLib.userrole" Width="1.5" PointX="6" PointY="18.5" />
+        <EntityTypeShape EntityType="VibrantLib.User" Width="1.5" PointX="0.75" PointY="16.875" />
+        <EntityTypeShape EntityType="VibrantLib.userwork" Width="1.5" PointX="28.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.Variety" Width="1.5" PointX="6.75" PointY="27" />
+        <EntityTypeShape EntityType="VibrantLib.Village" Width="1.5" PointX="30.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.ZONE" Width="1.5" PointX="42.75" PointY="33.75" />
+        <EntityTypeShape EntityType="VibrantLib.Cane_Disease" Width="1.5" PointX="42.75" PointY="38.75" />
+        <EntityTypeShape EntityType="VibrantLib.Cane_type" Width="1.5" PointX="40.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.DailyActivity" Width="1.5" PointX="42.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.District" Width="1.5" PointX="44.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.gashti20170619" Width="1.5" PointX="44.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.gasti_log" Width="1.5" PointX="16.75" PointY="44.75" />
+        <EntityTypeShape EntityType="VibrantLib.GrossLog" Width="1.5" PointX="44.75" PointY="20.75" />
+        <EntityTypeShape EntityType="VibrantLib.grower_bkp_15_06_2017" Width="1.5" PointX="44.75" PointY="28.75" />
+        <EntityTypeShape EntityType="VibrantLib.GrowerNameMatching" Width="1.5" PointX="32.75" PointY="44.75" />
+        <EntityTypeShape EntityType="VibrantLib.Indent" Width="1.5" PointX="34.75" PointY="44.75" />
+        <EntityTypeShape EntityType="VibrantLib.IssueImportProcess" Width="1.5" PointX="10.75" PointY="45.75" />
+        <EntityTypeShape EntityType="VibrantLib.IVR_GROWER_ENQ" Width="1.5" PointX="46.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.IVR_LOG" Width="1.5" PointX="0.75" PointY="46.75" />
+        <EntityTypeShape EntityType="VibrantLib.LandType" Width="1.5" PointX="2.75" PointY="46.75" />
+        <EntityTypeShape EntityType="VibrantLib.LoadType" Width="1.5" PointX="46.75" PointY="3.75" />
+        <EntityTypeShape EntityType="VibrantLib.Loat" Width="1.5" PointX="46.75" PointY="8.75" />
+        <EntityTypeShape EntityType="VibrantLib.opr_Centre" Width="1.5" PointX="46.75" PointY="11.75" />
+        <EntityTypeShape EntityType="VibrantLib.PlotGrowerBond" Width="1.5" PointX="12.75" PointY="46.75" />
+        <EntityTypeShape EntityType="VibrantLib.ProcProcess" Width="1.5" PointX="46.75" PointY="15.75" />
+        <EntityTypeShape EntityType="VibrantLib.PUR_SUMM" Width="1.5" PointX="46.75" PointY="18.75" />
+        <EntityTypeShape EntityType="VibrantLib.Purchase" Width="1.5" PointX="46.75" PointY="24.75" />
+        <EntityTypeShape EntityType="VibrantLib.ReceiptPay" Width="1.5" PointX="46.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.runcol" Width="1.5" PointX="24.75" PointY="47.75" />
+        <EntityTypeShape EntityType="VibrantLib.SeedPlanting" Width="1.5" PointX="26.75" PointY="47.75" />
+        <EntityTypeShape EntityType="VibrantLib.ShowingMethod" Width="1.5" PointX="48.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.SOC_CNT" Width="1.5" PointX="48.75" PointY="4.75" />
+        <EntityTypeShape EntityType="VibrantLib.TGross" Width="1.5" PointX="8.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.TGT" Width="1.5" PointX="48.75" PointY="13.75" />
+        <EntityTypeShape EntityType="VibrantLib.TokenLog" Width="1.5" PointX="48.75" PointY="17.75" />
+        <EntityTypeShape EntityType="VibrantLib.TruckTGT" Width="1.5" PointX="18.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.Unit" Width="1.5" PointX="48.75" PointY="25.75" />
+        <EntityTypeShape EntityType="VibrantLib.Uom" Width="1.5" PointX="48.75" PointY="28.75" />
+        <EntityTypeShape EntityType="VibrantLib.CalenderPrint" Width="1.5" PointX="48.75" PointY="31.75" />
+        <EntityTypeShape EntityType="VibrantLib.CalenderPrintVillGrower" Width="1.5" PointX="40.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.dada" Width="1.5" PointX="42.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.DemoCenterWise" Width="1.5" PointX="48.75" PointY="45.75" />
+        <EntityTypeShape EntityType="VibrantLib.get_target" Width="1.5" PointX="32.75" PointY="49.75" />
+        <EntityTypeShape EntityType="VibrantLib.GrossWtPrintView" Width="1.5" PointX="34.75" PointY="49.75" />
+        <EntityTypeShape EntityType="VibrantLib.HourlyCrushingReport" Width="1.5" PointX="48.75" PointY="49.75" />
+        <EntityTypeShape EntityType="VibrantLib.MyFarmer" Width="1.5" PointX="50.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.PrintTTareWt" Width="1.5" PointX="0.75" PointY="50.75" />
+        <EntityTypeShape EntityType="VibrantLib.PrintTTGrossWtView" Width="1.5" PointX="2.75" PointY="50.75" />
+        <EntityTypeShape EntityType="VibrantLib.PurchySumAmt" Width="1.5" PointX="50.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.TareWtPrintView" Width="1.5" PointX="50.75" PointY="15.75" />
+        <EntityTypeShape EntityType="VibrantLib.TokenPrintView" Width="1.5" PointX="50.75" PointY="22.75" />
+        <EntityTypeShape EntityType="VibrantLib.TRANSFERAREA" Width="1.5" PointX="50.75" PointY="27.75" />
+        <EntityTypeShape EntityType="VibrantLib.TTokenPrintView" Width="1.5" PointX="50.75" PointY="32.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_1" Width="1.5" PointX="50.75" PointY="37.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_2" Width="1.5" PointX="50.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_AcknowledgementList" Width="1.5" PointX="44.75" PointY="50.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_bal_loan" Width="1.5" PointX="50.75" PointY="45.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePlantingLagerReport" Width="1.5" PointX="50.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePurchaseDayBook" Width="1.5" PointX="4.75" PointY="51.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePurchaseDayBook1" Width="1.5" PointX="10.75" PointY="51.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePurchaseDayBookSocicetyReport" Width="1.5" PointX="12.75" PointY="51.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePurchaseSumm" Width="1.5" PointX="18.75" PointY="51.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CanePurchaseSumm1" Width="1.5" PointX="52.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CategoryVarietyWiseReport" Width="1.5" PointX="52.75" PointY="6.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_CentreReceipts" Width="1.5" PointX="52.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_DateWiseCashPaymentList" Width="1.5" PointX="52.75" PointY="17.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_dblog" Width="1.5" PointX="52.75" PointY="23.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_DreiseReport" Width="1.5" PointX="52.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_full_indent_data" Width="1.5" PointX="52.75" PointY="52.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_gashti_precalender" Width="1.5" PointX="26.75" PointY="53.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_gasti_areasum" Width="1.5" PointX="46.75" PointY="53.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_gasti_areasum2" Width="1.5" PointX="48.75" PointY="53.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_gasti_reports" Width="1.5" PointX="54.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_indent_family" Width="1.5" PointX="54.75" PointY="12.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_ivrs_survey" Width="1.5" PointX="54.75" PointY="15.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_KhatauniNo2" Width="1.5" PointX="54.75" PointY="21.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_Loan" Width="1.5" PointX="28.75" PointY="54.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_LoanDeductionSummary" Width="1.5" PointX="30.75" PointY="54.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_LoanRecover" Width="1.5" PointX="54.75" PointY="34.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_LoanRecover1" Width="1.5" PointX="54.75" PointY="39.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_MussannaReport" Width="1.5" PointX="40.75" PointY="54.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_NEW" Width="1.5" PointX="54.75" PointY="42.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_Pl" Width="1.5" PointX="54.75" PointY="47.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_Planting" Width="1.5" PointX="54.75" PointY="51.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_PurchyPrint" Width="1.5" PointX="20.75" PointY="55.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_sheet_grid" Width="1.5" PointX="32.75" PointY="55.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_SheetInd" Width="1.5" PointX="34.75" PointY="55.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_society" Width="1.5" PointX="42.75" PointY="55.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_societydaybook" Width="1.5" PointX="56.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_SocietyIndentReports" Width="1.5" PointX="56.75" PointY="18.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_surveyerwisesurvey" Width="1.5" PointX="56.75" PointY="22.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_SurveySupplyReport1" Width="1.5" PointX="56.75" PointY="27.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_SurveySupplyReport2" Width="1.5" PointX="56.75" PointY="32.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_userformactions" Width="1.5" PointX="56.75" PointY="37.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_users" Width="1.5" PointX="56.75" PointY="40.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_variety_data" Width="1.5" PointX="56.75" PointY="45.75" />
+        <EntityTypeShape EntityType="VibrantLib.view_villagedata" Width="1.5" PointX="56.75" PointY="48.75" />
+        <EntityTypeShape EntityType="VibrantLib.View_villageladger" Width="1.5" PointX="56.75" PointY="52.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewGrowerMasterDetail" Width="1.5" PointX="0.75" PointY="57.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewPayment" Width="1.5" PointX="54.75" PointY="57.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewPaymentReport" Width="1.5" PointX="56.75" PointY="57.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewPurSum" Width="1.5" PointX="58.75" PointY="0.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewSameGrossWeightList" Width="1.5" PointX="58.75" PointY="5.75" />
+        <EntityTypeShape EntityType="VibrantLib.ViewSameGrossWeightListCentre" Width="1.5" PointX="6.75" PointY="58.75" />
+        <AssociationConnector Association="VibrantLib.FK_grouprole_actiongroup" />
+        <AssociationConnector Association="VibrantLib.FK_usergroup_actiongroup" />
+        <AssociationConnector Association="VibrantLib.FK_Activity_Act_Type" />
+        <AssociationConnector Association="VibrantLib.FK_activity_activity" />
+        <AssociationConnector Association="VibrantLib.FK_Target_Activity" />
+        <AssociationConnector Association="VibrantLib.FK_Boolean_Parameter_PARAMETER_GROUP" />
+        <AssociationConnector Association="VibrantLib.FK_BorderRate_Centre" />
+        <AssociationConnector Association="VibrantLib.FK_CalSetting_CalSettingC" />
+        <AssociationConnector Association="VibrantLib.FK_grouprole_formactions" />
+        <AssociationConnector Association="VibrantLib.FK_userrole_formactions" />
+        <AssociationConnector Association="VibrantLib.FK_HHCVIS_MachineID_HHCVIS_MachineID" />
+        <AssociationConnector Association="VibrantLib.FK_KHASRA_IRRIGATION" />
+        <AssociationConnector Association="VibrantLib.FK_KHASRA_SOIL" />
+        <AssociationConnector Association="VibrantLib.FK_SEED_GATEPASS_Users" />
+        <AssociationConnector Association="VibrantLib.FK_SEED_GATEPASS_Variety" />
+        <AssociationConnector Association="VibrantLib.FK_SEED_RESERVATION_Users" />
+        <AssociationConnector Association="VibrantLib.FK_SEED_RESERVATION_Variety" />
+        <AssociationConnector Association="VibrantLib.FK_SUBSIDY_SUBSIDY_TYPE" />
+        <AssociationConnector Association="VibrantLib.FK_SUBSIDY_Users" />
+        <AssociationConnector Association="VibrantLib.FK_Target_Officer" />
+        <AssociationConnector Association="VibrantLib.FK_usergroup_Users" />
+        <AssociationConnector Association="VibrantLib.FK_userrole_Users" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <report>
+    <page Lines="36" Purchyies="3">
+      <ViewElement xsi:type="ValueElement" Name="" ViewType="columnvalue" PointX="375" PointY="55">
+        <Value />
+        <Row>2</Row>
+        <Column>20</Column>
+      </ViewElement>
+      <ViewElement xsi:type="ValueElement" Name="" ViewType="columnvalue" PointX="375" PointY="75">
+        <Value />
+        <Row>0</Row>
+        <Column>0</Column>
+      </ViewElement>
+      <ViewElement xsi:type="ValueElement" Name="" ViewType="columnvalue" PointX="375" PointY="95">
+        <Value />
+        <Row>0</Row>
+        <Column>0</Column>
+      </ViewElement>
+      <ViewElement xsi:type="ValueElement" Name="" ViewType="txtvalue" PointX="189" PointY="48">
+        <Value>TRUCK TARE WEIGHTMENT SHILP</Value>
+        <Row>3</Row>
+        <Column>2</Column>
+      </ViewElement>
+    </page>
+  </report>
+</root>

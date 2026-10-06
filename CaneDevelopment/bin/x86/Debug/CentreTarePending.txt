@@ -1,0 +1,9 @@
+                                        Token issued for which gross weighed taken but tare not done - Centre Cane
+From Date: 18-10-2020     TO Date: 18-10-2021     
+Run Date : 18/10/2021                                                       Page: 1
+----------------------------------------------------------------------------------------------------------------------------------
+<--- GROSS WEIGHMENT --->  <------- TOKEN --------->   <------- Centre -------->   Challan   Truck       Gross       Gross
+Slip No   Date       Time  Number     Date        Time Code  Name                  Number    Number      Weight      Clerk
+----------------------------------------------------------------------------------------------------------------------------------
+
+   205795 04/09/2021          405798  04/09/2021  1634  102  BHATANI GATE            1020004 TR1006           362.55 SU        

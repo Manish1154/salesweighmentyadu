@@ -1,0 +1,347 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:1
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+    1          4 RAMPUR BUZURG    TR1002           200038  12/9/2021   Truck Tare:78.50 Std.Tare:75.4Wt.Diff(KG):309.999999999999 PRM(KG):300
+    2          6 SOHANPUR         TR1010           200066  12/10/2021  Truck Tare:80.60 Std.Tare:75Wt.Diff(KG):559.999999999999 PRM(KG):300  
+    3          4 RAMPUR BUZURG    TR1010           200114  12/11/2021  Truck Tare:80.90 Std.Tare:75Wt.Diff(KG):590.000000000001 PRM(KG):300  
+    4          6 SOHANPUR         TR1010           200167  12/12/2021  Truck Tare:80.70 Std.Tare:75Wt.Diff(KG):570 PRM(KG):300               
+    5          6 SOHANPUR         TR1011           200222  12/13/2021  Truck Tare:75.90 Std.Tare:79.9Wt.Diff(KG):-400 PRM(KG):300            
+    6         99 BASHGHATI        TR1003           200219  12/13/2021  Truck Tare:74.40 Std.Tare:70.5Wt.Diff(KG):390.000000000001 PRM(KG):300
+    7          6 SOHANPUR         TR1012           200221  12/13/2021  Truck Tare:81.70 Std.Tare:75.9Wt.Diff(KG):579.999999999999 PRM(KG):300
+    8          4 RAMPUR BUZURG    TR1012           200210  12/13/2021  Truck Tare:81.10 Std.Tare:75.9Wt.Diff(KG):519.999999999998 PRM(KG):300
+    9          4 RAMPUR BUZURG    TR1011           200209  12/13/2021  Truck Tare:75.40 Std.Tare:79.9Wt.Diff(KG):-450 PRM(KG):300            
+   10          6 SOHANPUR         TR1010           200275  12/14/2021  Truck Tare:81.10 Std.Tare:75Wt.Diff(KG):609.999999999999 PRM(KG):300  
+   11          4 RAMPUR BUZURG    TR1010           200264  12/14/2021  Truck Tare:81.00 Std.Tare:75Wt.Diff(KG):600 PRM(KG):300               
+   12          4 RAMPUR BUZURG    TR1011           200346  12/15/2021  Truck Tare:76.50 Std.Tare:79.9Wt.Diff(KG):-340.000000000001 PRM(KG):30
+   13          4 RAMPUR BUZURG    TR1010           200335  12/15/2021  Truck Tare:81.20 Std.Tare:75Wt.Diff(KG):620 PRM(KG):300               
+   14          4 RAMPUR BUZURG    TR1012           200384  12/15/2021  Truck Tare:81.80 Std.Tare:75.9Wt.Diff(KG):589.999999999999 PRM(KG):300
+   15        253 KANKAPURA  B     UP52F3217        200354  12/15/2021  Truck Tare:100.70 Std.Tare:97.5Wt.Diff(KG):320 PRM(KG):300            
+   16          6 SOHANPUR         TR1011           200402  12/16/2021  Truck Tare:76.80 Std.Tare:79.9Wt.Diff(KG):-310.000000000001 PRM(KG):30
+   17          4 RAMPUR BUZURG    TR1010           200389  12/16/2021  Truck Tare:81.50 Std.Tare:75Wt.Diff(KG):650 PRM(KG):300               
+   18          6 SOHANPUR         TR1012           200412  12/16/2021  Truck Tare:81.70 Std.Tare:75.9Wt.Diff(KG):579.999999999999 PRM(KG):300
+   19          6 SOHANPUR         TR1012           200394  12/16/2021  Truck Tare:81.60 Std.Tare:75.9Wt.Diff(KG):569.999999999998 PRM(KG):300
+   20          6 SOHANPUR         TR1002           200465  12/17/2021  Truck Tare:79.40 Std.Tare:75.4Wt.Diff(KG):400 PRM(KG):300             
+   21          4 RAMPUR BUZURG    TR1012           200470  12/17/2021  Truck Tare:82.10 Std.Tare:75.9Wt.Diff(KG):619.999999999999 PRM(KG):300
+   22         99 BASHGHATI        TR1003           200474  12/17/2021  Truck Tare:74.50 Std.Tare:70.5Wt.Diff(KG):400 PRM(KG):300             
+   23          6 SOHANPUR         TR1010           200460  12/17/2021  Truck Tare:81.40 Std.Tare:75Wt.Diff(KG):640.000000000001 PRM(KG):300  
+   24         99 BASHGHATI        TR1003           200540  12/18/2021  Truck Tare:74.40 Std.Tare:70.5Wt.Diff(KG):390.000000000001 PRM(KG):300
+   25         99 BASHGHATI        TR1003           200615  12/19/2021  Truck Tare:74.60 Std.Tare:70.5Wt.Diff(KG):409.999999999999 PRM(KG):300
+   26          6 SOHANPUR         TR1012           200627  12/19/2021  Truck Tare:80.30 Std.Tare:75.9Wt.Diff(KG):439.999999999999 PRM(KG):300
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:2
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+   27        253 KANKAPURA  B     UP52F3217        200594  12/19/2021  Truck Tare:101.00 Std.Tare:97.5Wt.Diff(KG):350 PRM(KG):300            
+   28          6 SOHANPUR         TR1002           200595  12/19/2021  Truck Tare:80.40 Std.Tare:75.4Wt.Diff(KG):500 PRM(KG):300             
+   29          6 SOHANPUR         TR1011           200607  12/19/2021  Truck Tare:76.80 Std.Tare:79.9Wt.Diff(KG):-310.000000000001 PRM(KG):30
+   30        253 KANKAPURA  B     UP52F3217        200665  12/20/2021  Truck Tare:100.70 Std.Tare:97.5Wt.Diff(KG):320 PRM(KG):300            
+   31         99 BASHGHATI        TR1003           200679  12/20/2021  Truck Tare:74.20 Std.Tare:70.5Wt.Diff(KG):370 PRM(KG):300             
+   32          4 RAMPUR BUZURG    TR1012           200711  12/21/2021  Truck Tare:80.20 Std.Tare:75.9Wt.Diff(KG):429.999999999999 PRM(KG):300
+   33          4 RAMPUR BUZURG    TR1011           200775  12/22/2021  Truck Tare:76.40 Std.Tare:79.9Wt.Diff(KG):-350 PRM(KG):300            
+   34         99 BASHGHATI        TR1003           200796  12/22/2021  Truck Tare:74.50 Std.Tare:70.5Wt.Diff(KG):400 PRM(KG):300             
+   35          6 SOHANPUR         TR1002           200874  12/23/2021  Truck Tare:78.50 Std.Tare:75.4Wt.Diff(KG):309.999999999999 PRM(KG):300
+   36         99 BASHGHATI        TR1003           200880  12/23/2021  Truck Tare:74.20 Std.Tare:70.5Wt.Diff(KG):370 PRM(KG):300             
+   37         14 RUDRAPUR         UP60AT8963       200875  12/23/2021  Truck Tare:129.40 Std.Tare:124.5Wt.Diff(KG):490 PRM(KG):300           
+   38          6 SOHANPUR         TR1010           200982  12/25/2021  Truck Tare:79.80 Std.Tare:75Wt.Diff(KG):480 PRM(KG):300               
+   39         99 BASHGHATI        TR1003           201052  12/25/2021  Truck Tare:74.50 Std.Tare:70.5Wt.Diff(KG):400 PRM(KG):300             
+   40          4 RAMPUR BUZURG    TR1002           201006  12/25/2021  Truck Tare:79.60 Std.Tare:75.4Wt.Diff(KG):419.999999999998 PRM(KG):300
+   41         99 BASHGHATI        TR1009           201020  12/25/2021  Truck Tare:70.40 Std.Tare:74Wt.Diff(KG):-359.999999999999 PRM(KG):300 
+   42          6 SOHANPUR         TR1011           201023  12/25/2021  Truck Tare:76.40 Std.Tare:79.9Wt.Diff(KG):-350 PRM(KG):300            
+   43          6 SOHANPUR         TR1002           201111  12/26/2021  Truck Tare:79.40 Std.Tare:75.4Wt.Diff(KG):400 PRM(KG):300             
+   44        102 BHATANI GATE     TR1003           201122  12/26/2021  Truck Tare:74.30 Std.Tare:70.5Wt.Diff(KG):380 PRM(KG):300             
+   45        138 KARAUDI          TR1027           201133  12/27/2021  Truck Tare:62.40 Std.Tare:59.2Wt.Diff(KG):320 PRM(KG):300             
+   46          4 RAMPUR BUZURG    TR1009           201184  12/27/2021  Truck Tare:77.40 Std.Tare:74Wt.Diff(KG):340.000000000001 PRM(KG):300  
+   47        115 BANKATA          UP52AW9673       201204  12/27/2021  Truck Tare:50.50 Std.Tare:70Wt.Diff(KG):-1950 PRM(KG):300             
+   48        253 KANKAPURA  B     UP52F3217        201174  12/27/2021  Truck Tare:100.90 Std.Tare:97.5Wt.Diff(KG):340 PRM(KG):300            
+   49          6 SOHANPUR         TR1011           201168  12/27/2021  Truck Tare:76.30 Std.Tare:79.9Wt.Diff(KG):-360.000000000001 PRM(KG):30
+   50          4 RAMPUR BUZURG    TR1012           201158  12/27/2021  Truck Tare:79.90 Std.Tare:75.9Wt.Diff(KG):400 PRM(KG):300             
+   51          6 SOHANPUR         TR1002           201157  12/27/2021  Truck Tare:79.20 Std.Tare:75.4Wt.Diff(KG):379.999999999999 PRM(KG):300
+   52          6 SOHANPUR         TR1009           201140  12/27/2021  Truck Tare:77.90 Std.Tare:74Wt.Diff(KG):390.000000000001 PRM(KG):300  
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:3
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+   53         23 KANCHANPUR (A)   CG04JC8765       201230  12/28/2021  Truck Tare:96.30 Std.Tare:93.1Wt.Diff(KG):320 PRM(KG):300             
+   54          6 SOHANPUR         TR1002           201277  12/28/2021  Truck Tare:79.50 Std.Tare:75.4Wt.Diff(KG):409.999999999999 PRM(KG):300
+   55          6 SOHANPUR         TR1011           201281  12/28/2021  Truck Tare:76.70 Std.Tare:79.9Wt.Diff(KG):-320.000000000001 PRM(KG):30
+   56        264 KANCHANPUR C     UP52F5451        201286  12/28/2021  Truck Tare:100.70 Std.Tare:97.3Wt.Diff(KG):340 PRM(KG):300            
+   57        253 KANKAPURA  B     UP52F3217        201248  12/28/2021  Truck Tare:100.80 Std.Tare:97.5Wt.Diff(KG):330 PRM(KG):300            
+   58        177 TEKUWA           OR04K5042        201276  12/28/2021  Truck Tare:99.50 Std.Tare:96.3Wt.Diff(KG):320 PRM(KG):300             
+   59          6 SOHANPUR         TR1009           201220  12/28/2021  Truck Tare:77.20 Std.Tare:74Wt.Diff(KG):320 PRM(KG):300               
+   60        115 BANKATA          UP52BJ5070       201280  12/29/2021  Truck Tare:51.30 Std.Tare:72.9Wt.Diff(KG):-2160 PRM(KG):300           
+   61         99 BASHGHATI        TR1003           201294  12/29/2021  Truck Tare:73.70 Std.Tare:70.5Wt.Diff(KG):320 PRM(KG):300             
+   62         33 NERUWARI         UP52F3788        201313  12/30/2021  Truck Tare:103.80 Std.Tare:100.7Wt.Diff(KG):310 PRM(KG):300           
+   63        253 KANKAPURA  B     UP52F3217        201312  12/30/2021  Truck Tare:101.40 Std.Tare:97.5Wt.Diff(KG):390 PRM(KG):300            
+   64          4 RAMPUR BUZURG    TR1009           201310  12/30/2021  Truck Tare:77.90 Std.Tare:74Wt.Diff(KG):390.000000000001 PRM(KG):300  
+   65        253 KANKAPURA  B     UP64T8236        201321  12/30/2021  Truck Tare:118.70 Std.Tare:115.1Wt.Diff(KG):360 PRM(KG):300           
+   66        128 BAITALPUR GATE   UP65AT5261       201395  12/31/2021  Truck Tare:96.90 Std.Tare:93.6Wt.Diff(KG):330 PRM(KG):300             
+   67        195 PURWA            UP60AT3459       201396  12/31/2021  Truck Tare:115.20 Std.Tare:111.8Wt.Diff(KG):340 PRM(KG):300           
+   68        128 BAITALPUR GATE   UP34AT0179       201386  12/31/2021  Truck Tare:116.50 Std.Tare:112Wt.Diff(KG):450 PRM(KG):300             
+   69        253 KANKAPURA  B     UP52F3217        201384  12/31/2021  Truck Tare:100.60 Std.Tare:97.5Wt.Diff(KG):310 PRM(KG):300            
+   70          6 SOHANPUR         TR1002           201364  12/31/2021  Truck Tare:79.90 Std.Tare:75.4Wt.Diff(KG):450 PRM(KG):300             
+   71         85 BAJARAHA         OR04M0028        201361  12/31/2021  Truck Tare:99.40 Std.Tare:96.3Wt.Diff(KG):310 PRM(KG):300             
+   72        171 BAITALPUR DAKSH  UP53AT7426       201358  12/31/2021  Truck Tare:99.70 Std.Tare:96.4Wt.Diff(KG):330 PRM(KG):300             
+   73        117 BAGHAUCH         UP52F4771        201357  12/31/2021  Truck Tare:103.20 Std.Tare:99.6Wt.Diff(KG):360 PRM(KG):300            
+   74        264 KANCHANPUR C     UP52F7105        201347  12/31/2021  Truck Tare:119.90 Std.Tare:115.9Wt.Diff(KG):400 PRM(KG):300           
+   75        112 PAINA/MARKARA    UP65AT0394       201343  12/31/2021  Truck Tare:108.90 Std.Tare:105.8Wt.Diff(KG):310 PRM(KG):300           
+   76        115 BANKATA          UP52BJ5070       201339  12/31/2021  Truck Tare:51.10 Std.Tare:72.9Wt.Diff(KG):-2180 PRM(KG):300           
+   77        178 PARASIYA MISKAR  UP60AT3459       201334  12/31/2021  Truck Tare:115.40 Std.Tare:111.8Wt.Diff(KG):360 PRM(KG):300           
+   78        115 BANKATA          UP52BJ5070       201407  12/31/2021  Truck Tare:51.10 Std.Tare:72.9Wt.Diff(KG):-2180 PRM(KG):300           
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:4
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+   79         23 KANCHANPUR (A)   UP64T6023        201405  12/31/2021  Truck Tare:106.60 Std.Tare:103.2Wt.Diff(KG):340 PRM(KG):300           
+   80        253 KANKAPURA  B     CG04JC8765       201394  12/31/2021  Truck Tare:97.20 Std.Tare:93.1Wt.Diff(KG):410 PRM(KG):300             
+   81        264 KANCHANPUR C     UP52F7105        201411  1/1/2022 1  Truck Tare:120.40 Std.Tare:115.9Wt.Diff(KG):450 PRM(KG):300           
+   82          4 RAMPUR BUZURG    TR1002           201420  1/1/2022 1  Truck Tare:79.70 Std.Tare:75.4Wt.Diff(KG):429.999999999999 PRM(KG):300
+   83        171 BAITALPUR DAKSH  UP53AT7426       201421  1/1/2022 1  Truck Tare:99.50 Std.Tare:96.4Wt.Diff(KG):310 PRM(KG):300             
+   84         44 RUCHAPAR         UP62T2465        201427  1/1/2022 1  Truck Tare:95.00 Std.Tare:91.9Wt.Diff(KG):310 PRM(KG):300             
+   85        138 KARAUDI          TR1009           201466  1/1/2022 1  Truck Tare:78.10 Std.Tare:74Wt.Diff(KG):409.999999999999 PRM(KG):300  
+   86        117 BAGHAUCH         UP52F4771        201436  1/1/2022 1  Truck Tare:103.40 Std.Tare:99.6Wt.Diff(KG):380 PRM(KG):300            
+   87        115 BANKATA          UP52BJ5070       201449  1/1/2022 1  Truck Tare:51.30 Std.Tare:72.9Wt.Diff(KG):-2160 PRM(KG):300           
+   88        253 KANKAPURA  B     UP52F3217        201452  1/1/2022 1  Truck Tare:100.80 Std.Tare:97.5Wt.Diff(KG):330 PRM(KG):300            
+   89        195 PURWA            UP60AT3459       201458  1/1/2022 1  Truck Tare:115.20 Std.Tare:111.8Wt.Diff(KG):340 PRM(KG):300           
+   90         33 NERUWARI         UP52F3788        201428  1/1/2022 1  Truck Tare:104.20 Std.Tare:100.7Wt.Diff(KG):350 PRM(KG):300           
+   91        128 BAITALPUR GATE   UP34AT0179       201488  1/2/2022 1  Truck Tare:115.40 Std.Tare:112Wt.Diff(KG):340 PRM(KG):300             
+   92        264 KANCHANPUR C     CG04JC8765       201483  1/2/2022 1  Truck Tare:96.20 Std.Tare:93.1Wt.Diff(KG):310 PRM(KG):300             
+   93         91 SUTAWAR          UP54D4546        201531  1/2/2022 1  Truck Tare:115.50 Std.Tare:109.7Wt.Diff(KG):580 PRM(KG):300           
+   94        115 BANKATA          UP52BJ5070       201528  1/2/2022 1  Truck Tare:51.50 Std.Tare:72.9Wt.Diff(KG):-2140 PRM(KG):300           
+   95         99 BASHGHATI        TR1003           201527  1/2/2022 1  Truck Tare:74.50 Std.Tare:70.5Wt.Diff(KG):400 PRM(KG):300             
+   96         23 KANCHANPUR (A)   UP51T9394        201522  1/2/2022 1  Truck Tare:118.80 Std.Tare:115.5Wt.Diff(KG):330 PRM(KG):300           
+   97          4 RAMPUR BUZURG    TR1009           201477  1/2/2022 1  Truck Tare:78.10 Std.Tare:74Wt.Diff(KG):409.999999999999 PRM(KG):300  
+   98        264 KANCHANPUR C     UP52F3217        201515  1/2/2022 1  Truck Tare:101.00 Std.Tare:97.5Wt.Diff(KG):350 PRM(KG):300            
+   99        264 KANCHANPUR C     UP52F7105        201469  1/2/2022 1  Truck Tare:121.10 Std.Tare:115.9Wt.Diff(KG):520 PRM(KG):300           
+  100        128 BAITALPUR GATE   UP34AT0179       201585  1/3/2022 1  Truck Tare:115.80 Std.Tare:112Wt.Diff(KG):380 PRM(KG):300             
+  101        128 BAITALPUR GATE   UP60AT3459       201534  1/3/2022 1  Truck Tare:115.10 Std.Tare:111.8Wt.Diff(KG):330 PRM(KG):300           
+  102        128 BAITALPUR GATE   UP60AT3459       201596  1/3/2022 1  Truck Tare:115.00 Std.Tare:111.8Wt.Diff(KG):320 PRM(KG):300           
+  103         23 KANCHANPUR (A)   UP52F7105        201557  1/3/2022 1  Truck Tare:120.20 Std.Tare:115.9Wt.Diff(KG):430 PRM(KG):300           
+  104          6 SOHANPUR         TR1012           201555  1/3/2022 1  Truck Tare:80.70 Std.Tare:75.9Wt.Diff(KG):479.999999999999 PRM(KG):300
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:5
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  105         23 KANCHANPUR (A)   UP52F3217        201549  1/3/2022 1  Truck Tare:100.70 Std.Tare:97.5Wt.Diff(KG):320 PRM(KG):300            
+  106         99 BASHGHATI        TR1003           201572  1/3/2022 1  Truck Tare:74.80 Std.Tare:70.5Wt.Diff(KG):430 PRM(KG):300             
+  107        264 KANCHANPUR C     UP52F3217        201606  1/4/2022 1  Truck Tare:100.80 Std.Tare:97.5Wt.Diff(KG):330 PRM(KG):300            
+  108        115 BANKATA          UP52BJ5070       201608  1/4/2022 1  Truck Tare:52.50 Std.Tare:72.9Wt.Diff(KG):-2040 PRM(KG):300           
+  109        264 KANCHANPUR C     UP64T6023        201661  1/4/2022 1  Truck Tare:106.40 Std.Tare:103.2Wt.Diff(KG):320 PRM(KG):300           
+  110         23 KANCHANPUR (A)   UP52F7105        201663  1/4/2022 1  Truck Tare:120.80 Std.Tare:115.9Wt.Diff(KG):490 PRM(KG):300           
+  111        128 BAITALPUR GATE   UP34AT0179       201667  1/4/2022 1  Truck Tare:115.90 Std.Tare:112Wt.Diff(KG):390 PRM(KG):300             
+  112         99 BASHGHATI        TR1003           201671  1/4/2022 1  Truck Tare:74.40 Std.Tare:70.5Wt.Diff(KG):390.000000000001 PRM(KG):300
+  113         85 BAJARAHA         OR04M0028        201619  1/4/2022 1  Truck Tare:99.70 Std.Tare:96.3Wt.Diff(KG):340 PRM(KG):300             
+  114        138 KARAUDI          TR1012           201680  1/4/2022 1  Truck Tare:80.00 Std.Tare:75.9Wt.Diff(KG):409.999999999999 PRM(KG):300
+  115          6 SOHANPUR         TR1002           201634  1/4/2022 1  Truck Tare:79.40 Std.Tare:75.4Wt.Diff(KG):400 PRM(KG):300             
+  116          6 SOHANPUR         TR1001           201636  1/4/2022 1  Truck Tare:72.30 Std.Tare:76.4Wt.Diff(KG):-410.000000000001 PRM(KG):30
+  117        128 BAITALPUR GATE   UP60J4980        201643  1/4/2022 1  Truck Tare:101.40 Std.Tare:98.2Wt.Diff(KG):320 PRM(KG):300            
+  118        264 KANCHANPUR C     UP52F3217        201652  1/4/2022 1  Truck Tare:100.80 Std.Tare:97.5Wt.Diff(KG):330 PRM(KG):300            
+  119        128 BAITALPUR GATE   UP60AT8963       201734  1/5/2022 1  Truck Tare:127.60 Std.Tare:124.5Wt.Diff(KG):310 PRM(KG):300           
+  120          4 RAMPUR BUZURG    TR1002           201691  1/5/2022 1  Truck Tare:79.40 Std.Tare:75.4Wt.Diff(KG):400 PRM(KG):300             
+  121        115 BANKATA          UP52BJ5070       201750  1/5/2022 1  Truck Tare:55.70 Std.Tare:72.9Wt.Diff(KG):-1720 PRM(KG):300           
+  122         88 LAR ROAD/PINDI   UP62T4971        201746  1/5/2022 1  Truck Tare:110.60 Std.Tare:107.2Wt.Diff(KG):340 PRM(KG):300           
+  123        115 BANKATA          UP52BJ5070       201695  1/5/2022 1  Truck Tare:55.50 Std.Tare:72.9Wt.Diff(KG):-1740 PRM(KG):300           
+  124         99 BASHGHATI        TR1003           201787  1/6/2022 1  Truck Tare:74.80 Std.Tare:70.5Wt.Diff(KG):430 PRM(KG):300             
+  125          4 RAMPUR BUZURG    TR1001           201767  1/6/2022 1  Truck Tare:72.40 Std.Tare:76.4Wt.Diff(KG):-400 PRM(KG):300            
+  126        264 KANCHANPUR C     UP52F2837        201794  1/6/2022 1  Truck Tare:98.20 Std.Tare:95Wt.Diff(KG):320 PRM(KG):300               
+  127        178 PARASIYA MISKAR  UP60AT8963       201790  1/6/2022 1  Truck Tare:127.80 Std.Tare:124.5Wt.Diff(KG):330 PRM(KG):300           
+  128          4 RAMPUR BUZURG    TR1001           201828  1/7/2022 1  Truck Tare:72.50 Std.Tare:76.4Wt.Diff(KG):-390.000000000001 PRM(KG):30
+  129          4 RAMPUR BUZURG    TR1008           201835  1/7/2022 1  Truck Tare:72.00 Std.Tare:78.2Wt.Diff(KG):-620 PRM(KG):300            
+  130          4 RAMPUR BUZURG    TR1002           201838  1/7/2022 1  Truck Tare:80.50 Std.Tare:75.4Wt.Diff(KG):509.999999999999 PRM(KG):300
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:6
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  131        115 BANKATA          UP52F4184        201819  1/7/2022 1  Truck Tare:103.70 Std.Tare:100.5Wt.Diff(KG):320 PRM(KG):300           
+  132          4 RAMPUR BUZURG    TR1001           201847  1/7/2022 1  Truck Tare:72.80 Std.Tare:76.4Wt.Diff(KG):-360.000000000001 PRM(KG):30
+  133        117 BAGHAUCH         UP52F4418        201852  1/7/2022 1  Truck Tare:111.30 Std.Tare:107.2Wt.Diff(KG):410 PRM(KG):300           
+  134         91 SUTAWAR          UP62T4971        201854  1/7/2022 1  Truck Tare:110.40 Std.Tare:107.2Wt.Diff(KG):320 PRM(KG):300           
+  135        178 PARASIYA MISKAR  UP60AT8963       201843  1/7/2022 1  Truck Tare:127.80 Std.Tare:124.5Wt.Diff(KG):330 PRM(KG):300           
+  136          4 RAMPUR BUZURG    TR1001           201866  1/8/2022 1  Truck Tare:72.80 Std.Tare:76.4Wt.Diff(KG):-360.000000000001 PRM(KG):30
+  137          4 RAMPUR BUZURG    TR1001           201873  1/8/2022 1  Truck Tare:72.70 Std.Tare:76.4Wt.Diff(KG):-370.000000000001 PRM(KG):30
+  138        138 KARAUDI          TR1002           201922  1/8/2022 1  Truck Tare:79.80 Std.Tare:75.4Wt.Diff(KG):439.999999999999 PRM(KG):300
+  139        117 BAGHAUCH         BR25A4449        201864  1/8/2022 1  Truck Tare:97.60 Std.Tare:94.1Wt.Diff(KG):350 PRM(KG):300             
+  140        117 BAGHAUCH         UP52F4418        201894  1/8/2022 1  Truck Tare:111.40 Std.Tare:107.2Wt.Diff(KG):420 PRM(KG):300           
+  141        128 BAITALPUR GATE   UP60T1265        201902  1/8/2022 1  Truck Tare:103.20 Std.Tare:99.3Wt.Diff(KG):390 PRM(KG):300            
+  142          6 SOHANPUR         TR1010           201906  1/8/2022 1  Truck Tare:72.20 Std.Tare:78.7Wt.Diff(KG):-650 PRM(KG):300            
+  143        253 KANKAPURA  B     UP52F2837        201923  1/8/2022 1  Truck Tare:98.10 Std.Tare:95Wt.Diff(KG):310 PRM(KG):300               
+  144         91 SUTAWAR          UP54T4950        201966  1/9/2022 1  Truck Tare:110.00 Std.Tare:113.9Wt.Diff(KG):-390 PRM(KG):300          
+  145        117 BAGHAUCH         UP52F4418        201969  1/9/2022 1  Truck Tare:111.00 Std.Tare:107.2Wt.Diff(KG):380 PRM(KG):300           
+  146        115 BANKATA          UP52F4184        201978  1/9/2022 1  Truck Tare:103.60 Std.Tare:100.5Wt.Diff(KG):310 PRM(KG):300           
+  147          6 SOHANPUR         TR1009           201940  1/9/2022 1  Truck Tare:78.20 Std.Tare:74Wt.Diff(KG):420 PRM(KG):300               
+  148          6 SOHANPUR         TR1001           201930  1/9/2022 1  Truck Tare:72.70 Std.Tare:76.4Wt.Diff(KG):-370.000000000001 PRM(KG):30
+  149         99 BASHGHATI        TR1003           201946  1/9/2022 1  Truck Tare:73.70 Std.Tare:70.5Wt.Diff(KG):320 PRM(KG):300             
+  150          6 SOHANPUR         TR1010           201947  1/9/2022 1  Truck Tare:72.80 Std.Tare:78.7Wt.Diff(KG):-590 PRM(KG):300            
+  151        264 KANCHANPUR C     UP52F2837        201952  1/9/2022 1  Truck Tare:98.10 Std.Tare:95Wt.Diff(KG):310 PRM(KG):300               
+  152         85 BAJARAHA         BR25A4449        201928  1/9/2022 1  Truck Tare:97.20 Std.Tare:94.1Wt.Diff(KG):310 PRM(KG):300             
+  153         23 KANCHANPUR (A)   UP52F4041        201943  1/9/2022 1  Truck Tare:105.20 Std.Tare:101.7Wt.Diff(KG):350 PRM(KG):300           
+  154         23 KANCHANPUR (A)   UP52F4041        202037  1/10/2022   Truck Tare:105.40 Std.Tare:101.7Wt.Diff(KG):370 PRM(KG):300           
+  155        115 BANKATA          UP52C9920        201988  1/10/2022   Truck Tare:55.80 Std.Tare:74.7Wt.Diff(KG):-1890 PRM(KG):300           
+  156         91 SUTAWAR          UP54D4950        201991  1/10/2022   Truck Tare:115.20 Std.Tare:111.8Wt.Diff(KG):340 PRM(KG):300           
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:7
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  157          6 SOHANPUR         TR1010           202010  1/10/2022   Truck Tare:72.90 Std.Tare:78.7Wt.Diff(KG):-579.999999999999 PRM(KG):30
+  158        117 BAGHAUCH         UP52F4418        202041  1/10/2022   Truck Tare:111.60 Std.Tare:107.2Wt.Diff(KG):440 PRM(KG):300           
+  159         23 KANCHANPUR (A)   UP53D9231        202046  1/10/2022   Truck Tare:99.70 Std.Tare:96.3Wt.Diff(KG):340 PRM(KG):300             
+  160          6 SOHANPUR         TR1009           201999  1/10/2022   Truck Tare:78.50 Std.Tare:74Wt.Diff(KG):450 PRM(KG):300               
+  161        263 SUNDARPUR        WB397563         202090  1/11/2022   Truck Tare:99.20 Std.Tare:95.5Wt.Diff(KG):370 PRM(KG):300             
+  162        128 BAITALPUR GATE   UP60AT8963       202093  1/11/2022   Truck Tare:127.60 Std.Tare:124.5Wt.Diff(KG):310 PRM(KG):300           
+  163        115 BANKATA          UP52BJ5070       202068  1/11/2022   Truck Tare:52.00 Std.Tare:72.9Wt.Diff(KG):-2090 PRM(KG):300           
+  164          4 RAMPUR BUZURG    TR1001           202065  1/11/2022   Truck Tare:79.60 Std.Tare:76.4Wt.Diff(KG):319.999999999998 PRM(KG):300
+  165         99 BASHGHATI        TR1008           202108  1/11/2022   Truck Tare:74.90 Std.Tare:78.2Wt.Diff(KG):-329.999999999999 PRM(KG):30
+  166        128 BAITALPUR GATE   UP60T1265        202086  1/11/2022   Truck Tare:103.00 Std.Tare:99.3Wt.Diff(KG):370 PRM(KG):300            
+  167          4 RAMPUR BUZURG    TR1009           202057  1/11/2022   Truck Tare:78.30 Std.Tare:74Wt.Diff(KG):430 PRM(KG):300               
+  168         85 BAJARAHA         UP52F4418        202079  1/11/2022   Truck Tare:111.10 Std.Tare:107.2Wt.Diff(KG):390 PRM(KG):300           
+  169         99 BASHGHATI        TR1003           202145  1/12/2022   Truck Tare:74.00 Std.Tare:70.5Wt.Diff(KG):350 PRM(KG):300             
+  170         14 RUDRAPUR         WB397563         202146  1/12/2022   Truck Tare:99.80 Std.Tare:95.5Wt.Diff(KG):430 PRM(KG):300             
+  171          6 SOHANPUR         TR1002           202135  1/12/2022   Truck Tare:79.70 Std.Tare:75.4Wt.Diff(KG):429.999999999999 PRM(KG):300
+  172        115 BANKATA          UP52BJ5070       202159  1/12/2022   Truck Tare:52.20 Std.Tare:72.9Wt.Diff(KG):-2070 PRM(KG):300           
+  173        115 BANKATA          UP52F4184        202155  1/12/2022   Truck Tare:103.60 Std.Tare:100.5Wt.Diff(KG):310 PRM(KG):300           
+  174          4 RAMPUR BUZURG    TR1009           202172  1/13/2022   Truck Tare:78.60 Std.Tare:74Wt.Diff(KG):459.999999999999 PRM(KG):300  
+  175        128 BAITALPUR GATE   UP60T1265        202194  1/13/2022   Truck Tare:103.80 Std.Tare:99.3Wt.Diff(KG):450 PRM(KG):300            
+  176        178 PARASIYA MISKAR  UP53D9231        202170  1/13/2022   Truck Tare:99.90 Std.Tare:96.3Wt.Diff(KG):360 PRM(KG):300             
+  177         23 KANCHANPUR (A)   UP53D9231        202201  1/13/2022   Truck Tare:99.40 Std.Tare:96.3Wt.Diff(KG):310 PRM(KG):300             
+  178        115 BANKATA          UP52F4184        202200  1/13/2022   Truck Tare:103.90 Std.Tare:100.5Wt.Diff(KG):340 PRM(KG):300           
+  179        115 BANKATA          UP52BJ5070       202222  1/14/2022   Truck Tare:52.10 Std.Tare:72.9Wt.Diff(KG):-2080 PRM(KG):300           
+  180        115 BANKATA          UP52C9920        202225  1/14/2022   Truck Tare:40.00 Std.Tare:74.7Wt.Diff(KG):-3470 PRM(KG):300           
+  181          6 SOHANPUR         TR1009           202233  1/14/2022   Truck Tare:78.90 Std.Tare:74Wt.Diff(KG):490.000000000001 PRM(KG):300  
+  182        115 BANKATA          UP52C9920        202213  1/14/2022   Truck Tare:40.10 Std.Tare:74.7Wt.Diff(KG):-3460 PRM(KG):300           
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:8
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  183        128 BAITALPUR GATE   UP60T1265        202256  1/14/2022   Truck Tare:102.90 Std.Tare:99.3Wt.Diff(KG):360 PRM(KG):300            
+  184        128 BAITALPUR GATE   UP60AT8963       202257  1/14/2022   Truck Tare:129.90 Std.Tare:124.5Wt.Diff(KG):540 PRM(KG):300           
+  185        117 BAGHAUCH         UP52F4418        202212  1/14/2022   Truck Tare:111.00 Std.Tare:107.2Wt.Diff(KG):380 PRM(KG):300           
+  186         99 BASHGHATI        TR1008           202253  1/14/2022   Truck Tare:74.90 Std.Tare:78.2Wt.Diff(KG):-329.999999999999 PRM(KG):30
+  187         85 BAJARAHA         UP52F4418        202272  1/15/2022   Truck Tare:111.00 Std.Tare:107.2Wt.Diff(KG):380 PRM(KG):300           
+  188        115 BANKATA          UP52BJ5070       202278  1/15/2022   Truck Tare:52.30 Std.Tare:72.9Wt.Diff(KG):-2060 PRM(KG):300           
+  189         85 BAJARAHA         UP52F4418        202309  1/15/2022   Truck Tare:111.10 Std.Tare:107.2Wt.Diff(KG):390 PRM(KG):300           
+  190        128 BAITALPUR GATE   UP60T1265        202299  1/15/2022   Truck Tare:102.40 Std.Tare:99.3Wt.Diff(KG):310 PRM(KG):300            
+  191        138 KARAUDI          TR1003           202293  1/15/2022   Truck Tare:77.60 Std.Tare:70.5Wt.Diff(KG):709.999999999999 PRM(KG):300
+  192         99 BASHGHATI        TR1008           202334  1/16/2022   Truck Tare:74.90 Std.Tare:78.2Wt.Diff(KG):-329.999999999999 PRM(KG):30
+  193        115 BANKATA          UP52BJ5070       202313  1/16/2022   Truck Tare:52.50 Std.Tare:72.9Wt.Diff(KG):-2040 PRM(KG):300           
+  194        117 BAGHAUCH         UP52F4418        202353  1/16/2022   Truck Tare:111.40 Std.Tare:107.2Wt.Diff(KG):420 PRM(KG):300           
+  195         95 PAKARIYAR        WB397563         202339  1/16/2022   Truck Tare:98.90 Std.Tare:95.5Wt.Diff(KG):340 PRM(KG):300             
+  196          6 SOHANPUR         TR1009           202370  1/17/2022   Truck Tare:77.20 Std.Tare:74Wt.Diff(KG):320 PRM(KG):300               
+  197        108 KARAUNA          UP52T0464        202379  1/17/2022   Truck Tare:107.70 Std.Tare:104.6Wt.Diff(KG):310 PRM(KG):300           
+  198        115 BANKATA          UP52C9920        202398  1/17/2022   Truck Tare:69.30 Std.Tare:74.7Wt.Diff(KG):-540 PRM(KG):300            
+  199        115 BANKATA          UP52BJ5070       202394  1/17/2022   Truck Tare:52.00 Std.Tare:72.9Wt.Diff(KG):-2090 PRM(KG):300           
+  200         99 BASHGHATI        TR1008           202397  1/17/2022   Truck Tare:74.60 Std.Tare:78.2Wt.Diff(KG):-360.000000000001 PRM(KG):30
+  201        138 KARAUDI          WB397563         202383  1/17/2022   Truck Tare:98.90 Std.Tare:95.5Wt.Diff(KG):340 PRM(KG):300             
+  202          4 RAMPUR BUZURG    TR1009           202414  1/18/2022   Truck Tare:77.10 Std.Tare:74Wt.Diff(KG):309.999999999999 PRM(KG):300  
+  203         99 BASHGHATI        TR1008           202436  1/18/2022   Truck Tare:74.70 Std.Tare:78.2Wt.Diff(KG):-350 PRM(KG):300            
+  204         85 BAJARAHA         UP52F4418        202434  1/18/2022   Truck Tare:111.20 Std.Tare:107.2Wt.Diff(KG):400 PRM(KG):300           
+  205        195 PURWA            UP60T1265        202432  1/18/2022   Truck Tare:102.50 Std.Tare:99.3Wt.Diff(KG):320 PRM(KG):300            
+  206        115 BANKATA          UP52BJ5070       202454  1/19/2022   Truck Tare:55.50 Std.Tare:72.9Wt.Diff(KG):-1740 PRM(KG):300           
+  207         99 BASHGHATI        TR1008           202472  1/19/2022   Truck Tare:74.50 Std.Tare:78.2Wt.Diff(KG):-370 PRM(KG):300            
+  208         85 BAJARAHA         UP52F4418        202487  1/19/2022   Truck Tare:111.40 Std.Tare:107.2Wt.Diff(KG):420 PRM(KG):300           
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:9
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  209        263 SUNDARPUR        WB397563         202478  1/19/2022   Truck Tare:98.90 Std.Tare:95.5Wt.Diff(KG):340 PRM(KG):300             
+  210        264 KANCHANPUR C     UP52F2837        202482  1/19/2022   Truck Tare:98.50 Std.Tare:95Wt.Diff(KG):350 PRM(KG):300               
+  211        128 BAITALPUR GATE   UP60J4980        202475  1/19/2022   Truck Tare:104.70 Std.Tare:101Wt.Diff(KG):370 PRM(KG):300             
+  212        112 PAINA/MARKARA    UP62T4971        202507  1/20/2022   Truck Tare:100.70 Std.Tare:107.2Wt.Diff(KG):-650 PRM(KG):300          
+  213        115 BANKATA          UP52BJ5070       202490  1/20/2022   Truck Tare:55.60 Std.Tare:72.9Wt.Diff(KG):-1730 PRM(KG):300           
+  214        128 BAITALPUR GATE   UP60J4980        202539  1/21/2022   Truck Tare:104.80 Std.Tare:101Wt.Diff(KG):380 PRM(KG):300             
+  215         99 BASHGHATI        TR1008           202529  1/21/2022   Truck Tare:71.50 Std.Tare:78.2Wt.Diff(KG):-670 PRM(KG):300            
+  216         85 BAJARAHA         UP52F4418        202527  1/21/2022   Truck Tare:111.20 Std.Tare:107.2Wt.Diff(KG):400 PRM(KG):300           
+  217        115 BANKATA          UP52BJ5070       202525  1/21/2022   Truck Tare:53.70 Std.Tare:72.9Wt.Diff(KG):-1920 PRM(KG):300           
+  218        264 KANCHANPUR C     UP52F2837        202555  1/22/2022   Truck Tare:98.20 Std.Tare:95Wt.Diff(KG):320 PRM(KG):300               
+  219        117 BAGHAUCH         UP52F4418        202556  1/22/2022   Truck Tare:111.20 Std.Tare:107.2Wt.Diff(KG):400 PRM(KG):300           
+  220        115 BANKATA          UP52BJ5070       202560  1/22/2022   Truck Tare:53.60 Std.Tare:72.9Wt.Diff(KG):-1930 PRM(KG):300           
+  221        138 KARAUDI          TR1014           202561  1/22/2022   Truck Tare:79.70 Std.Tare:75.8Wt.Diff(KG):390 PRM(KG):300             
+  222        115 BANKATA          UP52C9920        202548  1/22/2022   Truck Tare:70.20 Std.Tare:74.7Wt.Diff(KG):-450 PRM(KG):300            
+  223        115 BANKATA          UP52BJ5070       202586  1/22/2022   Truck Tare:53.90 Std.Tare:72.9Wt.Diff(KG):-1900 PRM(KG):300           
+  224         99 BASHGHATI        TR1012           202574  1/22/2022   Truck Tare:70.50 Std.Tare:75.6Wt.Diff(KG):-509.999999999999 PRM(KG):30
+  225         85 BAJARAHA         UP52F4418        202577  1/22/2022   Truck Tare:111.10 Std.Tare:107.2Wt.Diff(KG):390 PRM(KG):300           
+  226         99 BASHGHATI        TR1014           202579  1/22/2022   Truck Tare:80.40 Std.Tare:75.8Wt.Diff(KG):460.000000000001 PRM(KG):300
+  227        264 KANCHANPUR C     UP52F2837        202582  1/22/2022   Truck Tare:98.20 Std.Tare:95Wt.Diff(KG):320 PRM(KG):300               
+  228        128 BAITALPUR GATE   UP60J4980        202564  1/22/2022   Truck Tare:104.20 Std.Tare:101Wt.Diff(KG):320 PRM(KG):300             
+  229          4 RAMPUR BUZURG    TR1014           202594  1/23/2022   Truck Tare:80.00 Std.Tare:75.8Wt.Diff(KG):420 PRM(KG):300             
+  230        115 BANKATA          UP52BJ5070       202617  1/23/2022   Truck Tare:53.80 Std.Tare:72.9Wt.Diff(KG):-1910 PRM(KG):300           
+  231        264 KANCHANPUR C     UP52F2837        202638  1/24/2022   Truck Tare:98.10 Std.Tare:95Wt.Diff(KG):310 PRM(KG):300               
+  232        128 BAITALPUR GATE   UP60J4980        202625  1/24/2022   Truck Tare:104.10 Std.Tare:101Wt.Diff(KG):310 PRM(KG):300             
+  233         85 BAJARAHA         UP52F4418        202666  1/25/2022   Truck Tare:110.70 Std.Tare:107.2Wt.Diff(KG):350 PRM(KG):300           
+  234        115 BANKATA          UP52BJ5070       202670  1/25/2022   Truck Tare:54.80 Std.Tare:72.9Wt.Diff(KG):-1810 PRM(KG):300           
+
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+  Tare Weight Difference more than 3 Qtls. of a Particular Centre Truck  as compared to its Standard Tare Weight.txt                     
+                                                  Season :2020-21
+FROM DATE  :08/12/2021    TO DATE 08/01/2023  TIME :01:43
+DATE       :08/12/2022                                                                      Page No.:10
+==============================================================================================================================================
+ Sno. CentreCode/Name             Truck No.      TareSlip   Tare Date  Remarks
+==============================================================================================================================================
+  235        115 BANKATA          UP52C9920        202676  1/26/2022   Truck Tare:69.50 Std.Tare:74.7Wt.Diff(KG):-520 PRM(KG):300            
+  236         85 BAJARAHA         UP52F4418        202692  1/26/2022   Truck Tare:111.80 Std.Tare:107.2Wt.Diff(KG):460 PRM(KG):300           
+  237        264 KANCHANPUR C     UP52F2837        202685  1/26/2022   Truck Tare:98.60 Std.Tare:95Wt.Diff(KG):360 PRM(KG):300               
+  238        264 KANCHANPUR C     UP52F2837        202713  1/28/2022   Truck Tare:99.00 Std.Tare:95Wt.Diff(KG):400 PRM(KG):300               

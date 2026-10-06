@@ -1,0 +1,26 @@
+                                        Token Issued for which gross weighed taken but tare not done - Gate Cane
+From Date: 05/11/2023     TO Date: 05/11/2023     
+Run Date : 05/11/2023                                                       Page: 1
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<--- GROSS WEIGHMENT --->  <------- TOKEN --------->   <------- Village ------->     <------- Grower -------->    Indent       Mode of        Gross        Gross
+Slip No   Date       Time  Number     Date        Time Code  Name                    Code  Name                   Number       Supply         Weight       Clerk
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   300077 05/11/2023 1250     300077  05/11/2023  1231  10002 ABIDNAGAR DUNDLI      28701  MAHENDRA               100093171321 TRIPLLER-36          61.15  DEEPAK    
+   200419 05/11/2023 1309     200417  05/11/2023  1135  10029 BHADRAPUR             12297  YOGANDER SINGH         100943172224 CART-18              52.75  DEEPAK    
+   200420 05/11/2023 1310     200418  05/11/2023  1136  10153 NOORPUR                  39  MANISH KUMAR           100933170393 CART-18              46.50  HARSH     
+   300080 05/11/2023 1310     300080  05/11/2023  1233  10083 JAMALPUR              20303  VIPIN KUMAR            100003172447 TRIPLLER-36          65.35  DEEPAK    
+   200421 05/11/2023 1312     200419  05/11/2023  1136  10177 RAMOROOP PUR          20000  RAGUNANDAN             100513173125 TRIPLLER-27          52.55  HARSH     
+   300082 05/11/2023 1313     300083  05/11/2023  1243  10083 JAMALPUR              20203  NIRANJAN               100653172416 TRIPLLER-36          59.15  DEEPAK    
+   200422 05/11/2023 1313     200420  05/11/2023  1137  10194 SAIDPUR               20807  MANJU LATA             100653174517 TRIPLLER-27          45.95  HARSH     
+   300083 05/11/2023 1314     300084  05/11/2023  1250  10054 DHAROOPUR             13871  RAJEEV KUMAR           100663173432 TRIPLLER-36          93.45  DEEPAK    
+   200423 05/11/2023 1315     200421  05/11/2023  1138  10008 ALAM PUR ADVA         20505  DINESH KUMAR           100873173962 TRIPLLER-27          54.40  HARSH     
+   300084 05/11/2023 1316     300085  05/11/2023  1253  10055 DHEEKLI               20301  ASUTOS TIYAGI          100363171517 TRIPLLER-36          59.15  DEEPAK    
+   200424 05/11/2023 1317     200422  05/11/2023  1138  10177 RAMOROOP PUR             95  NIPENDRA KUMAR         100143171938 TRIPLLER-27          56.85  HARSH     
+   300085 05/11/2023 1318     300086  05/11/2023  1256  10130 MOR MAKDUMPUR         20102  SANJAY KUMAR           100923171797 TRIPLLER-36          57.15  DEEPAK    
+   200425 05/11/2023 1318     200423  05/11/2023  1140  10171 PURENI DURVESHPUR     20603  JAGDISH SINFH          100863174447 TRIPLLER-27          51.25  HARSH     
+   300086 05/11/2023 1320     300087  05/11/2023  1302  10166 PITUPURA              20704  UMMED SINGH            100593173722 TROLLY-54            88.40  DEEPAK    
+   200426 05/11/2023 1320     200424  05/11/2023  1141  10155 PANHERI               21715  MAHENDRA SINGH         100953173040 TRIPLLER-27          49.05  HARSH     
+   300087 05/11/2023 1321     300088  05/11/2023  1309  10083 JAMALPUR              20203  VIJAYPAL SINGH         100283172368 TRIPLLER-36          61.75  DEEPAK    
+   200427 05/11/2023 1321     200425  05/11/2023  1141  10029 BHADRAPUR             46175  RATNA                  100573170118 CART-18              55.10  HARSH     
+   200428 05/11/2023 1323     200426  05/11/2023  1141  10153 NOORPUR               28708  JAY VEER SINGH         100803170422 CART-18              63.40  HARSH     
+   200429 05/11/2023 1324     200428  05/11/2023  1142  10070 HASUPURA              20310  VIJENDRA               100023173550 TRIPLLER-27          46.90  HARSH     

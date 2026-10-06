@@ -1,0 +1,3909 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CEC2C885-AB92-4385-9985-8E3949E550C0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CaneDevelopment</RootNamespace>
+    <AssemblyName>Weight</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>D:\outer\exe\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <AutorunEnabled>true</AutorunEnabled>
+    <ApplicationRevision>4</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\logo.png.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>6638D690221CBAE2C2BFA87FFAEA025F83A61658</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>CaneDevelopment_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClosedXML, Version=0.92.1.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x64\Debug\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DocumentFormat.OpenXml, Version=2.7.2.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.2.7.2\lib\net40\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net40\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net40\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.0.3.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.0.3\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="FastMember.Signed, Version=1.3.0.0, Culture=neutral, PublicKeyToken=9e8f22703bef9a29, processorArchitecture=MSIL">
+      <HintPath>..\packages\FastMember.Signed.1.3.0\lib\net45\FastMember.Signed.dll</HintPath>
+    </Reference>
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="LibVLCSharp, Version=3.10.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\LibVLCSharp.3.10.1\lib\net40\LibVLCSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="LibVLCSharp.WinForms, Version=3.10.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\LibVLCSharp.WinForms.3.10.1\lib\net40\LibVLCSharp.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions.Desktop, Version=1.0.168.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.Desktop.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.9.0.1\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.122.19.1, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x64\Debug\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="Symbol.RFID3.Host, Version=1.2.0.0, Culture=neutral, PublicKeyToken=68ec8db391f150ca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x64\Debug\Symbol.RFID3.Host.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\netstandard1.0\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UHFReader18CSharp">
+      <HintPath>bin\x64\Debug\UHFReader18CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Vlc.DotNet.Core, Version=3.1.0.0, Culture=neutral, PublicKeyToken=84529da31f4eb963, processorArchitecture=MSIL">
+      <HintPath>..\packages\Vlc.DotNet.Core.3.1.0\lib\net45\Vlc.DotNet.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Vlc.DotNet.Core.Interops, Version=3.1.0.0, Culture=neutral, PublicKeyToken=84529da31f4eb963, processorArchitecture=MSIL">
+      <HintPath>..\packages\Vlc.DotNet.Core.Interops.3.1.0\lib\net45\Vlc.DotNet.Core.Interops.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Check Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Check Form.Designer.cs">
+      <DependentUpon>Check Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DebugPreCal.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DebugPreCal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Delete.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Delete.Designer.cs">
+      <DependentUpon>Delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTextReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTextReport.Designer.cs">
+      <DependentUpon>frmTextReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Global.cs" />
+    <Compile Include="GroupActionItem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GroupActionItem.Designer.cs">
+      <DependentUpon>GroupActionItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="RadioListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CentreWiseMillPurchiSrno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\CentreWiseMillPurchiSrno.designer.cs">
+      <DependentUpon>CentreWiseMillPurchiSrno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\CrushReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\CrushReport.Designer.cs">
+      <DependentUpon>CrushReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWt.designer.cs">
+      <DependentUpon>ActualGrossWtislessthanMinGrossWt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWtinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWtinRecipt.designer.cs">
+      <DependentUpon>ActualGrossWtislessthanMinGrossWtinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWt .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWt .designer.cs">
+      <DependentUpon>ActualGrossWtisMorethanMaxGrossWt .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWtinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWtinRecipt.designer.cs">
+      <DependentUpon>ActualGrossWtisMorethanMaxGrossWtinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTareWtislessthanMinTareWt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTareWtislessthanMinTareWt.designer.cs">
+      <DependentUpon>ActualTareWtislessthanMinTareWt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTareWtisMorethanMaxTareWt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTareWtisMorethanMaxTareWt.Designer.cs">
+      <DependentUpon>ActualTareWtisMorethanMaxTareWt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTRWtisLessthanMinTRWtinRecipt .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTRWtisLessthanMinTRWtinRecipt .designer.cs">
+      <DependentUpon>ActualTRWtisLessthanMinTRWtinRecipt .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTRWtisMorethanMaxTRWtinRecipt .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ActualTRWtisMorethanMaxTRWtinRecipt .designer.cs">
+      <DependentUpon>ActualTRWtisMorethanMaxTRWtinRecipt .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\AllinoneReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\AllinoneReports.designer.cs">
+      <DependentUpon>AllinoneReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\CentretrucklastTrAndnextTokenTime.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\CentretrucklastTrAndnextTokenTime.designer.cs">
+      <DependentUpon>CentretrucklastTrAndnextTokenTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ChallanPendingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ChallanPendingReport.designer.cs">
+      <DependentUpon>ChallanPendingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ConsecutiveGrossWeightDiffrencePurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\ConsecutiveGrossWeightDiffrencePurchase.designer.cs">
+      <DependentUpon>ConsecutiveGrossWeightDiffrencePurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutesinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutesinRecipt.designer.cs">
+      <DependentUpon>DiffingrosstareMintimeinminutesinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMorethantimeinHoursinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMorethantimeinHoursinRecipt.designer.cs">
+      <DependentUpon>DiffingrosstareMorethantimeinHoursinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstaretimeMorethaninhour.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstaretimeMorethaninhour.designer.cs">
+      <DependentUpon>DiffingrosstaretimeMorethaninhour.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutes.designer.cs">
+      <DependentUpon>DiffingrosstareMintimeinminutes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmuminMinutesinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmuminMinutesinRecipt.designer.cs">
+      <DependentUpon>DiffinTokenAndGrossTimeminmuminMinutesinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmumthXhour.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmumthXhour.designer.cs">
+      <DependentUpon>DiffinTokenAndGrossTimeminmumthXhour.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeMorethanXhourinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeMorethanXhourinRecipt.designer.cs">
+      <DependentUpon>DiffinTokenAndGrossTimeMorethanXhourinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimemorethXhour.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\DiffinTokenAndGrossTimemorethXhour.designer.cs">
+      <DependentUpon>DiffinTokenAndGrossTimemorethXhour.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\GrossWeightDiffrenceinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\GrossWeightDiffrenceinRecipt.designer.cs">
+      <DependentUpon>GrossWeightDiffrenceinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyCaneArrivalinNos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyCaneArrivalinNos.designer.cs">
+      <DependentUpon>HourlyCaneArrivalinNos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyCaneArrivalinQtls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyCaneArrivalinQtls.designer.cs">
+      <DependentUpon>HourlyCaneArrivalinQtls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyUnloadedVechicles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\HourlyUnloadedVechicles.designer.cs">
+      <DependentUpon>HourlyUnloadedVechicles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\Morethanoneweighmentfor particulargrowerinaday.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\Morethanoneweighmentfor particulargrowerinaday.designer.cs">
+      <DependentUpon>Morethanoneweighmentfor particulargrowerinaday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\TareWeightDifferenceinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\TareWeightDifferenceinRecipt.designer.cs">
+      <DependentUpon>TareWeightDifferenceinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\UnserialTokenToGrossinPurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\UnserialTokenToGrossinPurchase.designer.cs">
+      <DependentUpon>UnserialTokenToGrossinPurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\UnserialTokenToGrossinRecipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\UnserialTokenToGrossinRecipt.designer.cs">
+      <DependentUpon>UnserialTokenToGrossinRecipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\VarietyChangedform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExceptionalReports\VarietyChangedform.designer.cs">
+      <DependentUpon>VarietyChangedform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\frmCentreWiseCaneReceiptsSumm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\frmCentreWiseCaneReceiptsSumm.designer.cs">
+      <DependentUpon>frmCentreWiseCaneReceiptsSumm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\frmDailyCrushingReoprt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\frmDailyCrushingReoprt.designer.cs">
+      <DependentUpon>frmDailyCrushingReoprt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FrmHourlyCrushingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\FrmHourlyCrushingReport.designer.cs">
+      <DependentUpon>FrmHourlyCrushingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\HourlyCrusingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\HourlyCrusingReport.Designer.cs">
+      <DependentUpon>HourlyCrusingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\OtherWReport\OtherWeightReportXML.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\OtherWReport\OtherWeightReportXML.designer.cs">
+      <DependentUpon>OtherWeightReportXML.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\OtherWReport\OtherWeightReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\OtherWReport\OtherWeightReport.designer.cs">
+      <DependentUpon>OtherWeightReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\CentrePurchaseSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\CentrePurchaseSummary.designer.cs">
+      <DependentUpon>CentrePurchaseSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\CrushingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\CrushingReport.designer.cs">
+      <DependentUpon>CrushingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\HCrusingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\PurchaseReports\HCrusingReport.designer.cs">
+      <DependentUpon>HCrusingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReturnBankSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ReturnBankSummary.Designer.cs">
+      <DependentUpon>ReturnBankSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TransBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\TransBill.designer.cs">
+      <DependentUpon>TransBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PresssMudBookingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\PresssMudBookingReport.designer.cs">
+      <DependentUpon>PresssMudBookingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TransBillProcess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\TransBillProcess.designer.cs">
+      <DependentUpon>TransBillProcess.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TransporterReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\TransporterReport.Designer.cs">
+      <DependentUpon>TransporterReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\WieghtmentSheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\WieghtmentSheet.Designer.cs">
+      <DependentUpon>WieghtmentSheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\WReport\CentreTarePending.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\WReport\CentreTarePending.Designer.cs">
+      <DependentUpon>CentreTarePending.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\WReport\GrossPending.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\WReport\GrossPending.Designer.cs">
+      <DependentUpon>GrossPending.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\WReport\TarePending.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\WReport\TarePending.Designer.cs">
+      <DependentUpon>TarePending.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\WReport\TokenPending.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\WReport\TokenPending.Designer.cs">
+      <DependentUpon>TokenPending.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\YardPosition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\YardPosition.Designer.cs">
+      <DependentUpon>YardPosition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Savebtn.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Savebtn.Designer.cs">
+      <DependentUpon>Savebtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ServerConnection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServerConnection.Designer.cs">
+      <DependentUpon>ServerConnection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="SplaceScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplaceScreen.Designer.cs">
+      <DependentUpon>SplaceScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\ChangePassword.Designer.cs">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\RemoveAction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\RemoveAction.Designer.cs">
+      <DependentUpon>RemoveAction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\SetActions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\SetActions.Designer.cs">
+      <DependentUpon>SetActions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\ShowUserActions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\ShowUserActions.Designer.cs">
+      <DependentUpon>ShowUserActions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\UserActions.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserManagement\UserActions.Designer.cs">
+      <DependentUpon>UserActions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\UserRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\UserRole.Designer.cs">
+      <DependentUpon>UserRole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement\UserRoleGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement\UserRoleGroup.Designer.cs">
+      <DependentUpon>UserRoleGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\AbnormalAppRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\AbnormalAppRights.Designer.cs">
+      <DependentUpon>AbnormalAppRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\HTTPCam.cs" />
+    <Compile Include="Weighments\Other\ENQ_NonEx.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\ENQ_NonEx.designer.cs">
+      <DependentUpon>ENQ_NonEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\ENQ_Ex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\ENQ_Ex.designer.cs">
+      <DependentUpon>ENQ_Ex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Commercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Commercial.designer.cs">
+      <DependentUpon>Oth_Commercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_FLDispatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_FLDispatch.designer.cs">
+      <DependentUpon>Oth_FLDispatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Dispatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Dispatch.designer.cs">
+      <DependentUpon>Oth_Dispatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\CardReissuance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\CardReissuance.designer.cs">
+      <DependentUpon>CardReissuance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_CardMST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_CardMST.Designer.cs">
+      <DependentUpon>Oth_CardMST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\AnprCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\AnprCheck.Designer.cs">
+      <DependentUpon>AnprCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImgExit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImgExit.Designer.cs">
+      <DependentUpon>PrintImgExit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImgGatePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImgGatePass.Designer.cs">
+      <DependentUpon>PrintImgGatePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\RWDev1.cs" />
+    <Compile Include="Weighments\Other\RWDev2.cs" />
+    <Compile Include="Weighments\Other\VendorMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\VendorMaster.Designer.cs">
+      <DependentUpon>VendorMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Other_license.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Other_license.Designer.cs">
+      <DependentUpon>Other_license.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\PrintImg.Designer.cs">
+      <DependentUpon>PrintImg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\VerifyGross.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\VerifyGross.Designer.cs">
+      <DependentUpon>VerifyGross.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Truck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Truck.designer.cs">
+      <DependentUpon>Truck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\OtherWeightmentPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\OtherWeightmentPrint.Designer.cs">
+      <DependentUpon>OtherWeightmentPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Grower.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Grower.designer.cs">
+      <DependentUpon>Grower.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\GrowerMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\GrowerMaster.designer.cs">
+      <DependentUpon>GrowerMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Dalmia_Oth_GatePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Dalmia_Oth_GatePass.Designer.cs">
+      <DependentUpon>Dalmia_Oth_GatePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\DalmiaOth_SugarWeight.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\DalmiaOth_SugarWeight.designer.cs">
+      <DependentUpon>DalmiaOth_SugarWeight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\VillageMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\VillageMaster.designer.cs">
+      <DependentUpon>VillageMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\OfficerMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\OfficerMaster.designer.cs">
+      <DependentUpon>OfficerMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ChangePassword.Designer.cs">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\MillPurSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\MillPurSearch.Designer.cs">
+      <DependentUpon>MillPurSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\GrossEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\GrossEnquiry.Designer.cs">
+      <DependentUpon>GrossEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\IssuedQuery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\IssuedQuery.Designer.cs">
+      <DependentUpon>IssuedQuery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\OverWeightEnq.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\OverWeightEnq.designer.cs">
+      <DependentUpon>OverWeightEnq.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TruckdatEnq.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TruckdatEnq.Designer.cs">
+      <DependentUpon>TruckdatEnq.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\ChallanEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\ChallanEnquiry.Designer.cs">
+      <DependentUpon>ChallanEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TruckTokenEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TruckTokenEnquiry.Designer.cs">
+      <DependentUpon>TruckTokenEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TokenEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Enquiry\TokenEnquiry.Designer.cs">
+      <DependentUpon>TokenEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\GiraGanna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\GiraGanna.designer.cs">
+      <DependentUpon>GiraGanna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseGrossCaneWeighment_Gola.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseGrossCaneWeighment_Gola.Designer.cs">
+      <DependentUpon>MPurchaseGrossCaneWeighment_Gola.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentreMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentreMaster.designer.cs">
+      <DependentUpon>CentreMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ModeMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ModeMaster.designer.cs">
+      <DependentUpon>ModeMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_AbnormalRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_AbnormalRights.Designer.cs">
+      <DependentUpon>Oth_AbnormalRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\OtherTokenEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\OtherTokenEnquiry.Designer.cs">
+      <DependentUpon>OtherTokenEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Abnormal_Allow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Abnormal_Allow.Designer.cs">
+      <DependentUpon>Oth_Abnormal_Allow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_GatePassSmart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_GatePassSmart.Designer.cs">
+      <DependentUpon>Oth_GatePassSmart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Reprint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Reprint.designer.cs">
+      <DependentUpon>Oth_Reprint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Cancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_Cancel.designer.cs">
+      <DependentUpon>Oth_Cancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeightSmart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeightSmart.designer.cs">
+      <DependentUpon>Oth_SugarWeightSmart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeightWT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeightWT.designer.cs">
+      <DependentUpon>Oth_SugarWeightWT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeight.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_SugarWeight.designer.cs">
+      <DependentUpon>Oth_SugarWeight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_GatePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_GatePass.Designer.cs">
+      <DependentUpon>Oth_GatePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Other_ItemMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Other_ItemMaster.Designer.cs">
+      <DependentUpon>Other_ItemMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Dist\Dist_Weight.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Dist\Dist_Weight.designer.cs">
+      <DependentUpon>Dist_Weight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Dist\Dist_GatePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Dist\Dist_GatePass.Designer.cs">
+      <DependentUpon>Dist_GatePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\OtherExit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\OtherExit.Designer.cs">
+      <DependentUpon>OtherExit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PressmudSpecial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PressmudSpecial.Designer.cs">
+      <DependentUpon>PressmudSpecial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PressmudCancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PressmudCancel.Designer.cs">
+      <DependentUpon>PressmudCancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Pressmud.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Pressmud.Designer.cs">
+      <DependentUpon>Pressmud.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchyPorting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchyPorting.Designer.cs">
+      <DependentUpon>PurchyPorting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\SugarSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\SugarSales.Designer.cs">
+      <DependentUpon>SugarSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ServerPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ServerPrint.Designer.cs">
+      <DependentUpon>ServerPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\UserRelease.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\UserRelease.Designer.cs">
+      <DependentUpon>UserRelease.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ManualTokenNo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ManualTokenNo.Designer.cs">
+      <DependentUpon>ManualTokenNo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Abnormal_Allow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Abnormal_Allow.Designer.cs">
+      <DependentUpon>Abnormal_Allow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\AbnormalRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\AbnormalRights.Designer.cs">
+      <DependentUpon>AbnormalRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\MyCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Weighments\ValidateYard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ValidateYard.Designer.cs">
+      <DependentUpon>ValidateYard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ValidateCounter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ValidateCounter.Designer.cs">
+      <DependentUpon>ValidateCounter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\UserMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\UserMaster.Designer.cs">
+      <DependentUpon>UserMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ActionUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ActionUser.Designer.cs">
+      <DependentUpon>ActionUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\AsignCardNumber.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\AsignCardNumber.designer.cs">
+      <DependentUpon>AsignCardNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CancelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CancelForm.Designer.cs">
+      <DependentUpon>CancelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CaneReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CaneReceipt.designer.cs">
+      <DependentUpon>CaneReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CardFree.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CardFree.Designer.cs">
+      <DependentUpon>CardFree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentreCancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentreCancel.designer.cs">
+      <DependentUpon>CentreCancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentreReprint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentreReprint.Designer.cs">
+      <DependentUpon>CentreReprint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentrePurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentrePurchase.Designer.cs">
+      <DependentUpon>CentrePurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\EntrySummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\EntrySummary.Designer.cs">
+      <DependentUpon>EntrySummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\FindModeSupply.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\FindModeSupply.designer.cs">
+      <DependentUpon>FindModeSupply.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\FindTransporter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\FindTransporter.designer.cs">
+      <DependentUpon>FindTransporter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\FindTruckMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\FindTruckMaster.designer.cs">
+      <DependentUpon>FindTruckMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\FrmAdviceReverse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\FrmAdviceReverse.Designer.cs">
+      <DependentUpon>FrmAdviceReverse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\GatePurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\GatePurchase.Designer.cs">
+      <DependentUpon>GatePurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\GrossWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\GrossWeighment.designer.cs">
+      <DependentUpon>GrossWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Katta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Katta.designer.cs">
+      <DependentUpon>Katta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MGrossWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MGrossWeighment.designer.cs">
+      <DependentUpon>MGrossWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseTokenCaneWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseTokenCaneWeighment.Designer.cs">
+      <DependentUpon>MPurchaseTokenCaneWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseGrossCaneWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseGrossCaneWeighment.Designer.cs">
+      <DependentUpon>MPurchaseGrossCaneWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MToken.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MToken.designer.cs">
+      <DependentUpon>MToken.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseTareCaneWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MPurchaseTareCaneWeighment.Designer.cs">
+      <DependentUpon>MPurchaseTareCaneWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Manual\MTareWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Manual\MTareWeighment.designer.cs">
+      <DependentUpon>MTareWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\MillPurchyPaymentLock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\MillPurchyPaymentLock.Designer.cs">
+      <DependentUpon>MillPurchyPaymentLock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ModeOfSupply.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ModeOfSupply.designer.cs">
+      <DependentUpon>ModeOfSupply.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ActionMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ActionMenu.Designer.cs">
+      <DependentUpon>ActionMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\ParameterSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\ParameterSetting.Designer.cs">
+      <DependentUpon>ParameterSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentreExit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentreExit.Designer.cs">
+      <DependentUpon>CentreExit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseCancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseCancel.designer.cs">
+      <DependentUpon>PurchaseCancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseReprint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseReprint.Designer.cs">
+      <DependentUpon>PurchaseReprint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseGrossCaneWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseGrossCaneWeighment.Designer.cs">
+      <DependentUpon>PurchaseGrossCaneWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\CentreReIssuance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\CentreReIssuance.designer.cs">
+      <DependentUpon>CentreReIssuance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseTareCaneWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseTareCaneWeighment.Designer.cs">
+      <DependentUpon>PurchaseTareCaneWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseExit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseExit.Designer.cs">
+      <DependentUpon>PurchaseExit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseTokenCaneWeighment .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseTokenCaneWeighment .Designer.cs">
+      <DependentUpon>PurchaseTokenCaneWeighment .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchyCancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchyCancel.designer.cs">
+      <DependentUpon>PurchyCancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchyModification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchyModification.Designer.cs">
+      <DependentUpon>PurchyModification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchyPrintingSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchyPrintingSetting.Designer.cs">
+      <DependentUpon>PurchyPrintingSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\RecieptCancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\RecieptCancel.Designer.cs">
+      <DependentUpon>RecieptCancel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\SetPort.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\SetPort.Designer.cs">
+      <DependentUpon>SetPort.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\TareWeighment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\TareWeighment.designer.cs">
+      <DependentUpon>TareWeighment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Token.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Token.designer.cs">
+      <DependentUpon>Token.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\TokenVideoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\TokenVideoForm.Designer.cs">
+      <DependentUpon>TokenVideoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Transporter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Transporter.designer.cs">
+      <DependentUpon>Transporter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\TruckMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\TruckMaster.designer.cs">
+      <DependentUpon>TruckMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\UsbPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\UsbPrint.Designer.cs">
+      <DependentUpon>UsbPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\PurchaseReIssuance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\PurchaseReIssuance.designer.cs">
+      <DependentUpon>PurchaseReIssuance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\WeighmentsEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\WeighmentsEnquiry.designer.cs">
+      <DependentUpon>WeighmentsEnquiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\AbnormalControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\AbnormalControl.Designer.cs">
+      <DependentUpon>AbnormalControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\WeightmentParamUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\WeightmentParamUser.Designer.cs">
+      <DependentUpon>WeightmentParamUser.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Check Form.resx">
+      <DependentUpon>Check Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Delete.resx">
+      <DependentUpon>Delete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTextReport.resx">
+      <DependentUpon>frmTextReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GroupActionItem.resx">
+      <DependentUpon>GroupActionItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CentreWiseMillPurchiSrno.resx">
+      <DependentUpon>CentreWiseMillPurchiSrno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CrushReport.resx">
+      <DependentUpon>CrushReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWt.resx">
+      <DependentUpon>ActualGrossWtislessthanMinGrossWt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualGrossWtislessthanMinGrossWtinRecipt.resx">
+      <DependentUpon>ActualGrossWtislessthanMinGrossWtinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWt .resx">
+      <DependentUpon>ActualGrossWtisMorethanMaxGrossWt .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualGrossWtisMorethanMaxGrossWtinRecipt.resx">
+      <DependentUpon>ActualGrossWtisMorethanMaxGrossWtinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualTareWtislessthanMinTareWt.resx">
+      <DependentUpon>ActualTareWtislessthanMinTareWt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualTareWtisMorethanMaxTareWt.resx">
+      <DependentUpon>ActualTareWtisMorethanMaxTareWt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualTRWtisLessthanMinTRWtinRecipt .resx">
+      <DependentUpon>ActualTRWtisLessthanMinTRWtinRecipt .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ActualTRWtisMorethanMaxTRWtinRecipt .resx">
+      <DependentUpon>ActualTRWtisMorethanMaxTRWtinRecipt .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\AllinoneReports.resx">
+      <DependentUpon>AllinoneReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\CentretrucklastTrAndnextTokenTime.resx">
+      <DependentUpon>CentretrucklastTrAndnextTokenTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ChallanPendingReport.resx">
+      <DependentUpon>ChallanPendingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\ConsecutiveGrossWeightDiffrencePurchase.resx">
+      <DependentUpon>ConsecutiveGrossWeightDiffrencePurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutesinRecipt.resx">
+      <DependentUpon>DiffingrosstareMintimeinminutesinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffingrosstareMorethantimeinHoursinRecipt.resx">
+      <DependentUpon>DiffingrosstareMorethantimeinHoursinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffingrosstaretimeMorethaninhour.resx">
+      <DependentUpon>DiffingrosstaretimeMorethaninhour.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffingrosstareMintimeinminutes.resx">
+      <DependentUpon>DiffingrosstareMintimeinminutes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resx">
+      <DependentUpon>DiffinTokenAndGrossTimeminmuminMinutesinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeminmumthXhour.resx">
+      <DependentUpon>DiffinTokenAndGrossTimeminmumthXhour.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffinTokenAndGrossTimeMorethanXhourinRecipt.resx">
+      <DependentUpon>DiffinTokenAndGrossTimeMorethanXhourinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\DiffinTokenAndGrossTimemorethXhour.resx">
+      <DependentUpon>DiffinTokenAndGrossTimemorethXhour.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\GrossWeightDiffrenceinRecipt.resx">
+      <DependentUpon>GrossWeightDiffrenceinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\HourlyCaneArrivalinNos.resx">
+      <DependentUpon>HourlyCaneArrivalinNos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\HourlyCaneArrivalinQtls.resx">
+      <DependentUpon>HourlyCaneArrivalinQtls.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\HourlyUnloadedVechicles.resx">
+      <DependentUpon>HourlyUnloadedVechicles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\Morethanoneweighmentfor particulargrowerinaday.resx">
+      <DependentUpon>Morethanoneweighmentfor particulargrowerinaday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\TareWeightDifferenceinRecipt.resx">
+      <DependentUpon>TareWeightDifferenceinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\UnserialTokenToGrossinPurchase.resx">
+      <DependentUpon>UnserialTokenToGrossinPurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\UnserialTokenToGrossinRecipt.resx">
+      <DependentUpon>UnserialTokenToGrossinRecipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExceptionalReports\VarietyChangedform.resx">
+      <DependentUpon>VarietyChangedform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\frmCentreWiseCaneReceiptsSumm.resx">
+      <DependentUpon>frmCentreWiseCaneReceiptsSumm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\frmDailyCrushingReoprt.resx">
+      <DependentUpon>frmDailyCrushingReoprt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FrmHourlyCrushingReport.resx">
+      <DependentUpon>FrmHourlyCrushingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\HourlyCrusingReport.resx">
+      <DependentUpon>HourlyCrusingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\OtherWReport\OtherWeightReportXML.resx">
+      <DependentUpon>OtherWeightReportXML.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\OtherWReport\OtherWeightReport.resx">
+      <DependentUpon>OtherWeightReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\PurchaseReports\CentrePurchaseSummary.resx">
+      <DependentUpon>CentrePurchaseSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\PurchaseReports\CrushingReport.resx">
+      <DependentUpon>CrushingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\PurchaseReports\HCrusingReport.resx">
+      <DependentUpon>HCrusingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ReturnBankSummary.resx">
+      <DependentUpon>ReturnBankSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TransBill.resx">
+      <DependentUpon>TransBill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\PresssMudBookingReport.resx">
+      <DependentUpon>PresssMudBookingReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TransBillProcess.resx">
+      <DependentUpon>TransBillProcess.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TransporterReport.resx">
+      <DependentUpon>TransporterReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\WieghtmentSheet.resx">
+      <DependentUpon>WieghtmentSheet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\WReport\CentreTarePending.resx">
+      <DependentUpon>CentreTarePending.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\WReport\GrossPending.resx">
+      <DependentUpon>GrossPending.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\WReport\TarePending.resx">
+      <DependentUpon>TarePending.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\WReport\TokenPending.resx">
+      <DependentUpon>TokenPending.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\YardPosition.resx">
+      <DependentUpon>YardPosition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Savebtn.resx">
+      <DependentUpon>Savebtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServerConnection.resx">
+      <DependentUpon>ServerConnection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplaceScreen.resx">
+      <DependentUpon>SplaceScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\ChangePassword.resx">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\RemoveAction.resx">
+      <DependentUpon>RemoveAction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\SetActions.resx">
+      <DependentUpon>SetActions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\UserRole.resx">
+      <DependentUpon>UserRole.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement\UserRoleGroup.resx">
+      <DependentUpon>UserRoleGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\AbnormalAppRights.resx">
+      <DependentUpon>AbnormalAppRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\ENQ_NonEx.resx">
+      <DependentUpon>ENQ_NonEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\ENQ_Ex.resx">
+      <DependentUpon>ENQ_Ex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_Commercial.resx">
+      <DependentUpon>Oth_Commercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_FLDispatch.resx">
+      <DependentUpon>Oth_FLDispatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_Dispatch.resx">
+      <DependentUpon>Oth_Dispatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\CardReissuance.resx">
+      <DependentUpon>CardReissuance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_CardMST.resx">
+      <DependentUpon>Oth_CardMST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\AnprCheck.resx">
+      <DependentUpon>AnprCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\PrintImgExit.resx">
+      <DependentUpon>PrintImgExit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\PrintImgGatePass.resx">
+      <DependentUpon>PrintImgGatePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\VendorMaster.resx">
+      <DependentUpon>VendorMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Other_license.resx">
+      <DependentUpon>Other_license.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\PrintImg.resx">
+      <DependentUpon>PrintImg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\VerifyGross.resx">
+      <DependentUpon>VerifyGross.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Truck.resx">
+      <DependentUpon>Truck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\OtherWeightmentPrint.resx">
+      <DependentUpon>OtherWeightmentPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Grower.resx">
+      <DependentUpon>Grower.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\GrowerMaster.resx">
+      <DependentUpon>GrowerMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Dalmia_Oth_GatePass.resx">
+      <DependentUpon>Dalmia_Oth_GatePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\DalmiaOth_SugarWeight.resx">
+      <DependentUpon>DalmiaOth_SugarWeight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\VillageMaster.resx">
+      <DependentUpon>VillageMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\OfficerMaster.resx">
+      <DependentUpon>OfficerMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ChangePassword.resx">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\MillPurSearch.resx">
+      <DependentUpon>MillPurSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\GrossEnquiry.resx">
+      <DependentUpon>GrossEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\IssuedQuery.resx">
+      <DependentUpon>IssuedQuery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\OverWeightEnq.resx">
+      <DependentUpon>OverWeightEnq.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\TruckdatEnq.resx">
+      <DependentUpon>TruckdatEnq.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\ChallanEnquiry.resx">
+      <DependentUpon>ChallanEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\TruckTokenEnquiry.resx">
+      <DependentUpon>TruckTokenEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Enquiry\TokenEnquiry.resx">
+      <DependentUpon>TokenEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\GiraGanna.resx">
+      <DependentUpon>GiraGanna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MPurchaseGrossCaneWeighment_Gola.resx">
+      <DependentUpon>MPurchaseGrossCaneWeighment_Gola.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentreMaster.resx">
+      <DependentUpon>CentreMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ModeMaster.resx">
+      <DependentUpon>ModeMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_AbnormalRights.resx">
+      <DependentUpon>Oth_AbnormalRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\OtherTokenEnquiry.resx">
+      <DependentUpon>OtherTokenEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_Abnormal_Allow.resx">
+      <DependentUpon>Oth_Abnormal_Allow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_GatePassSmart.resx">
+      <DependentUpon>Oth_GatePassSmart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_Reprint.resx">
+      <DependentUpon>Oth_Reprint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_Cancel.resx">
+      <DependentUpon>Oth_Cancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_SugarWeightSmart.resx">
+      <DependentUpon>Oth_SugarWeightSmart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_SugarWeightWT.resx">
+      <DependentUpon>Oth_SugarWeightWT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_SugarWeight.resx">
+      <DependentUpon>Oth_SugarWeight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_GatePass.resx">
+      <DependentUpon>Oth_GatePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Other_ItemMaster.resx">
+      <DependentUpon>Other_ItemMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Dist\Dist_Weight.resx">
+      <DependentUpon>Dist_Weight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Dist\Dist_GatePass.resx">
+      <DependentUpon>Dist_GatePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\OtherExit.resx">
+      <DependentUpon>OtherExit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PressmudSpecial.resx">
+      <DependentUpon>PressmudSpecial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PressmudCancel.resx">
+      <DependentUpon>PressmudCancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Pressmud.resx">
+      <DependentUpon>Pressmud.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchyPorting.resx">
+      <DependentUpon>PurchyPorting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\SugarSales.resx">
+      <DependentUpon>SugarSales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ServerPrint.resx">
+      <DependentUpon>ServerPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\UserRelease.resx">
+      <DependentUpon>UserRelease.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ManualTokenNo.resx">
+      <DependentUpon>ManualTokenNo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Abnormal_Allow.resx">
+      <DependentUpon>Abnormal_Allow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\AbnormalRights.resx">
+      <DependentUpon>AbnormalRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ValidateYard.resx">
+      <DependentUpon>ValidateYard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ValidateCounter.resx">
+      <DependentUpon>ValidateCounter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\UserMaster.resx">
+      <DependentUpon>UserMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ActionUser.resx">
+      <DependentUpon>ActionUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\AsignCardNumber.resx">
+      <DependentUpon>AsignCardNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CancelForm.resx">
+      <DependentUpon>CancelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CaneReceipt.resx">
+      <DependentUpon>CaneReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CardFree.resx">
+      <DependentUpon>CardFree.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentreCancel.resx">
+      <DependentUpon>CentreCancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentreReprint.resx">
+      <DependentUpon>CentreReprint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentrePurchase.resx">
+      <DependentUpon>CentrePurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\EntrySummary.resx">
+      <DependentUpon>EntrySummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\FindModeSupply.resx">
+      <DependentUpon>FindModeSupply.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\FindTransporter.resx">
+      <DependentUpon>FindTransporter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\FindTruckMaster.resx">
+      <DependentUpon>FindTruckMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\FrmAdviceReverse.resx">
+      <DependentUpon>FrmAdviceReverse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\GatePurchase.resx">
+      <DependentUpon>GatePurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\GrossWeighment.resx">
+      <DependentUpon>GrossWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Katta.resx">
+      <DependentUpon>Katta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MGrossWeighment.resx">
+      <DependentUpon>MGrossWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MPurchaseTokenCaneWeighment.resx">
+      <DependentUpon>MPurchaseTokenCaneWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MPurchaseGrossCaneWeighment.resx">
+      <DependentUpon>MPurchaseGrossCaneWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MToken.resx">
+      <DependentUpon>MToken.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MPurchaseTareCaneWeighment.resx">
+      <DependentUpon>MPurchaseTareCaneWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Manual\MTareWeighment.resx">
+      <DependentUpon>MTareWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\MillPurchyPaymentLock.resx">
+      <DependentUpon>MillPurchyPaymentLock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ModeOfSupply.resx">
+      <DependentUpon>ModeOfSupply.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ActionMenu.resx">
+      <DependentUpon>ActionMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\ParameterSetting.resx">
+      <DependentUpon>ParameterSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentreExit.resx">
+      <DependentUpon>CentreExit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseCancel.resx">
+      <DependentUpon>PurchaseCancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseReprint.resx">
+      <DependentUpon>PurchaseReprint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseGrossCaneWeighment.resx">
+      <DependentUpon>PurchaseGrossCaneWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\CentreReIssuance.resx">
+      <DependentUpon>CentreReIssuance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseTareCaneWeighment.resx">
+      <DependentUpon>PurchaseTareCaneWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseExit.resx">
+      <DependentUpon>PurchaseExit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseTokenCaneWeighment .resx">
+      <DependentUpon>PurchaseTokenCaneWeighment .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchyCancel.resx">
+      <DependentUpon>PurchyCancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchyModification.resx">
+      <DependentUpon>PurchyModification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchyPrintingSetting.resx">
+      <DependentUpon>PurchyPrintingSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\RecieptCancel.resx">
+      <DependentUpon>RecieptCancel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\SetPort.resx">
+      <DependentUpon>SetPort.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\TareWeighment.resx">
+      <DependentUpon>TareWeighment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Token.resx">
+      <DependentUpon>Token.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\TokenVideoForm.resx">
+      <DependentUpon>TokenVideoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Transporter.resx">
+      <DependentUpon>Transporter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\TruckMaster.resx">
+      <DependentUpon>TruckMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\UsbPrint.resx">
+      <DependentUpon>UsbPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\PurchaseReIssuance.resx">
+      <DependentUpon>PurchaseReIssuance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\WeighmentsEnquiry.resx">
+      <DependentUpon>WeighmentsEnquiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\AbnormalControl.resx">
+      <DependentUpon>AbnormalControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\WeightmentParamUser.resx">
+      <DependentUpon>WeightmentParamUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.Config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CaneDevelopment_TemporaryKey.pfx" />
+    <None Include="DebugPreCal.xsc">
+      <DependentUpon>DebugPreCal.xsd</DependentUpon>
+    </None>
+    <None Include="DebugPreCal.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DebugPreCal.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DebugPreCal.xss">
+      <DependentUpon>DebugPreCal.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\003.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\005.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\008.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\043.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\045.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\047.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\080.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\083.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\084.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\085.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\120.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\121.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\122.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\123.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\141.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\142.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\143.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\207.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\265692.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\activitiie.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\activity.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\activity.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin_tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\administrative_tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adminstraton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adminstraton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aeroplane.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\applescript_utility.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_grow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_osx_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_grow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_shrink.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application_windows_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\applications_development.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\applications_osx_shrink.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\applications_windows.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_down_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_left_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_right_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_large_up_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_lower_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_lower_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_upper_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_medium_upper_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_small_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_small_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_small_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_small_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_blue_collapsed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_blue_expanded.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_blue_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_blue_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_grey_collapsed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_grey_expanded.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_grey_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_state_grey_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background-images-for-web-design-9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_cancel_online.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_save_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_send.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_share_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_share_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_updated_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badge_updated_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\battery.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breadcrumb_separator_arrow_1_dot.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breadcrumb_separator_arrow_2_dots.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breadcrumb_separator_arrow_full.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breadcrumb_separator_dark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breadcrumb_separator_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_collapse.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_collapse_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_expand.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_expand_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bullet_blue_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button_cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button_plus_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calculator.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_event.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_day_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_month_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_week.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_week_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_week_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_week_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\camera %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\camera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cellphone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_alert.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_new_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_new_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_question.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comment_reply.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comments.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comments_reply.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comments_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\compass.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\compizconfig.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\config_tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\configure.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_blue_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_blue_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_blue_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_blue_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_grey_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_grey_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_grey_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_grey_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contact_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cups.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deleteicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deletered.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diagram_v2_11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diamonds_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diamonds_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diamonds_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diamonds_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\disk_utility.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_blank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_marked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_a4_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_blank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_marked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_letter_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_small_download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_small_upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\email.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\epin.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Erase.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_do_not.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_do_not_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_fuck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_smal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fish.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\flipchart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_add_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_opened.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_opened_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_remove_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_add_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_stuffed_remove_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_type_document.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_type_image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_type_movie.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_type_music.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_classic_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_add_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_opened.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_opened_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_remove_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_add_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_stuffed_remove_simple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_type_document.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_type_image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_type_movie.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_type_music.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_modernist_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_stuffed_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_stuffed_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder_stuffed_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\foodplate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fwpack.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_cancel_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_cancel_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_cancel_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_cancel_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_cancel_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_options.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gem_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graph.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graph.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graph1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_blue_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_blue_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_blue_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_blue_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_green_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_green_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_green_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_green_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_grey_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_grey_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_grey_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group_grey_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcard_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hcards_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heart_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hotelbell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\house.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_car.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_certificate2_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_chain_broken.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_clip2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_cursor_off.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_flash.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_gamepad.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_music.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_no_way.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_unlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_unzip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_usb2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconDump.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons-390.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\id.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imadges.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_cultured.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_modernist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\information.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\internet_connection_tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\location.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\location_pin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_large_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_large_unlocked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_small_locked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_small_unlocked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login-panel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_new_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_new_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_dark_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_new_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_new_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_stuffed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_light_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\map.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_grey_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_grey_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_grey_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_grey_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_grey_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_light_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_pink.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_violet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_yellow_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_rounded_yellow_orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_grey_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_grey_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_grey_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_grey_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_grey_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_light_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_pink.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_removed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_violet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_yellow_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marker_squared_yellow_orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\masttr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_first.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_last.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_pause.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_play.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_rewind.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_dark_stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_first_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_forward_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_last_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_first.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_last.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_pause.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_play.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_rewind.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_light_stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_pause_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_play_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_rewind_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\media_controls_stop_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_dropdown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_margin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\microsoft-windows-icons-3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\monitor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_blue_film_strip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_grey_camera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_grey_dark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_grey_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\movie_play.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\music_cd_blue_note.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\music_cd_blue_notes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\music_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\music_green_note.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\music_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\network_tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\network_utility %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\network_utility %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\network_utility.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notes_icon_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ok_process.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\okay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\okay_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pagination_1_first.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pagination_1_last.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pagination_1_next.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pagination_1_previous.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\passport.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pencil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pencil_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus_grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus_orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\preferences_system.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\preferences_system_network.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer_picture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\process_process.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\process_stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quanitity_capsule_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quantity_capsule_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quantity_capsule_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quantity_capsule_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quantity_capsule_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_backwards.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove_minus_sign.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove_minus_sign_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove_minus_sign_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reports.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reports.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_align_center.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_align_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_align_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_bold.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_color.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_italics.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rich_text_underline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save - Copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_add2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\share_abstract.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\share_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shield.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shield_chevrons.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shield_star.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\silk-compilation-icons-for-minimal-style-web-designs.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\slider.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\slider_no_pointy_thing.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\smiley_amused.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\smiley_happy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\smiley_surprised.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\speaker.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sprocket_dark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sprocket_dark_dropdown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sprocket_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sprocket_light_dropdown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_add2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_boxed_empty.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_boxed_full.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_boxed_half.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_empty.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_full.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\star_half.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suitcase %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suitcase.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sunsetbeach.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system_config_services.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tag.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tag_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tag_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tag_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thumb_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thumb_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ticket.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ticket_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ticket_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tool_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tool2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools_16 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_blue_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_male_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User-group-256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_less_text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_list_with_thumbnail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_more_text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_outline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_outline_detail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_process_all_tree.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_process_own.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_table.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_thumbnail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_tree_classic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_tree_modernist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\VistaMapMarkersIcons.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vista-Vector-Medical-Icons-Preview4_People.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\volume.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\volume_loud.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\volume_mute.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\volume_off.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\volume_quiet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning_triangle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning_triangle_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\windows.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\writing_tool.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zoom.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zoom_in.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zoom_out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\master.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Canefield.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cane-field.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="logo.png.ico" />
+    <Content Include="Resources\AddEntry.ico" />
+    <Content Include="Resources\AddEntry1.ico" />
+    <None Include="Resources\Changepassword.png" />
+    <None Include="Resources\Changepasswordbutton.png" />
+    <None Include="Resources\Bindal.jpeg" />
+    <Content Include="Resources\DeleteEntry.ico" />
+    <Content Include="Resources\DeleteEntry1.ico" />
+    <Content Include="Resources\EditEntry.ico" />
+    <Content Include="Resources\EditEntry1.ico" />
+    <None Include="Resources\forgetpasswordbutton.png" />
+    <None Include="Resources\forgetpasswordbutton2.png" />
+    <Content Include="Resources\home.gif" />
+    <None Include="Resources\IMG_20160321_082545.jpg" />
+    <None Include="Resources\IMG_20160321_082550.jpg" />
+    <None Include="Resources\logo.png.ico" />
+    <None Include="Resources\logoutbutton.png" />
+    <Content Include="Resources\maximize.png" />
+    <None Include="Resources\minimize-128.png" />
+    <Content Include="Resources\minimize.png" />
+    <Content Include="Resources\minus.png" />
+    <Content Include="Resources\planting.jpg" />
+    <Content Include="Resources\ProgressError.ico" />
+    <Content Include="Resources\ProgressError1.ico" />
+    <Content Include="Resources\ProgressSkip.ico" />
+    <Content Include="Resources\ProgressSkip1.ico" />
+    <Content Include="Resources\ProgressSuccess.ico" />
+    <Content Include="Resources\ProgressSuccess1.ico" />
+    <Content Include="Resources\ProgressWarn.ico" />
+    <Content Include="Resources\ProgressWarn1.ico" />
+    <Content Include="Resources\separator.png" />
+    <Content Include="Resources\target.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NFCcardreader\NFCcardreader.csproj">
+      <Project>{b144b280-382c-4bbc-8d1b-49de74b2201f}</Project>
+      <Name>NFCcardreader</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\sql_san\sql_san\sql_san.csproj">
+      <Project>{91e901c0-6fd0-4cf8-9e5c-af16cac15a82}</Project>
+      <Name>sql_san</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Vibrantdblib\Vibrantdblib.csproj">
+      <Project>{2363cac9-b53f-47d1-8f54-85b3c8c5f4c7}</Project>
+      <Name>Vibrantdblib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VibrantLib\VibrantLib.csproj">
+      <Project>{6c91edda-73b8-473a-8835-d8b01bfe737f}</Project>
+      <Name>VibrantLib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxAXVLC">
+      <Guid>{DF2BBE39-40A8-433B-A279-073F48DA94B6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="AXVLC">
+      <Guid>{DF2BBE39-40A8-433B-A279-073F48DA94B6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="OtherWmnt\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets" Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" />
+  <Target Name="EnsureBclBuildImported" BeforeTargets="BeforeBuild" Condition="'$(BclBuildImported)' == ''">
+    <Error Condition="!Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=317567." HelpKeyword="BCLBUILD2001" />
+    <Error Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="The build restored NuGet packages. Build the project again to include these packages in the build. For more information, see http://go.microsoft.com/fwlink/?LinkID=317568." HelpKeyword="BCLBUILD2002" />
+  </Target>
+  <Import Project="..\packages\VideoLAN.LibVLC.Windows.3.0.23.1\build\VideoLAN.LibVLC.Windows.targets" Condition="Exists('..\packages\VideoLAN.LibVLC.Windows.3.0.23.1\build\VideoLAN.LibVLC.Windows.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\VideoLAN.LibVLC.Windows.3.0.23.1\build\VideoLAN.LibVLC.Windows.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\VideoLAN.LibVLC.Windows.3.0.23.1\build\VideoLAN.LibVLC.Windows.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,14 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+            Difference in Gross and Tare time is More than X Hours in case of Gate Purchase                     
+                                                  Season :2022-23
+FROM DATE  :24/10/2022    TO DATE 24/11/2023  TIME :05:30
+DATE       :24/10/2023                                                                      Page No.:1
+=======================================================================================================================================================
+Sno. VillCode  GrowerCode/Name             Indent No.      Gross   GrossDate  Time       Gross         Tare     Remarks      
+                     FATHERNAME                             Slip                        Weight         Slip                  
+=======================================================================================================================================================
+    1  7412    141   MUNNI DEVI          100028310019       1010  21/10/2023 00:00       32.00        10008     Mintues Diff:3862 Max Gap Gross-Tare:1500         
+
+                     RAM CHANDAR    

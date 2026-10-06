@@ -1,0 +1,12 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+            Actual Tare weight is More than Max. Tare weight in case of Gate Purchase                     
+                                                  Season :2020-21
+FROM DATE  :01/12/2021    TO DATE 01/01/2023  TIME :11:28
+DATE       :01/12/2022                                                                      Page No.:1
+========================================================================================================================================
+  Sno.       Date  MillPurchy  GrowerCode/Name                IndentNo.  CentreName  ModeSupply TareWt.     Remark       
+                                   Father Name                                                                               ========================================================================================================================================
+    1  12/7/2021 1          2          29 RAJDEO PRASAD    100089360152  MILL GATE   CART        20.60 Tare Wt:20.60 Max Tare Wt:20  
+                                          BISHWANATH     

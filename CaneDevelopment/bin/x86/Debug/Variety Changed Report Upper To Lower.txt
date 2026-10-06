@@ -1,0 +1,11 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+                              Variety Changed Report Upper To Lower 
+                                                  Season :2022-23
+FROM DATE  :24/10/2022    TO DATE 24/11/2023  TIME :05:34
+DATE       :24/10/2023                                                                      Page No.:1
+=====================================================================================================================================================
+ Sno.   VillCode  GrCode/Name             CCode/Name                 PurchyNo   IOndentNo  Variety        Date  Count   Qty  IssuedCateg  WeightCateg
+=====================================================================================================================================================
+    1       7412     141 MUNNI DEVI         100 MILL GATE               10008  1000283100      141  23/10/2023      1 27.00  Early        GENERAL

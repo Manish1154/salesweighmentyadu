@@ -1,0 +1,1257 @@
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\CaneDevelopment\obj\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PrintImg.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\CaneDevelopment\obj\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PrintImg.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\CaneDevelopment\obj\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Symbol.RFID3.Host.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PrintImg.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_license.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\ClosedXML.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\DocumentFormat.OpenXml.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\ExcelNumberFormat.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\FastMember.Signed.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\DocumentFormat.OpenXml.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\bin\Debug\ExcelNumberFormat.xml
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReportXML.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.ENQ_NonEx.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.ENQ_Ex.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Commercial.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_FLDispatch.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Dispatch.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.CardReissuance.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_CardMST.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.VendorMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Weight.exe.config
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Weight.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\ClosedXML.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\DocumentFormat.OpenXml.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\EntityFramework.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\ExcelNumberFormat.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\FastMember.Signed.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Symbol.RFID3.Host.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\VibrantLib.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\stdole.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\VibrantLib.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\VibrantLib.dll.config
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\DocumentFormat.OpenXml.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\EntityFramework.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\EntityFramework.SqlServer.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\ExcelNumberFormat.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\bin\Debug\Newtonsoft.Json.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Interop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\AxInterop.AXVLC.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csproj.ResolveComReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Check_Form.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Delete.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmLogin.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmMain.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.frmTextReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.GroupActionItem.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Properties.Resources.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CMS.Reports.CentreWiseMillPurchiSrno.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtislessthanMinGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualGrossWtisMorethanMaxGrossWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtislessthanMinTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTareWtisMorethanMaxTareWt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisLessthanMinTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ActualTRWtisMorethanMaxTRWtinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.AllinoneReports.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentretrucklastTrAndnextTokenTime.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ChallanPendingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ConsecutiveGrossWeightDiffrencePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMorethantimeinHoursinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstaretimeMorethaninhour.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffingrosstareMintimeinminutes.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmuminMinutesinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeminmumthXhour.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimeMorethanXhourinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.DiffinTokenAndGrossTimemorethXhour.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossWeightDiffrenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinNos.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCaneArrivalinQtls.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyUnloadedVechicles.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.Morethanoneweighmentforparticulargrowerinaday.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TareWeightDifferenceinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinPurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.UnserialTokenToGrossinRecipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.VarietyChangedform.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Centre.frmCenWisCaneRecSumm.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.frmDailyCrushingReoprt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Report.FrmHourlyCrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HourlyCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReportXML.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.OtherWeightReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentrePurchaseSummary.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CrushingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.HCrusingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.ReturnBankSummary.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBill.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.PresssMudBookingReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.TransBillProcess.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Reports.Others_Report.TransporterReport.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.WieghtmentSheet.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.CentreTarePending.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GrossPending.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TarePending.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.TokenPending.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.YardPosition.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Savebtn.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.ServerConnection.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.SplaceScreen.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.RemoveAction.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.SetActions.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRole.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.UserManagement.UserRoleGroup.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalAppRights.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.ENQ_NonEx.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.ENQ_Ex.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Commercial.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_FLDispatch.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Dispatch.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.CardReissuance.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_CardMST.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.VendorMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_license.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PrintImg.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.VerifyGross.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Truck.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OtherWeightmentPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Grower.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.GrowerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dalmia_Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.DalmiaOth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.VillageMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.OfficerMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ChangePassword.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.MillPurSearch.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GrossEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.IssuedQuery.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.OverWeightEnq.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckdatEnq.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.ChallanEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TruckTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Enquiry.TokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Report.GiraGanna.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment_Gola.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.CentreMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Oth_AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.OtherTokenEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePassSmart.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Reprint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_Cancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightSmart.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeightWT.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Oth_SugarWeight.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Oth_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other_ItemMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Other.Dist_Weight.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Other.Dist_GatePass.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.OtherExit.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudSpecial.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PressmudCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Pressmud.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyPorting.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SugarSales.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ServerPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserRelease.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ManualTokenNo.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Abnormal_Allow.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalRights.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateYard.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ValidateCounter.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UserMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionUser.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.AsignCardNumber.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CancelForm.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.CaneReceipt.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CardFree.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreReprint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.CentrePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.EntrySummary.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindModeSupply.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTransporter.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.FindTruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.Form1.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.FrmAdviceReverse.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.GatePurchase.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.GrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Katta.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MGrossWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MToken.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MPurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.MTareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.MillPurchyPaymentLock.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.ModeOfSupply.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ActionMenu.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.ParameterSetting.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.CentreExit.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseReprint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseGrossCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.CentreReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTareCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseExit.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.PurchaseTokenCaneWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Activities.PurchyCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.PurchyModification.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Tool.PurchyPrintingSetting.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.RecieptCancel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.SetPort.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.TareWeighment.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighment.Token.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.TokenVideoForm.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.Transporter.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Master.TruckMaster.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.UsbPrint.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.PurchaseReIssuance.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Enquiry.WeighmentsEnquiry.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.AbnormalControl.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\CaneDevelopment.Weighments.WeightmentParamUser.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.TrustInfo.xml
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.exe.manifest
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.application
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.exe
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.pdb

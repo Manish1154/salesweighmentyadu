@@ -1,0 +1,45 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Actual Tare weight is More than Max. Tare weight in case of Gate Purchase                     
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:10
+DATE       :31/01/2026                                                                      Page No.:1
+====================================================================================================================================================
+  Sno.       Date  MillPurchy  VillCode  GrowerCode/Name                IndentNo.  CentreName      ModeSupply       Remark       
+                                             Father Name                                                                           
+====================================================================================================================================================
+    1  04/11/2023     1000002     10085    20406314 YADRAM SINGH     100363171674  MILL GATE       TRIPLLER-27      Tare Wt:26.10 Max Tare Wt:8   
+                                                    DODHA SINGH    
+    2  04/11/2023     1000003     10173       14502 SURENDER SINGH   100783171139  MILL GATE       TRIPLLER-27      Tare Wt:27.55 Max Tare Wt:8   
+                                                    MOOLCHAND SINGH
+    3  04/11/2023     1000045     10014    20601381 MUNNI KAMLESH    100063171379  MILL GATE       TRIPLLER-27      Tare Wt:36.45 Max Tare Wt:30  
+                                                    RAJENDRA SINGH 
+    4  04/11/2023     1000070     10058    20602022 KALAVATI         100133172299  MILL GATE       TRIPLLER-27      Tare Wt:30.05 Max Tare Wt:30  
+                                                    TEJ PAL SINGH  
+    5  04/11/2023     1000124     10135    28702348 PUSPA DEVI       100943172462  AT GATE         TRIPLLER-27      Tare Wt:32.95 Max Tare Wt:30  
+                                                    SATISH KUMAR   
+    6  04/11/2023     1000134     10200    21904074 KARAN SINGH      100643171238  MILL GATE       TRIPLLER-27      Tare Wt:31.85 Max Tare Wt:30  
+                                                    MEGHRAJ SINGH  
+    7  04/11/2023     1000153     10153    28712783 VIVEK KUMAR      100223171854  MILL GATE       TRIPLLER-27      Tare Wt:34.35 Max Tare Wt:30  
+                                                    ANIL KUMAR     
+    8  04/11/2023     1000168     10014    20601357 ANIL KUMAR       100513170690  MILL GATE       TRIPLLER-27      Tare Wt:31.80 Max Tare Wt:30  
+                                                    RAJ PAL        
+    9  05/11/2023     1000424     10045    20701077 GANESH           100143174768  MILL GATE       TRIPLLER-27      Tare Wt:31.65 Max Tare Wt:30  
+                                                    INDAR          
+   10  05/11/2023     1000496     10230    20705064 DEVENDER SINGH   100023173912  MILL GATE       BULL CART-18     Tare Wt:21.40 Max Tare Wt:20  
+                                                    BALVEER SINGH  
+   11  10/11/2023     1006424     10230    20705064 DEVENDER SINGH   100533179321  MILL GATE       BULL CART-18     Tare Wt:21.50 Max Tare Wt:20  
+                                                    BALVEER SINGH  
+   12  12/11/2023     1009098     10141        5532 SANJEEV KUMAR    101503172629  AT GATE         TRIPLLER-36      Tare Wt:53.90 Max Tare Wt:50  
+                                                    BALVEER SINGH  
+   13  11/11/2023     1007750     10230    20705064 DEVENDER SINGH   101453173422  MILL GATE       BULL CART-18     Tare Wt:21.50 Max Tare Wt:20  
+                                                    BALVEER SINGH  
+   14  11/11/2023     1008417     10045    20701063 NARENDRA KUMAR   101643172887  MILL GATE       TRIPLLER-27      Tare Wt:40.20 Max Tare Wt:40  
+                                                    BHOOP SINGH    
+   15  14/11/2023     1010996     10028       44036 SHERVAN KUMAR    101663179736  MILL GATE       TRIPLLER-27      Tare Wt:41.30 Max Tare Wt:40  
+                                                    HERKISHAN      
+   16  18/11/2023     1015027     10137    28701793 MANJU DEVI       100463179811  MILL GATE       TRIPLLER-27      Tare Wt:40.30 Max Tare Wt:40  
+                                                    ARVIND KUMAR   
+   17  20/11/2023     1017108     10002    28712373 KAUSHIK KUMAR    102313175980  MILL GATE       TRIPLLER-36      Tare Wt:70.80 Max Tare Wt:50  
+                                                    JAGDESH SINGH  

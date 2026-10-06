@@ -1,0 +1,11 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+     Centre truck last tare and next token time difference                
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+------------------------------------------------------------------------------------------------------------------------------------------------
+Sno. Weighment TruckNo  CentreCode/Name            Token Token Date  Time      Gross Gross Date  Time    Gross  Tare Date  Time         Tare
+     Detail                                       Number                        Slip                    Weight                        Weight
+------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <report>
+    <page Lines="30" Purchyies="3">
+      <ViewElement xsi:type="ValueElement" Name="" ViewType="textvalue" PointX="126" PointY="80">
+        <Value>cdpandey</Value>
+        <Row>2</Row>
+        <Column>10</Column>
+      </ViewElement>
+    </page>
+  </report>
+</root>

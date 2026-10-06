@@ -1,0 +1,12 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+               Actual Gross weight is more than Max. Gross weight in case of Recipt                 
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+-------------------------------------------------------------------------------------------------------------------------------------------------
+  Sno. Truck Number C_Code/Name               Challan      Gross  Gross Date Time  Gross  Remarks 
+                                               Number       Slip                  Weight            
+-------------------------------------------------------------------------------------------------------------------------------------------------
+    1    UP21DT8392    501 MODEL CENTRE C     5010013      20209 17/11/2023 15:26  504.1  Gross Weight:504 Max Gross Weight:500                                 

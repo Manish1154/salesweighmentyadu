@@ -1,0 +1,16 @@
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Release\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Release\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Release\SmartReaderACR120.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Release\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Release\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Release\SmartReaderACR120.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Release\NFCcardreader.pdb

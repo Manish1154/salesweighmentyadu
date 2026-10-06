@@ -1,0 +1,6 @@
+G:\Weightment\Bajaj Smart Weight\CloseError\bin\Release\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\CloseError\bin\Release\CloseError.pdb
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Release\CloseError.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Release\CloseError.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Release\CloseError.exe
+G:\Weightment\Bajaj Smart Weight\CloseError\obj\Release\CloseError.pdb

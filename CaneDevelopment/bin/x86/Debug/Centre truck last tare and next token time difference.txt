@@ -1,0 +1,11 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+     Centre truck last tare and next token time difference                
+                                                  Season :2022-23
+FROM DATE  :27/12/2020    TO DATE 08/09/2023  TIME :11:30
+DATE       :08/09/2023                                                                      Page No.:1
+------------------------------------------------------------------------------------------------------------------------------------------------
+Sno. Weighment TruckNo  CentreCode/Name            Token Token Date  Time      Gross Gross Date  Time    Gross  Tare Date  Time         Tare
+     Detail                                       Number                        Slip                    Weight                        Weight
+------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+                              Variety Changed Report Lower To Upper 
+                                                  Season :2022-23
+FROM DATE  :02-03-2020    TO DATE 02-04-2023  TIME :05:50
+DATE       :02-03-2023                                                                      Page No.:1
+=====================================================================================================================================================
+ Sno.   VillCode  GrCode/Name             CCode/Name                 PurchyNo   IOndentNo  Variety        Date  Count   Qty  IssuedCateg  WeightCateg
+=====================================================================================================================================================

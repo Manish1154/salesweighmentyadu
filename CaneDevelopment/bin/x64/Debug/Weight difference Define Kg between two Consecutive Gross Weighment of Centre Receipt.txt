@@ -1,0 +1,17 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+      Weight difference Define Kg between two Consecutive Gross Weighment of Centre Receipt                   
+                                                  Season :2025-26
+FROM DATE  :27/12/2020    TO DATE 31/01/2026  TIME :01:11
+DATE       :31/01/2026                                                                      Page No.:1
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Sno. Weighment TruckNo  CentreCode/Name          Challan    Token Token Date  Time      Gross Gross Date  Time    Gross  Tare Date  Time         Tare
+     Detail                                       Number   Number                        Slip                    Weight                        Weight
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 2nd       UP21BN0085      301 MODEL CENTRE  3010117    10243 18/11/2023 18:16      20243 18/11/2023 19:03   351.20 19/11/2023 15:54       104.40
+     1st       UP21AN2126      301 MODEL CENTRE  3010115    10242 18/11/2023 18:00      20242 18/11/2023 18:32   351.40 19/11/2023 22:37       107.50
+
+   2 2nd       UP20AT3515       98 AT GATE          1002    10293 01/03/2024 16:02      20285 01/03/2024 16:10    85.00 01/03/2024 16:11        35.00
+     1st       UP20AT1605      501 MODEL CENTRE  1502107    10287 28/02/2024 11:06      20284 28/02/2024 11:17    85.00 28/02/2024 11:22        35.00
+

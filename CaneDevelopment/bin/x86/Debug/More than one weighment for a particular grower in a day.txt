@@ -1,0 +1,15 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+      More than one weighment for a particular grower in a day                 
+                                                  Season :2023-24
+FROM DATE  :05/11/2023    TO DATE 05/12/2023  TIME :02:49
+DATE       :05/11/2023                                                                      Page No.:1
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Sno.  VCode/Name            GrCode/Name            FathersName           Date  PurchyNo. Indent No.  TokenNumber Time   Clerk Weight Time  Clerk Weight Time Clerk   Net
+                                                                                                                                                                    Wt
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1  10028 BERSHER GARH     14402 HIRDESH CHAUHAN BHIM SINGH      05/11/2023    1000451 100743174720     200382 1107 ASHIS   60.40 1158 HARSH   24.70 1212 NAMIT  35.70
+
+   2  10028 BERSHER GARH     14402 HIRDESH CHAUHAN BHIM SINGH      05/11/2023    1000481 100723170706     200407 1127 ASHIS   61.95 1227 DEEPA   24.85 1247 NAMIT  37.10
+

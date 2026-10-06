@@ -1,0 +1,34 @@
+SELECT * FROM ActionMenu
+
+
+CREATE TABLE ActionMenu
+(
+AM_CODE NUMBER(2) PRIMARY KEY,
+AM_NAME VARCHAR2(100),
+AM_DESC VARCHAR2(100),
+AM_STATUS NUMERIC(1)
+);
+COMMIT;
+
+ UPDATE ActionMenu SET AM_desc='Purchase Gross' WHERE AM_CODE=3
+INSERT INTO  ActionMenu(AM_CODE,AM_NAME,AM_DESC,AM_STATUS)
+                 VALUES(6,'centreTareToolStripMenuItem','Centre Tare',1)
+               commit;  
+                 
+CREATE TABLE ActionUser
+(
+AU_UCODE VARCHAR2(20),
+AU_AMCODE NUMERIC(2),
+PRIMARY KEY (AU_UCODE, AU_AMCODE)
+);
+COMMIT;
+                 
+SELECT AM_CODE,LOWER(ltrim(rtrim(AM_NAME))) as AM_NAME,AM_DESC,AU_UCODE,AM_STATUS FROM ActionMenu left outer join ActionUser on AM_CODE=AU_AMCODE 
+WHERE   (AU_UCODE='SU' OR AU_UCODE IS NULL) AND NVL(AM_STATUS,0)=1
+
+SELECT * FROM ActionMenu
+                 select * from ActionUser
+                 --delete from ActionUser
+                 INSERT INTO ActionUser VALUES('SU',5);
+                 COMMIT;
+                 

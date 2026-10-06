@@ -1,0 +1,1161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6C91EDDA-73B8-473A-8835-D8B01BFE737F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VibrantLib</RootNamespace>
+    <AssemblyName>VibrantLib</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxInterop.AXVLC, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x86\Debug\AxInterop.AXVLC.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net40\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net40\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\ActivitySmall.cs" />
+    <Compile Include="Classes\ActivityType.cs" />
+    <Compile Include="Classes\Activity\BondingCaneAreaCalculation.cs" />
+    <Compile Include="Classes\Activity\CalculatBasicQuota.cs" />
+    <Compile Include="Classes\Activity\Calendaring.cs" />
+    <Compile Include="Classes\Activity\CalendarSettingoldd.cs" />
+    <Compile Include="Classes\Activity\CalenderSetting.cs" />
+    <Compile Include="Classes\Activity\CancelPurchy.cs" />
+    <Compile Include="Classes\Activity\CardIssue.cs" />
+    <Compile Include="Classes\Activity\CDF_Requirement.cs" />
+    <Compile Include="Classes\Activity\CentreToken.cs" />
+    <Compile Include="Classes\Activity\CPreCalendar.cs" />
+    <Compile Include="Classes\Activity\DailyProgressActivity.cs" />
+    <Compile Include="Classes\Activity\DeletePurchy.cs" />
+    <Compile Include="Classes\Activity\DisplayCdf.cs" />
+    <Compile Include="Classes\Activity\ExcessPurchyAdjustment.cs" />
+    <Compile Include="Classes\Activity\Expenses.cs" />
+    <Compile Include="Classes\Activity\GateMillPurchyModifincation.cs" />
+    <Compile Include="Classes\Activity\GrossUpdate.cs" />
+    <Compile Include="Classes\Activity\GrowerArea.cs" />
+    <Compile Include="Classes\Activity\GrowerMarge.cs" />
+    <Compile Include="Classes\Activity\GrowerWiseAreaTransfer.cs" />
+    <Compile Include="Classes\Activity\History.cs" />
+    <Compile Include="Classes\Activity\IssuanceSetting.cs" />
+    <Compile Include="Classes\Activity\IssuedInsert.cs" />
+    <Compile Include="Classes\Activity\ItemIssueToGrowerEntry.cs" />
+    <Compile Include="Classes\Activity\ItemRecieptInfoCaneStores.cs" />
+    <Compile Include="Classes\Activity\LoadBill.cs" />
+    <Compile Include="Classes\Activity\LoadBillProcess.cs" />
+    <Compile Include="Classes\Activity\LoaderDeductionEntry.cs" />
+    <Compile Include="Classes\Activity\Loan.cs" />
+    <Compile Include="Classes\Activity\LoanRecover.cs" />
+    <Compile Include="Classes\Activity\LoanRecoverAks.cs" />
+    <Compile Include="Classes\Activity\Loat.cs" />
+    <Compile Include="Classes\Activity\MillPurchyModification.cs" />
+    <Compile Include="Classes\Activity\MillPurchyTransfer.cs" />
+    <Compile Include="Classes\Activity\MoneyRecieptEntry.cs" />
+    <Compile Include="Classes\Activity\Payment.cs" />
+    <Compile Include="Classes\Activity\PaymentLock.cs" />
+    <Compile Include="Classes\Activity\PaymentRecieptEntry.cs" />
+    <Compile Include="Classes\Activity\Planting.cs" />
+    <Compile Include="Classes\Activity\PlotDataEntry.cs" />
+    <Compile Include="Classes\Activity\PlotTransfer.cs" />
+    <Compile Include="Classes\Activity\ProNotes.cs" />
+    <Compile Include="Classes\Activity\PurchaseTransfer.cs" />
+    <Compile Include="Classes\Activity\PurchyDateUpdate.cs" />
+    <Compile Include="Classes\Activity\PurchyModification.cs" />
+    <Compile Include="Classes\Activity\ReCalender.cs" />
+    <Compile Include="Classes\Activity\ReceiptTransfer.cs" />
+    <Compile Include="Classes\Activity\RunCol.cs" />
+    <Compile Include="Classes\Activity\Satta.cs" />
+    <Compile Include="Classes\Activity\SeedBooking.cs" />
+    <Compile Include="Classes\Activity\SeedDistibution.cs" />
+    <Compile Include="Classes\Activity\SeedGatePassEntry.cs" />
+    <Compile Include="Classes\Activity\SeedIndent.cs" />
+    <Compile Include="Classes\Activity\SeedIssueSlipEntry.cs" />
+    <Compile Include="Classes\Activity\SeedPurchase.cs" />
+    <Compile Include="Classes\Activity\SeedReservationEntry.cs" />
+    <Compile Include="Classes\Activity\SeedTransporter.cs" />
+    <Compile Include="Classes\Activity\SocietyCentre.cs" />
+    <Compile Include="Classes\Activity\SoilData.cs" />
+    <Compile Include="Classes\Activity\SpecialPurchy.cs" />
+    <Compile Include="Classes\Activity\SubsidyEntry.cs" />
+    <Compile Include="Classes\Activity\SurveyorVillage.cs" />
+    <Compile Include="Classes\Activity\TransBill.cs" />
+    <Compile Include="Classes\Activity\TransBillProcess.cs" />
+    <Compile Include="Classes\Activity\TranspoterDeductionEntry.cs" />
+    <Compile Include="Classes\Activity\UpdateDispatchDate.cs" />
+    <Compile Include="Classes\Activity\UpdateLoaderAndTrans.cs" />
+    <Compile Include="Classes\Activity\UpdateMillPurAmount.cs" />
+    <Compile Include="Classes\Activity\ZoneTransfer.cs" />
+    <Compile Include="Classes\Alignment.cs" />
+    <Compile Include="Classes\OthPrint.cs" />
+    <Compile Include="Classes\GrowerMasterCla.cs" />
+    <Compile Include="Classes\QueryClass.cs" />
+    <Compile Include="Classes\SapTextWrite.cs" />
+    <Compile Include="Classes\SensorPort.cs" />
+    <Compile Include="Classes\UpdateLog.cs" />
+    <Compile Include="Classes\VillageMasterCla.cs" />
+    <Compile Include="Classes\OfficerMasterCla.cs" />
+    <Compile Include="Classes\ClAbnormalRights_Oth.cs" />
+    <Compile Include="Classes\ExceptionalReports.cs" />
+    <Compile Include="Classes\CentreMasterCla.cs" />
+    <Compile Include="Classes\ModeMasterCla.cs" />
+    <Compile Include="Classes\IssuedQueryData.cs" />
+    <Compile Include="Classes\ManualToken.cs" />
+    <Compile Include="Classes\AssignCardNumber.cs" />
+    <Compile Include="Classes\Bank.cs" />
+    <Compile Include="Classes\Bonding.cs" />
+    <Compile Include="Classes\BondingPriority.cs" />
+    <Compile Include="Classes\BorderTree.cs" />
+    <Compile Include="Classes\Cane.cs" />
+    <Compile Include="Classes\CaneDesese.cs" />
+    <Compile Include="Classes\CaneType.cs" />
+    <Compile Include="Classes\CCalSettingC.cs" />
+    <Compile Include="Classes\Center.cs" />
+    <Compile Include="Classes\CenterTruckChallanStationery.cs" />
+    <Compile Include="Classes\CentreClerk.cs" />
+    <Compile Include="Classes\CentreWiseMill.cs" />
+    <Compile Include="Classes\Chemical.cs" />
+    <Compile Include="Classes\Circle.cs" />
+    <Compile Include="Classes\Allow_Abnormal.cs" />
+    <Compile Include="Classes\ClAbnormalAppRights.cs" />
+    <Compile Include="Classes\ClAbnormalRights.cs" />
+    <Compile Include="Classes\PendingReports.cs" />
+    <Compile Include="Classes\OtherWeightQuery.cs" />
+    <Compile Include="Classes\PortingBL.cs" />
+    <Compile Include="Classes\PressMudQuery.cs" />
+    <Compile Include="Classes\Pressmud_Data.cs" />
+    <Compile Include="Classes\SugarSale_BL.cs" />
+    <Compile Include="Classes\OtherItemMst.cs" />
+    <Compile Include="Classes\ValidateYard.cs" />
+    <Compile Include="Classes\ValidateCounter.cs" />
+    <Compile Include="Classes\UserMst.cs" />
+    <Compile Include="Classes\Clerks.cs" />
+    <Compile Include="Classes\comman\login.cs" />
+    <Compile Include="Classes\Constr.cs" />
+    <Compile Include="Classes\Contractor.cs" />
+    <Compile Include="Classes\controldetail.cs" />
+    <Compile Include="Classes\Crop.cs" />
+    <Compile Include="Classes\CropCondition.cs" />
+    <Compile Include="Classes\dataimport.cs" />
+    <Compile Include="Classes\DigitizerType.cs" />
+    <Compile Include="Classes\DiskFileDestinationOptions.cs" />
+    <Compile Include="Classes\District.cs" />
+    <Compile Include="Classes\Division.cs" />
+    <Compile Include="Classes\Enquiry\CardEnquiry.cs" />
+    <Compile Include="Classes\Enquiry\GrowerEnquiry.cs" />
+    <Compile Include="Classes\Fert.cs" />
+    <Compile Include="Classes\Files.cs" />
+    <Compile Include="Classes\FreePurchy.cs" />
+    <Compile Include="Classes\ftp.cs" />
+    <Compile Include="Classes\Grower.cs" />
+    <Compile Include="Classes\GrowerIndent.cs" />
+    <Compile Include="Classes\GWControl.cs" />
+    <Compile Include="Classes\HHC\CentreSetting.cs" />
+    <Compile Include="Classes\HHC\MachineEntry.cs" />
+    <Compile Include="Classes\HHC\ModeSetting.cs" />
+    <Compile Include="Classes\HindiTyping.cs" />
+    <Compile Include="Classes\Historycl.cs" />
+    <Compile Include="Classes\Hologram.cs" />
+    <Compile Include="Classes\images\images.cs" />
+    <Compile Include="Classes\Indent.cs" />
+    <Compile Include="Classes\Irrigation.cs" />
+    <Compile Include="Classes\Item.cs" />
+    <Compile Include="Classes\Katta.cs" />
+    <Compile Include="Classes\LandType.cs" />
+    <Compile Include="Classes\LoanType.cs" />
+    <Compile Include="Classes\MainBank.cs" />
+    <Compile Include="Classes\ModeOfSupply.cs" />
+    <Compile Include="Classes\Officer.cs" />
+    <Compile Include="Classes\oracle\OracleDb.cs" />
+    <Compile Include="Classes\ClActionMenu.cs" />
+    <Compile Include="Classes\ParamControl.cs" />
+    <Compile Include="Classes\Parameter\NumericParameter.cs" />
+    <Compile Include="Classes\Parameter\Parameters.cs" />
+    <Compile Include="Classes\PaymentCheckList.cs" />
+    <Compile Include="Classes\Payment\CashPayment\BorderRate.cs" />
+    <Compile Include="Classes\Payment\CashPayment\CaneRate.cs" />
+    <Compile Include="Classes\Payment\CashPayment\CashAdvPayment.cs" />
+    <Compile Include="Classes\Payment\CashPayment\CashAdvPayment1.cs" />
+    <Compile Include="Classes\Payment\CashPayment\PassControl.cs" />
+    <Compile Include="Classes\Payment\CashPayment\PaymentDateOpen.cs" />
+    <Compile Include="Classes\PrintData.cs" />
+    <Compile Include="Classes\CPriority.cs" />
+    <Compile Include="Classes\ProcProcess.cs" />
+    <Compile Include="Classes\PurchyAgainstLoan.cs" />
+    <Compile Include="Classes\PurchyFormat.cs" />
+    <Compile Include="Classes\ReasonMaster.cs" />
+    <Compile Include="Classes\ReceiptStationary.cs" />
+    <Compile Include="Classes\Report\CalendarReport.cs" />
+    <Compile Include="Classes\Report\CenterWiseBasicQuota.cs" />
+    <Compile Include="Classes\Report\CenterWiseIndentReport.cs" />
+    <Compile Include="Classes\Report\DuplicateGrowerReport.cs" />
+    <Compile Include="Classes\Report\GrowerAmountEnquirycl.cs" />
+    <Compile Include="Classes\Report\khatauni.cs" />
+    <Compile Include="Classes\Report\LoaderReport.cs" />
+    <Compile Include="Classes\Report\LoanReport.cs" />
+    <Compile Include="Classes\Report\ModeUpdationReport.cs" />
+    <Compile Include="Classes\Report\PlantingReport.cs" />
+    <Compile Include="Classes\Report\PurchyPrint.cs" />
+    <Compile Include="Classes\Report\rpCentreWiseBondingReportcl.cs" />
+    <Compile Include="Classes\Report\SocietyWiseIndentReports.cs" />
+    <Compile Include="Classes\Report\SurveyReport.cs" />
+    <Compile Include="Classes\Report\VillageLadger.cs" />
+    <Compile Include="Classes\Report\VillageWiseArea.cs" />
+    <Compile Include="Classes\Report\WeightmentSheet.cs" />
+    <Compile Include="Classes\Season.cs" />
+    <Compile Include="Classes\Seasoncl.cs" />
+    <Compile Include="Classes\SeedSupplier.cs" />
+    <Compile Include="Classes\ServerConnection.cs" />
+    <Compile Include="Classes\Sheetentry.cs" />
+    <Compile Include="Classes\ShowingMethod.cs" />
+    <Compile Include="Classes\Society.cs" />
+    <Compile Include="Classes\Soil.cs" />
+    <Compile Include="Classes\SubsidyType.cs" />
+    <Compile Include="Classes\SurveyAreaReport.cs" />
+    <Compile Include="Classes\SurveyorVillage.cs" />
+    <Compile Include="Classes\Systeminfo.cs" />
+    <Compile Include="Classes\Target.cs" />
+    <Compile Include="Classes\Tehsil.cs" />
+    <Compile Include="Classes\Test.cs" />
+    <Compile Include="Classes\Tool\BakupRestore.cs" />
+    <Compile Include="Classes\Tool\ConnectToServer.cs" />
+    <Compile Include="Classes\Tool\IndentMessage.cs" />
+    <Compile Include="Classes\Tool\PurchyPrinting.cs" />
+    <Compile Include="Classes\Tool\sms.cs" />
+    <Compile Include="Classes\Transporter.cs" />
+    <Compile Include="Classes\TransRate.cs" />
+    <Compile Include="Classes\Truck.cs" />
+    <Compile Include="Classes\TypeActivity.cs" />
+    <Compile Include="Classes\Uom.cs" />
+    <Compile Include="Classes\UserDatabases.cs" />
+    <Compile Include="Classes\Varity.cs" />
+    <Compile Include="Classes\Village.cs" />
+    <Compile Include="Classes\Weighment\BorderTransLoder.cs" />
+    <Compile Include="Classes\Weighment\Cancel.cs" />
+    <Compile Include="Classes\Weighment\CentrePurchase.cs" />
+    <Compile Include="Classes\Weighment\GatePurchase.cs" />
+    <Compile Include="Classes\Weighment\Gross.cs" />
+    <Compile Include="Classes\Weighment\IndentPendingReport.cs" />
+    <Compile Include="Classes\Weighment\OtherWeightmentWT_BL.cs" />
+    <Compile Include="Classes\Weighment\DistWeightment_BL.cs" />
+    <Compile Include="Classes\Weighment\OtherWeightment_BL.cs" />
+    <Compile Include="Classes\Weighment\OtherWmntQuery.cs" />
+    <Compile Include="Classes\Weighment\Payment.cs" />
+    <Compile Include="Classes\Weighment\PendingTokenList.cs" />
+    <Compile Include="Classes\Weighment\PurchyReprint.cs" />
+    <Compile Include="Classes\Weighment\PurGross.cs" />
+    <Compile Include="Classes\Weighment\PurTare.cs" />
+    <Compile Include="Classes\Weighment\PurTokenCaneWt.cs" />
+    <Compile Include="Classes\Weighment\SetDate.cs" />
+    <Compile Include="Classes\Weighment\Tare.cs" />
+    <Compile Include="Classes\Weighment\TGT.cs" />
+    <Compile Include="Classes\Weighment\Token.cs" />
+    <Compile Include="Classes\Weighment\TruckTGT.cs" />
+    <Compile Include="Classes\Weighment\WeighmentReport.cs" />
+    <Compile Include="Classes\Weighment\WReport.cs" />
+    <Compile Include="Classes\WeightRead.cs" />
+    <Compile Include="Classes\Zone.cs" />
+    <Compile Include="Classes\Zone_item.cs" />
+    <Compile Include="Controls\headinglabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\headinglabel.Designer.cs">
+      <DependentUpon>headinglabel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="images.cs" />
+    <Compile Include="Logs.cs" />
+    <Compile Include="Model\actiongroup.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\activity.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\activity_type.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Bank.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\BANK_FORMAT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Boolean_Parameter.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\BorderRate.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\BorderTree.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CalenderPrint.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CalenderPrintVillGrower.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CalenderClasses.cs" />
+    <Compile Include="Model\CalSetting.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CalSettingC.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\canedb.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>canedb.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\canedb.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\canedb.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>canedb.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Cane_Disease.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Cane_type.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\cardnumber.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CashAdvancePayment.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CashPaymentOpen.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CDF_Req.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Centre.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CentreClerk.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Chemical.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CIRCLE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Contract.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CROP.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Crop_Condition.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\dada.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DailyActivity.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Deduction.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DeductionType.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DemoCenterWise.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\District.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Division.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DuplicateGrower1_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DuplicateGrower_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Expenses_Entry.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\FACTORYRATE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\FAMILY.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Fertilizer.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\File.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\formaction.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Gashti.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\gashti20170619.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\gasti_log.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\getFordNightAndCol1_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\getFordNightAndCol_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\getPlotVariety1_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\getPlotVariety_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\get_target.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Gross.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\GrossLog.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\GrossWtPrintView.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\grouprole.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Grower.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\GrowerBond.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\GrowerNameMatching.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Grower_Area.cs" />
+    <Compile Include="Model\grower_bkp_15_06_2017.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HHCVIS_MachineID.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HHCWT_TCPREQUEST.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HHCWT_TCPREQUEST_DETAILS.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HHC_CentreGross.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HISTORY.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HologramNo.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\HourlyCrushingReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Indent.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\indentFamily.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\IRRIGATION.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ISSUED.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\IssuedBackup.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\IssueImportProcess.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\IVR_GROWER_ENQ.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\IVR_LOG.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Katta.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\KHASRA.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LandType.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LoaderBill.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LoadType.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOAD_BILL_PAY.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Loan.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LoanType.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Loan_Ded.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Loat.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_GROSS.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_GROWER.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_ISSUED.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_MILLPUR.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_Mode.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Log_PurchasePay.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_PURCHYMODIFICATION.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_TGross.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_TOKEN.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_TTARE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_TTOKEN.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LOG_VILLAGE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\MainServerConnection.cs" />
+    <Compile Include="Model\Main_Bank.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\MDatabase.cs" />
+    <Compile Include="Model\message.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\MILL_PUR.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Mode.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Mon_Rcpt.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\MyFarmer.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Numeric_Parameter.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\OFFICER.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Officer_Category.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Operator.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\opr_Centre.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\parameter.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PARAMETER_GROUP.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PAYMENT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PaymentRecieptEntry.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Planting.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PlotGrowerBond.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PreCalendar.cs" />
+    <Compile Include="Model\PrintTTareWt.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PrintTTGrossWtView.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PriorityCalendaring.cs" />
+    <Compile Include="Model\PriorityCalendering.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ProcProcess.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PRO_NOTES.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Purchase.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PurchasePay.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PurchySumAmt.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PURCHYWISELOAN.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PURCHY_FORMAT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\PUR_SUMM.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\reason.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Receipt.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ReceiptPay.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\REMARK.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\RoleClasses.cs" />
+    <Compile Include="Model\runcol.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Season.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SeedDistibution.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SeedPlanting.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SeedPurchase.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SeedSupplier.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SEED_GATEPASS.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SEED_INDENT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Seed_issue_slip_entry.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SEED_RESERVATION.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Seed_Transporter.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ServerHistory.cs" />
+    <Compile Include="Model\Sheet.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ShowingMethod.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Society.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SocietyYield.cs" />
+    <Compile Include="Model\SOC_CNT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SOIL.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SoilData.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\sp_helpdiagramdefinition1_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\sp_helpdiagramdefinition_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\sp_helpdiagrams1_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\sp_helpdiagrams_Result.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ST_AT_CNT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\St_Receipt.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SUBSIDY.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\SUBSIDY_TYPE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\sysdiagram.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TareWtPrintView.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TARGET.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Tehsil.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TGross.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TGT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Token.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TokenLog.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TokenPrintView.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TRANSFERAREA.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Transporter.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TransporterBill.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TRANS_BILL_PAY.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TRANS_RATE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Truck.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TruckTGT.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TTare.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Ttoken.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\TTokenPrintView.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Unit.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Uom.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\User.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\usergroup.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\userrole.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\userwork.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Variety.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewGrowerMasterDetail.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewPayment.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewPaymentReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewPurSum.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewSameGrossWeightList.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ViewSameGrossWeightListCentre.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_1.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_2.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_AcknowledgementList.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_bal_loan.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePlantingLagerReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePurchaseDayBook.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePurchaseDayBook1.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePurchaseDayBookSocicetyReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePurchaseSumm.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CanePurchaseSumm1.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CategoryVarietyWiseReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_CentreReceipts.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_DateWiseCashPaymentList.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_dblog.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_DreiseReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_full_indent_data.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_gashti_precalender.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_gasti_areasum.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_gasti_areasum2.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_gasti_reports.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_indent_family.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_ivrs_survey.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_KhatauniNo2.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_Loan.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_LoanDeductionSummary.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_LoanRecover.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_LoanRecover1.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_MussannaReport.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_NEW.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_Pl.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_Planting.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_PurchyPrint.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_SheetInd.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_sheet_grid.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_society.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_societydaybook.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_SocietyIndentReports.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_surveyerwisesurvey.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_SurveySupplyReport1.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_SurveySupplyReport2.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_userformactions.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_users.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_variety_data.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\view_villagedata.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\View_villageladger.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Village.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ZONE.cs">
+      <DependentUpon>canedb.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Parameters\ControlParameters.cs" />
+    <Compile Include="Parameters\IEnumerableExtensions.cs" />
+    <Compile Include="Parameters\ParameterGroup.cs" />
+    <Compile Include="print\printtolpt.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Server\Command.cs" />
+    <Compile Include="Speech\Speaker.cs" />
+    <Compile Include="UserManagement\Usermanagement.cs" />
+    <Compile Include="utility\EncryptData.cs" />
+    <Compile Include="utility\utility.cs" />
+    <Compile Include="utility\weighmentsetting.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\headinglabel.resx">
+      <DependentUpon>headinglabel.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Classes\settings\" />
+  </ItemGroup>
+  <ItemGroup>
+    <EntityDeploy Include="Model\canedb.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>canedb.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Model\canedb.edmx.diagram">
+      <DependentUpon>canedb.edmx</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Model\canedb.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>canedb.edmx</DependentUpon>
+      <LastGenOutput>canedb.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Model\canedb.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>canedb.edmx</DependentUpon>
+      <LastGenOutput>canedb.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\sql_san\sql_san\sql_san.csproj">
+      <Project>{91e901c0-6fd0-4cf8-9e5c-af16cac15a82}</Project>
+      <Name>sql_san</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Vibrantdblib\Vibrantdblib.csproj">
+      <Project>{2363cac9-b53f-47d1-8f54-85b3c8c5f4c7}</Project>
+      <Name>Vibrantdblib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AXVLC">
+      <Guid>{DF2BBE39-40A8-433B-A279-073F48DA94B6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

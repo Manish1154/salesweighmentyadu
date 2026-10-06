@@ -1,0 +1,17 @@
+
+
+                                     BAJAJ HINDUSTHAN SUGAR LIMITED,Pratappur
+      Weight difference Define Kg between two Consecutive Gross Weighment of Centre Receipt                   
+                                                  Season :2022-23
+FROM DATE  :27/12/2020    TO DATE 08/09/2023  TIME :06:08
+DATE       :08/09/2023                                                                      Page No.:1
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Sno. Weighment TruckNo  CentreCode/Name          Challan    Token Token Date  Time      Gross Gross Date  Time    Gross  Tare Date  Time         Tare
+     Detail                                       Number   Number                        Slip                    Weight                        Weight
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 2nd       OR04G6928       128 BAITALPUR GA  2650088        7 07/09/2023 00:00      10006 07/09/2023 00:00   120.00 07/09/2023 00:00        25.00
+     1st       BR283182        128 BAITALPUR GA   230134        6 06/09/2023 00:00      10005 06/09/2023 00:00   120.00 06/09/2023 00:00        45.00
+
+   2 2nd       BR25A4449       128 BAITALPUR GA   840054        8 08/09/2023 00:00      10007 08/09/2023 00:00   120.00 08/09/2023 00:00        17.00
+     1st       OR04G6928       128 BAITALPUR GA  2650088        7 07/09/2023 00:00      10006 07/09/2023 00:00   120.00 07/09/2023 00:00        25.00
+

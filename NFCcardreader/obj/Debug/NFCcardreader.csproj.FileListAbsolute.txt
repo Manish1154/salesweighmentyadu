@@ -1,0 +1,145 @@
+E:\Pradeep\sathiyawWeighment\sathiaw\NFCcardreader\bin\Debug\NFCcardreader.dll
+E:\Pradeep\sathiyawWeighment\sathiaw\NFCcardreader\bin\Debug\NFCcardreader.pdb
+E:\Pradeep\sathiyawWeighment\sathiaw\NFCcardreader\obj\Debug\NFCcardreader.dll
+E:\Pradeep\sathiyawWeighment\sathiaw\NFCcardreader\obj\Debug\NFCcardreader.pdb
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+E:\Weightment\Weightment2021\Pratappur\Weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+G:\Weightment\Weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+G:\Weightment\Weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+G:\Weightment\Weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+G:\Weightment\Weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+G:\Weightment\Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+G:\Weightment\Weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\bin\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\bin\Debug\NFCcardreader.pdb
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\obj\Debug\NFCcardreader.dll
+G:\Weightment\Bajaj Smart Weight SQL\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\09.14Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\10.15Mar2023 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.AssemblyReference.cache
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\Orcle To Sql Convert project\12.14Jul2023 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\SQLWeightment\2.29Sep2023 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\SQLWeightment\16.23Oct2023 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.AssemblyReference.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.AssemblyReference.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\SmartReaderACR120.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\Bindal_Sql_SmartWeighment\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\Birla\Project\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.pdb

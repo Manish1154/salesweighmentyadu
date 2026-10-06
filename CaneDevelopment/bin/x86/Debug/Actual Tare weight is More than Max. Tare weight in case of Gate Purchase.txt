@@ -1,0 +1,15 @@
+
+
+                                     BINDALS PAPERS MILLS LIMITED  
+            Actual Tare weight is More than Max. Tare weight in case of Gate Purchase                     
+                                                  Season :2023-24
+FROM DATE  :05/11/2023    TO DATE 05/12/2023  TIME :02:45
+DATE       :05/11/2023                                                                      Page No.:1
+====================================================================================================================================================
+  Sno.       Date  MillPurchy  VillCode  GrowerCode/Name                IndentNo.  CentreName      ModeSupply       Remark       
+                                             Father Name                                                                           
+====================================================================================================================================================
+    1  05/11/2023     1000424     10045    20701077 GANESH           100143174768  MILL GATE       TRIPLLER-27      Tare Wt:31.65 Max Tare Wt:30  
+                                                    INDAR          
+    2  05/11/2023     1000496     10230    20705064 DEVENDER SINGH   100023173912  MILL GATE       BULL CART-18     Tare Wt:21.40 Max Tare Wt:20  
+                                                    BALVEER SINGH  

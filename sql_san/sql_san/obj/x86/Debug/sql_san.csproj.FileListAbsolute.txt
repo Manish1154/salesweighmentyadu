@@ -1,0 +1,371 @@
+D:\programms\pradeep\sql_san\bin\Debug\sql_san.dll
+D:\programms\pradeep\sql_san\bin\Debug\sql_san.pdb
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.csprojResolveAssemblyReference.cache
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.Cache
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.dll
+D:\programms\pradeep\sql_san\obj\x86\Debug\sql_san.pdb
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sql_san.dll
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sql_san.pdb
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+H:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sql_san.dll
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sql_san.pdb
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\mscorlib.dll
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sortkey.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\sorttbls.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\big5.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\bopomofo.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\ksc.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\prc.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\prcp.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\xjis.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\normidna.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\normnfc.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\normnfd.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\normnfkc.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\bin\Debug\normnfkd.nlp
+E:\Weightment\Weightment2021\Pratappur\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CopyComplete
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\bin\Debug\sql_san.dll
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+C:\Users\ARUN\Desktop\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+G:\Weightment\Weight\sql_san\sql_san\bin\Debug\sql_san.dll
+G:\Weightment\Weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+G:\Weightment\Weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\bin\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\bin\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\bin\Debug\sql_san.dll
+G:\Weightment\Bajaj Smart Weight SQL\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csprojResolveAssemblyReference.cache
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.Cache
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\6.15feb2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\14.11Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\Orcle To Sql Convert project\19.19Aug2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\SQLWeightment\3.06Oct2023 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\SQLWeightment\BindalSqlDec\04.06Jan2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\SQLWeightment\BindalSqlDec\13.5Mar2024 weight\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\WINDOW Projects\SQLWeightment\BindalSqlSmart\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\other\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Birla\pip_mun\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\ANPR Client\IGL GIDA\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
