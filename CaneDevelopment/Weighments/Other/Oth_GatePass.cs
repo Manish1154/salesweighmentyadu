@@ -65,8 +65,8 @@ namespace CaneDevelopment.Weighments.Other
                 cbAnpr.Enabled = false;
                 
                 txtDriverName.ShortcutsEnabled = true;
-                txtDriverMobile.ShortcutsEnabled = true;
-                txtDL.ShortcutsEnabled = true;
+                //txtDriverMobile.ShortcutsEnabled = true;
+                //txtDL.ShortcutsEnabled = true;
                 DataTable dtItem = objBL.getItemList();
                 if (dtItem == null || dtItem.Rows.Count == 0)
                 {
@@ -127,7 +127,7 @@ namespace CaneDevelopment.Weighments.Other
                     }
                    
                 }
-                cbGate.SelectedIndex = 0;
+              //  cbGate.SelectedIndex = 0;
                 DataTable dtTrcuk = objBL.getTruck();
                 cbCompany.DataSource = dtcmny;
                 cbCompany.DisplayMember = "c_name";
@@ -203,29 +203,29 @@ namespace CaneDevelopment.Weighments.Other
                     txtDriverName.AutoCompleteCustomSource = coll;
                 }
                 dtDriver = objBL.getDriverMobile();
-                if (dtDriver != null && dtDriver.Rows.Count > 0)
-                {
-                    AutoCompleteStringCollection coll = new AutoCompleteStringCollection();
-                    foreach (DataRow drDriver in dtDriver.Rows)
-                    {
-                        coll.Add(drDriver["OTH_DRIVERMOB"].ToString().Trim());
-                    }
-                    txtDriverMobile.AutoCompleteMode = AutoCompleteMode.Suggest;
-                    txtDriverMobile.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                    txtDriverMobile.AutoCompleteCustomSource = coll;
-                }
+                //if (dtDriver != null && dtDriver.Rows.Count > 0)
+                //{
+                //    AutoCompleteStringCollection coll = new AutoCompleteStringCollection();
+                //    foreach (DataRow drDriver in dtDriver.Rows)
+                //    {
+                //        coll.Add(drDriver["OTH_DRIVERMOB"].ToString().Trim());
+                //    }
+                //    txtDriverMobile.AutoCompleteMode = AutoCompleteMode.Suggest;
+                //    txtDriverMobile.AutoCompleteSource = AutoCompleteSource.CustomSource;
+                //    txtDriverMobile.AutoCompleteCustomSource = coll;
+                //}
                 dtDriver = objBL.getOTH_TRANSPORTER();
-                if (dtDriver != null && dtDriver.Rows.Count > 0)
-                {
-                    AutoCompleteStringCollection coll = new AutoCompleteStringCollection();
-                    foreach (DataRow drDriver in dtDriver.Rows)
-                    {
-                        coll.Add(drDriver["OTH_TRANSPORTER"].ToString().Trim());
-                    }
-                    txtTranspoter.AutoCompleteMode = AutoCompleteMode.Suggest;
-                    txtTranspoter.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                    txtTranspoter.AutoCompleteCustomSource = coll;
-                }
+                //if (dtDriver != null && dtDriver.Rows.Count > 0)
+                //{
+                //    AutoCompleteStringCollection coll = new AutoCompleteStringCollection();
+                //    foreach (DataRow drDriver in dtDriver.Rows)
+                //    {
+                //        coll.Add(drDriver["OTH_TRANSPORTER"].ToString().Trim());
+                //    }
+                //    txtTranspoter.AutoCompleteMode = AutoCompleteMode.Suggest;
+                //    txtTranspoter.AutoCompleteSource = AutoCompleteSource.CustomSource;
+                //    txtTranspoter.AutoCompleteCustomSource = coll;
+                //}
                 int _Gate1 = 0;
                 string Gate = "";
                 try
@@ -242,8 +242,8 @@ namespace CaneDevelopment.Weighments.Other
                  DeviceID = VibrantLib.Classes.oracle.OracleDb.get_String(Query, Constr.constr);                
                 if (_Gate1 > 2) _Gate1 = 2;
                 if (_Gate1 < 1) _Gate1 = 1;
-                cbGate.SelectedIndex = (_Gate1 - 1);
-                if (Gate.Length > 0) cbGate.Enabled = false;
+                //cbGate.SelectedIndex = (_Gate1 - 1);
+                //if (Gate.Length > 0) cbGate.Enabled = false;
                 cbCompany.Focus();
 
                 timer1.Start();
@@ -424,16 +424,16 @@ namespace CaneDevelopment.Weighments.Other
                             }
                         }
                         string FImagName = " ", BImagName = " ";
-                        string Query = "select COUNT(*) from Vib_Oth_License where license_NO='" + txtLicenseNo.Text.Trim() + "' and GETDATE() between STARTDT and ENDDATE";
-                        string Countdata = VibrantLib.Classes.oracle.OracleDb.get_String(Query, Constr.constr);
-                        if (Countdata == "0")
-                        {
-                            Query = "select 'License not valid, Allow only From '+format(STARTDT,'dd/MM/yyyy hh:mm tt')+' To '+format(ENDDATE,'dd/MM/yyyy hh:mm tt') from Vib_Oth_License where license_NO='" + txtLicenseNo.Text.Trim() + "'";
-                            Countdata = VibrantLib.Classes.oracle.OracleDb.get_String(Query, Constr.constr);
-                            Countdata = Countdata.Length == 0 ? "License not valid" : Countdata;
-                            MessageBox.Show(Countdata);
-                            return;
-                        }
+                        //string Query = "select COUNT(*) from Vib_Oth_License where license_NO='" + txtLicenseNo.Text.Trim() + "' and GETDATE() between STARTDT and ENDDATE";
+                        //string Countdata = VibrantLib.Classes.oracle.OracleDb.get_String(Query, Constr.constr);
+                        //if (Countdata == "0")
+                        //{
+                        //    Query = "select 'License not valid, Allow only From '+format(STARTDT,'dd/MM/yyyy hh:mm tt')+' To '+format(ENDDATE,'dd/MM/yyyy hh:mm tt') from Vib_Oth_License where license_NO='" + txtLicenseNo.Text.Trim() + "'";
+                        //    Countdata = VibrantLib.Classes.oracle.OracleDb.get_String(Query, Constr.constr);
+                        //    Countdata = Countdata.Length == 0 ? "License not valid" : Countdata;
+                        //    MessageBox.Show(Countdata);
+                        //    return;
+                        //}
                         if (CameraMode == 1 || CameraMode == 3)
                         {                          
                             string[] anpripdata = GWControl.KANTA_CameraI_IP.Split(new Char[] { ':' });
@@ -447,12 +447,7 @@ namespace CaneDevelopment.Weighments.Other
                                 return;
                             }
                         }
-
-
-
-
-
-
+                        
                         int Inout = 0;
                         if (cbWtType.SelectedItem.ToString().ToLower() == "outward")
                         {
@@ -462,7 +457,7 @@ namespace CaneDevelopment.Weighments.Other
                         {
                             Inout = 2;
                         }
-                        string Result = objBL.Proc_Call(cbCompany.SelectedValue.ToString(), cbItem.SelectedValue.ToString(), txtTruckNo.Text, TDate, TIME, 1, Inout.ToString(), txtDriverMobile.Text, cbVehicleType.Text, txtTranspoter.Text, "0", GWControl.KANTA_COUNTERNO.ToString(), Constr.currentuser, 0, PressmudRef: PressMudRefNo, Driver: txtDriverName.Text, DriverDl: txtDL.Text, CardNo: Cno);
+                        string Result = objBL.Proc_Call(cbCompany.SelectedValue.ToString(), cbItem.SelectedValue.ToString(), txtTruckNo.Text, TDate, TIME, 1, Inout.ToString(), "9999999999", cbVehicleType.Text, "NA", "0", GWControl.KANTA_COUNTERNO.ToString(), Constr.currentuser, 0, PressmudRef: PressMudRefNo, Driver: txtDriverName.Text, DriverDl: "NA", CardNo: Cno);
                         if (Result.Length > 0)
                         {
                             int temp;
@@ -472,7 +467,7 @@ namespace CaneDevelopment.Weighments.Other
                                 return;
                             }
                             txtToken.Text = Result;
-                           string Query1 = "update VIB_OTHER_CANE set OTH_TOK_FIMG='"+FImagName+"',OTHER_IGP='" + txtIgpNo.Text.Trim().Replace("'", "") + "',OTHER_license='" + txtLicenseNo.Text.Trim().Replace("'", "") + "',oth_gate='" + cbGate.Text.Trim().Replace("'", "") + "',oth_trans='" + txtTrans.Text.Replace("'", "") + "',OTH_ADD='" + txtAddress.Text.Replace("'", "") + "',OTH_PARTY_NAME='" + txtPartyName.Text.Replace("'", "") + "',OTH_SUPPLIER='" + txtPartyCode.Text.Replace("'", "") + "',oth_GateRemark='" + txtNarration.Text.Replace("'", "") + "',OTH_OT_CUSTOMER='" + txtSupOneTime.Text.Trim().Replace("'", "") + "',OTH_OT_TRANS='" + txtTransOneTime.Text.Trim().Replace("'", "") + "',OTH_CHALLANWT='" + txtChallanwt.Text + "' where OTH_NO=" + Result;
+                           string Query1 = "update VIB_OTHER_CANE set OTH_TOK_FIMG='"+FImagName+"',OTHER_IGP='" + txtIgpNo.Text.Trim().Replace("'", "") + "',OTHER_license='NA',oth_gate='GATE – 1',oth_trans='1',OTH_ADD='" + txtAddress.Text.Replace("'", "") + "',OTH_PARTY_NAME='" + txtPartyName.Text.Replace("'", "") + "',OTH_SUPPLIER='" + txtPartyCode.Text.Replace("'", "") + "',oth_GateRemark='" + txtNarration.Text.Replace("'", "") + "',OTH_OT_CUSTOMER='" + txtSupOneTime.Text.Trim().Replace("'", "") + "',OTH_OT_TRANS='NA',OTH_CHALLANWT='" + txtChallanwt.Text + "' where OTH_NO=" + Result;
                             VibrantLib.Classes.oracle.OracleDb.ExecuteNonQuery(Query1, Constr.constr);
                             UpdateLastData();
                             if (GWControl.OTH_TOKEN_PRINT_IMPLEMENT == 0)
@@ -527,23 +522,23 @@ namespace CaneDevelopment.Weighments.Other
                             cbItem.SelectedIndex = -1;
                             txtTruckNo.Text = "";
                             txtPressMudRef.Text = "";
-                            txtDriverMobile.Text = "";
+                           // txtDriverMobile.Text = "";
                             txtDriverName.Text = "";
                             cbVehicleType.SelectedIndex = 0;
-                            txtTranspoter.Text = "";
+                          //  txtTranspoter.Text = "";
                             txtPressMudRef.Text = "";
                             cbVehicleType.SelectedIndex = 0;
-                            txtDL.Text = "";
-                            txtLicenseNo.Text = "";
+                          //  txtDL.Text = "";
+                           // txtLicenseNo.Text = "";
                             txtIgpNo.Text = "";
-                            txtTrans.Text = "";
+                        //    txtTrans.Text = "";
                             //   cbGate.SelectedIndex = 0;
                             txtPartyCode.Text = "";
                             txtPartyName.Text = "";
                             txtNarration.Text = "";
                             txtAddress.Text = "";
                             txtSupOneTime.Text = "";
-                            txtTransOneTime.Text = "";
+                           // txtTransOneTime.Text = "";
                             lblUHF.Text = "";
                             cbItem.Focus();
                         }
@@ -580,51 +575,51 @@ namespace CaneDevelopment.Weighments.Other
                 errorProvider1.SetError(txtDriverName, "Cannot Be Blank");
                 isvalidate = false;
             }
-            if (txtDriverMobile.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtDriverMobile, "Cannot Be Blank");
-                isvalidate = false;
-            }
-            if (txtDriverMobile.Text.Length != 10)
-            {
-                errorProvider1.SetError(txtDriverMobile, "Mobile Should be 10 digit");
-                isvalidate = false;
-            }
-            if (txtTranspoter.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtTranspoter, "Cannot Be Blank");
-                isvalidate = false;
-            }
+            //if (txtDriverMobile.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtDriverMobile, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
+            //if (txtDriverMobile.Text.Length != 10)
+            //{
+            //    errorProvider1.SetError(txtDriverMobile, "Mobile Should be 10 digit");
+            //    isvalidate = false;
+            //}
+            //if (txtTranspoter.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtTranspoter, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
             if (cbVehicleType.SelectedIndex <= 0)
             {
                 errorProvider1.SetError(cbVehicleType, "Cannot Be Blank");
                 isvalidate = false;
             }
-            if (txtDL.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtDL, "Cannot Be Blank");
-                isvalidate = false;
-            }
-            if (txtLicenseNo.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtLicenseNo, "Cannot Be Blank");
-                isvalidate = false;
-            }
+            //if (txtDL.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtDL, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
+            //if (txtLicenseNo.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtLicenseNo, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
             if (txtIgpNo.Text.Trim() == "")
             {
                 errorProvider1.SetError(txtIgpNo, "Cannot Be Blank");
                 isvalidate = false;
             }
-            if (cbGate.SelectedIndex < 0)
-            {
-                errorProvider1.SetError(cbGate, "Cannot Be Blank");
-                isvalidate = false;
-            }
-            if (txtTrans.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtTrans, "Cannot Be Blank");
-                isvalidate = false;
-            }
+            //if (cbGate.SelectedIndex < 0)
+            //{
+            //    errorProvider1.SetError(cbGate, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
+            //if (txtTrans.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtTrans, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
 
             if (txtPartyCode.Text.Trim() == "")
             {
@@ -641,11 +636,11 @@ namespace CaneDevelopment.Weighments.Other
                 errorProvider1.SetError(txtSupOneTime, "Cannot Be Blank");
                 isvalidate = false;
             }
-            if (txtTransOneTime.Enabled && txtTransOneTime.Text.Trim() == "")
-            {
-                errorProvider1.SetError(txtTransOneTime, "Cannot Be Blank");
-                isvalidate = false;
-            }
+            //if (txtTransOneTime.Enabled && txtTransOneTime.Text.Trim() == "")
+            //{
+            //    errorProvider1.SetError(txtTransOneTime, "Cannot Be Blank");
+            //    isvalidate = false;
+            //}
             if (txtPressMudRef.Enabled)
             {
                 if (txtPressMudRef.Text.Trim() == "")
@@ -675,7 +670,7 @@ namespace CaneDevelopment.Weighments.Other
         {
             txtPressMudRef.Enabled = false;
             txtPressMudRef.Text = "";
-            txtLicenseNo.Text = "";
+        //    txtLicenseNo.Text = "";
             cbWtType.SelectedIndex = -1;
             if (cbItem.SelectedIndex >= 0)
             {
@@ -696,7 +691,7 @@ namespace CaneDevelopment.Weighments.Other
                 {
                     cbWtType.SelectedIndex = (_itemtype - 1);
                 }
-                txtLicenseNo.Text = objBL.getlicense(Data);
+               // txtLicenseNo.Text = objBL.getlicense(Data);
 
                 //Check 
                 ItemString = objBL.getISIGPFLG(Data);
@@ -955,54 +950,54 @@ namespace CaneDevelopment.Weighments.Other
 
         private void txtTrans_TextChanged(object sender, EventArgs e)
         {
-            txtTranspoter.Text = "";
-            txtSupOneTime.Text = "";
+            //txtTranspoter.Text = "";
+            //txtSupOneTime.Text = "";
         }
 
         private void txtTrans_Leave(object sender, EventArgs e)
         {
-            txtTransOneTime.Text = "";
-            txtTransOneTime.Enabled = true;
-            txtTransOneTime.BackColor = System.Drawing.Color.White;
-            if (txtTrans.Text.Trim().Length > 0)
-            {
-                txtTranspoter.Text = objBL.getTransName(txtTrans.Text.Trim());
-                if (txtTranspoter.Text.Trim().Length == 0)
-                {
-                    txtTrans.Text = "";
-                }
-                else
-                {
-                    if (txtTrans.Text == "T35")
-                    {
-                        txtTransOneTime.Focus();
-                    }
-                    else
-                    {
-                        txtTransOneTime.Enabled = false;
-                        txtTransOneTime.BackColor = System.Drawing.SystemColors.Control;
-                    }
-                }
-            }
+            //txtTransOneTime.Text = "";
+            //txtTransOneTime.Enabled = true;
+            //txtTransOneTime.BackColor = System.Drawing.Color.White;
+            //if (txtTrans.Text.Trim().Length > 0)
+            //{
+            //    txtTranspoter.Text = objBL.getTransName(txtTrans.Text.Trim());
+            //    if (txtTranspoter.Text.Trim().Length == 0)
+            //    {
+            //        txtTrans.Text = "";
+            //    }
+            //    else
+            //    {
+            //        if (txtTrans.Text == "T35")
+            //        {
+            //            txtTransOneTime.Focus();
+            //        }
+            //        else
+            //        {
+            //            txtTransOneTime.Enabled = false;
+            //            txtTransOneTime.BackColor = System.Drawing.SystemColors.Control;
+            //        }
+            //    }
+            //}
         }
 
-        private void txtTrans_KeyDown(object sender, KeyEventArgs e)
-        {
-            if (e.KeyCode == Keys.F1)
-            {
-                txtTranspoterHelp();
-            }
-        }
-        private void txtTrans_DoubleClick(object sender, EventArgs e)
-        {
-            txtTranspoterHelp();
-        }
-        void txtTranspoterHelp()
-        {
-            DataTable dtHelp = VibrantLib.Classes.oracle.OracleDb.get_Table("SELECT VD_CODE,VD_NAME FROM VIB_OTH_VENDOR where VD_TYPE=1 ORDER BY VD_CODE", Constr.constr);
-            helpdialog hvr = new helpdialog(dtHelp, txtTrans, 1);
-            hvr.ShowDialog();
-        }
+        //private void txtTrans_KeyDown(object sender, KeyEventArgs e)
+        //{
+        //    if (e.KeyCode == Keys.F1)
+        //    {
+        //        txtTranspoterHelp();
+        //    }
+        //}
+        //private void txtTrans_DoubleClick(object sender, EventArgs e)
+        //{
+        //    txtTranspoterHelp();
+        //}
+        //void txtTranspoterHelp()
+        //{
+        //    DataTable dtHelp = VibrantLib.Classes.oracle.OracleDb.get_Table("SELECT VD_CODE,VD_NAME FROM VIB_OTH_VENDOR where VD_TYPE=1 ORDER BY VD_CODE", Constr.constr);
+        //    helpdialog hvr = new helpdialog(dtHelp, txtTrans, 1);
+        //    hvr.ShowDialog();
+        //}
 
         private void txtPartyCode_TextChanged(object sender, EventArgs e)
         {
@@ -1105,27 +1100,26 @@ namespace CaneDevelopment.Weighments.Other
         {
 
 
-
-            if (e.Control && e.KeyCode == Keys.C)
-            {
-                txtDriverMobile.Copy();
-                e.SuppressKeyPress = true;
-            }
-            else if (e.Control && e.KeyCode == Keys.X)
-            {
-                txtDriverMobile.Cut();
-                e.SuppressKeyPress = true;
-            }
-            else if (e.Control && e.KeyCode == Keys.V)
-            {
-                txtDriverMobile.Paste();
-                e.SuppressKeyPress = true;
-            }
-            else if (e.Control && e.KeyCode == Keys.A)
-            {
-                txtDriverMobile.SelectAll();
-                e.SuppressKeyPress = true;
-            }
+            //if (e.Control && e.KeyCode == Keys.C)
+            //{
+            //    txtDriverMobile.Copy();
+            //    e.SuppressKeyPress = true;
+            //}
+            //else if (e.Control && e.KeyCode == Keys.X)
+            //{
+            //    txtDriverMobile.Cut();
+            //    e.SuppressKeyPress = true;
+            //}
+            //else if (e.Control && e.KeyCode == Keys.V)
+            //{
+            //    txtDriverMobile.Paste();
+            //    e.SuppressKeyPress = true;
+            //}
+            //else if (e.Control && e.KeyCode == Keys.A)
+            //{
+            //    txtDriverMobile.SelectAll();
+            //    e.SuppressKeyPress = true;
+            //}
         }
 
         bool Check(string Name)
@@ -1153,12 +1147,12 @@ namespace CaneDevelopment.Weighments.Other
 
         private void txtDriverMobile_TextChanged(object sender, EventArgs e)
         {
-            string text = txtDriverMobile.Text;
-            string digitsOnly = new string(text.Where(char.IsDigit).ToArray());
-            if (text != digitsOnly)
-            {
-                txtDriverMobile.Text = "";
-            }
+            //string text = txtDriverMobile.Text;
+            //string digitsOnly = new string(text.Where(char.IsDigit).ToArray());
+            //if (text != digitsOnly)
+            //{
+            //    txtDriverMobile.Text = "";
+            //}
         }
 
         private void txtIgpNo_Leave(object sender, EventArgs e)

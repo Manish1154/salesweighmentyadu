@@ -31,7 +31,6 @@
             this.components = new System.ComponentModel.Container();
             sql_san.numberfields numberfields1 = new sql_san.numberfields();
             this.txtPressMudRef = new System.Windows.Forms.TextBox();
-            this.txtDriverMobile = new System.Windows.Forms.TextBox();
             this.txtIgpNo = new System.Windows.Forms.TextBox();
             this.p_main1 = new System.Windows.Forms.Panel();
             this.panel2 = new System.Windows.Forms.Panel();
@@ -50,20 +49,10 @@
             this.label18 = new System.Windows.Forms.Label();
             this.label16 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
-            this.txtLicenseNo = new System.Windows.Forms.TextBox();
-            this.label14 = new System.Windows.Forms.Label();
-            this.txtDL = new System.Windows.Forms.TextBox();
-            this.label10 = new System.Windows.Forms.Label();
-            this.txtTrans = new System.Windows.Forms.TextBox();
-            this.txtTransOneTime = new System.Windows.Forms.TextBox();
-            this.label19 = new System.Windows.Forms.Label();
-            this.txtTranspoter = new System.Windows.Forms.TextBox();
-            this.label9 = new System.Windows.Forms.Label();
             this.cbVehicleType = new System.Windows.Forms.ComboBox();
             this.label12 = new System.Windows.Forms.Label();
             this.txtChallanwt = new System.Windows.Forms.TextBox();
             this.label21 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
             this.txtDriverName = new System.Windows.Forms.TextBox();
             this.label11 = new System.Windows.Forms.Label();
             this.groupBox5 = new System.Windows.Forms.GroupBox();
@@ -80,12 +69,10 @@
             this.cbWtType = new System.Windows.Forms.ComboBox();
             this.label4 = new System.Windows.Forms.Label();
             this.cbCompany = new System.Windows.Forms.ComboBox();
-            this.cbGate = new System.Windows.Forms.ComboBox();
             this.cbItem = new System.Windows.Forms.ComboBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
@@ -121,30 +108,13 @@
             this.txtPressMudRef.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtTruckNo_KeyPress);
             this.txtPressMudRef.Leave += new System.EventHandler(this.txtPressMudRef_Leave);
             // 
-            // txtDriverMobile
-            // 
-            this.txtDriverMobile.BackColor = System.Drawing.Color.White;
-            this.txtDriverMobile.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDriverMobile.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtDriverMobile.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtDriverMobile.Location = new System.Drawing.Point(556, 111);
-            this.txtDriverMobile.MaxLength = 10;
-            this.txtDriverMobile.Name = "txtDriverMobile";
-            this.san_form1.Setrequiered(this.txtDriverMobile, false);
-            this.san_form1.Setserial(this.txtDriverMobile, 0);
-            this.txtDriverMobile.Size = new System.Drawing.Size(144, 23);
-            this.txtDriverMobile.TabIndex = 10;
-            this.txtDriverMobile.TextChanged += new System.EventHandler(this.txtDriverMobile_TextChanged);
-            this.txtDriverMobile.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtDriverMobile_KeyDown);
-            this.txtDriverMobile.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtDriverMobile_KeyPress);
-            // 
             // txtIgpNo
             // 
             this.txtIgpNo.BackColor = System.Drawing.Color.White;
             this.txtIgpNo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtIgpNo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtIgpNo.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtIgpNo.Location = new System.Drawing.Point(138, 58);
+            this.txtIgpNo.Location = new System.Drawing.Point(138, 32);
             this.txtIgpNo.MaxLength = 12;
             this.txtIgpNo.Name = "txtIgpNo";
             this.san_form1.Setrequiered(this.txtIgpNo, false);
@@ -183,21 +153,10 @@
             this.panel2.Controls.Add(this.label16);
             this.panel2.Controls.Add(this.txtIgpNo);
             this.panel2.Controls.Add(this.label13);
-            this.panel2.Controls.Add(this.txtLicenseNo);
-            this.panel2.Controls.Add(this.label14);
-            this.panel2.Controls.Add(this.txtDL);
-            this.panel2.Controls.Add(this.label10);
-            this.panel2.Controls.Add(this.txtTrans);
-            this.panel2.Controls.Add(this.txtTransOneTime);
-            this.panel2.Controls.Add(this.label19);
-            this.panel2.Controls.Add(this.txtTranspoter);
-            this.panel2.Controls.Add(this.label9);
             this.panel2.Controls.Add(this.cbVehicleType);
             this.panel2.Controls.Add(this.label12);
             this.panel2.Controls.Add(this.txtChallanwt);
             this.panel2.Controls.Add(this.label21);
-            this.panel2.Controls.Add(this.txtDriverMobile);
-            this.panel2.Controls.Add(this.label8);
             this.panel2.Controls.Add(this.txtDriverName);
             this.panel2.Controls.Add(this.label11);
             this.panel2.Controls.Add(this.groupBox5);
@@ -206,12 +165,10 @@
             this.panel2.Controls.Add(this.cbWtType);
             this.panel2.Controls.Add(this.label4);
             this.panel2.Controls.Add(this.cbCompany);
-            this.panel2.Controls.Add(this.cbGate);
             this.panel2.Controls.Add(this.cbItem);
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.label6);
-            this.panel2.Controls.Add(this.label15);
             this.panel2.Controls.Add(this.label5);
             this.panel2.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
             this.panel2.Location = new System.Drawing.Point(3, 3);
@@ -225,7 +182,7 @@
             // 
             this.lblUHF.AutoSize = true;
             this.lblUHF.Font = new System.Drawing.Font("Calibri", 16F, System.Drawing.FontStyle.Bold);
-            this.lblUHF.Location = new System.Drawing.Point(340, 255);
+            this.lblUHF.Location = new System.Drawing.Point(340, 177);
             this.lblUHF.Name = "lblUHF";
             this.san_form1.Setrequiered(this.lblUHF, false);
             this.san_form1.Setserial(this.lblUHF, 0);
@@ -234,7 +191,7 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(575, 295);
+            this.button2.Location = new System.Drawing.Point(575, 176);
             this.button2.Name = "button2";
             this.san_form1.Setrequiered(this.button2, false);
             this.san_form1.Setserial(this.button2, 0);
@@ -248,7 +205,7 @@
             // cbAnpr
             // 
             this.cbAnpr.AutoSize = true;
-            this.cbAnpr.Location = new System.Drawing.Point(725, 141);
+            this.cbAnpr.Location = new System.Drawing.Point(725, 63);
             this.cbAnpr.Name = "cbAnpr";
             this.san_form1.Setrequiered(this.cbAnpr, false);
             this.san_form1.Setserial(this.cbAnpr, 0);
@@ -263,7 +220,7 @@
             this.txtPartyCode.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtPartyCode.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtPartyCode.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtPartyCode.Location = new System.Drawing.Point(138, 191);
+            this.txtPartyCode.Location = new System.Drawing.Point(138, 113);
             this.txtPartyCode.MaxLength = 6;
             this.txtPartyCode.Name = "txtPartyCode";
             this.txtPartyCode.ReadOnly = true;
@@ -281,7 +238,7 @@
             this.btnDelete.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDelete.Image = global::CaneDevelopment.Properties.Resources.remove;
             this.btnDelete.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDelete.Location = new System.Drawing.Point(403, 295);
+            this.btnDelete.Location = new System.Drawing.Point(403, 176);
             this.btnDelete.Name = "btnDelete";
             this.btnDelete.Padding = new System.Windows.Forms.Padding(10, 0, 1, 0);
             this.san_form1.Setrequiered(this.btnDelete, false);
@@ -297,7 +254,7 @@
             this.btnSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSave.Image = global::CaneDevelopment.Properties.Resources.check;
             this.btnSave.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSave.Location = new System.Drawing.Point(306, 295);
+            this.btnSave.Location = new System.Drawing.Point(306, 176);
             this.btnSave.Margin = new System.Windows.Forms.Padding(4);
             this.btnSave.Name = "btnSave";
             this.btnSave.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
@@ -316,7 +273,7 @@
             this.txtNarration.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtNarration.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtNarration.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtNarration.Location = new System.Drawing.Point(138, 218);
+            this.txtNarration.Location = new System.Drawing.Point(138, 140);
             this.txtNarration.MaxLength = 50;
             this.txtNarration.Name = "txtNarration";
             this.san_form1.Setrequiered(this.txtNarration, false);
@@ -328,7 +285,7 @@
             // 
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label17.Location = new System.Drawing.Point(78, 222);
+            this.label17.Location = new System.Drawing.Point(78, 144);
             this.label17.Name = "label17";
             this.san_form1.Setrequiered(this.label17, false);
             this.san_form1.Setserial(this.label17, 0);
@@ -342,7 +299,7 @@
             this.txtAddress.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtAddress.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtAddress.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtAddress.Location = new System.Drawing.Point(556, 164);
+            this.txtAddress.Location = new System.Drawing.Point(556, 86);
             this.txtAddress.MaxLength = 25;
             this.txtAddress.Name = "txtAddress";
             this.san_form1.Setrequiered(this.txtAddress, false);
@@ -354,7 +311,7 @@
             // 
             this.label25.AutoSize = true;
             this.label25.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label25.Location = new System.Drawing.Point(420, 168);
+            this.label25.Location = new System.Drawing.Point(420, 90);
             this.label25.Name = "label25";
             this.san_form1.Setrequiered(this.label25, false);
             this.san_form1.Setserial(this.label25, 0);
@@ -368,7 +325,7 @@
             this.txtSupOneTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtSupOneTime.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtSupOneTime.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtSupOneTime.Location = new System.Drawing.Point(557, 191);
+            this.txtSupOneTime.Location = new System.Drawing.Point(557, 113);
             this.txtSupOneTime.MaxLength = 50;
             this.txtSupOneTime.Name = "txtSupOneTime";
             this.san_form1.Setrequiered(this.txtSupOneTime, false);
@@ -383,7 +340,7 @@
             this.txtPartyName.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtPartyName.Enabled = false;
             this.txtPartyName.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtPartyName.Location = new System.Drawing.Point(212, 191);
+            this.txtPartyName.Location = new System.Drawing.Point(212, 113);
             this.txtPartyName.MaxLength = 30;
             this.txtPartyName.Name = "txtPartyName";
             this.san_form1.Setrequiered(this.txtPartyName, false);
@@ -395,7 +352,7 @@
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label18.Location = new System.Drawing.Point(424, 195);
+            this.label18.Location = new System.Drawing.Point(424, 117);
             this.label18.Name = "label18";
             this.san_form1.Setrequiered(this.label18, false);
             this.san_form1.Setserial(this.label18, 0);
@@ -407,7 +364,7 @@
             // 
             this.label16.AutoSize = true;
             this.label16.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label16.Location = new System.Drawing.Point(8, 195);
+            this.label16.Location = new System.Drawing.Point(8, 117);
             this.label16.Name = "label16";
             this.san_form1.Setrequiered(this.label16, false);
             this.san_form1.Setserial(this.label16, 0);
@@ -419,7 +376,7 @@
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label13.Location = new System.Drawing.Point(76, 62);
+            this.label13.Location = new System.Drawing.Point(76, 36);
             this.label13.Name = "label13";
             this.san_form1.Setrequiered(this.label13, false);
             this.san_form1.Setserial(this.label13, 0);
@@ -427,135 +384,11 @@
             this.label13.TabIndex = 135;
             this.label13.Text = "DO NO :";
             // 
-            // txtLicenseNo
-            // 
-            this.txtLicenseNo.BackColor = System.Drawing.Color.White;
-            this.txtLicenseNo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtLicenseNo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtLicenseNo.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtLicenseNo.Location = new System.Drawing.Point(138, 32);
-            this.txtLicenseNo.MaxLength = 30;
-            this.txtLicenseNo.Name = "txtLicenseNo";
-            this.txtLicenseNo.ReadOnly = true;
-            this.san_form1.Setrequiered(this.txtLicenseNo, false);
-            this.san_form1.Setserial(this.txtLicenseNo, 0);
-            this.txtLicenseNo.Size = new System.Drawing.Size(274, 23);
-            this.txtLicenseNo.TabIndex = 2;
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label14.Location = new System.Drawing.Point(61, 36);
-            this.label14.Name = "label14";
-            this.san_form1.Setrequiered(this.label14, false);
-            this.san_form1.Setserial(this.label14, 0);
-            this.label14.Size = new System.Drawing.Size(73, 15);
-            this.label14.TabIndex = 136;
-            this.label14.Text = "License No :";
-            // 
-            // txtDL
-            // 
-            this.txtDL.BackColor = System.Drawing.Color.White;
-            this.txtDL.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDL.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtDL.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtDL.Location = new System.Drawing.Point(138, 138);
-            this.txtDL.MaxLength = 30;
-            this.txtDL.Name = "txtDL";
-            this.san_form1.Setrequiered(this.txtDL, false);
-            this.san_form1.Setserial(this.txtDL, 0);
-            this.txtDL.Size = new System.Drawing.Size(274, 23);
-            this.txtDL.TabIndex = 11;
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label10.Location = new System.Drawing.Point(69, 142);
-            this.label10.Name = "label10";
-            this.san_form1.Setrequiered(this.label10, false);
-            this.san_form1.Setserial(this.label10, 0);
-            this.label10.Size = new System.Drawing.Size(65, 15);
-            this.label10.TabIndex = 132;
-            this.label10.Text = "Driver DL :";
-            // 
-            // txtTrans
-            // 
-            this.txtTrans.BackColor = System.Drawing.Color.White;
-            this.txtTrans.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTrans.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtTrans.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtTrans.Location = new System.Drawing.Point(138, 84);
-            this.txtTrans.MaxLength = 9;
-            this.txtTrans.Name = "txtTrans";
-            this.san_form1.Setrequiered(this.txtTrans, false);
-            this.san_form1.Setserial(this.txtTrans, 0);
-            this.txtTrans.Size = new System.Drawing.Size(70, 23);
-            this.txtTrans.TabIndex = 6;
-            this.txtTrans.TextChanged += new System.EventHandler(this.txtTrans_TextChanged);
-            this.txtTrans.DoubleClick += new System.EventHandler(this.txtTrans_DoubleClick);
-            this.txtTrans.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtTrans_KeyDown);
-            this.txtTrans.Leave += new System.EventHandler(this.txtTrans_Leave);
-            // 
-            // txtTransOneTime
-            // 
-            this.txtTransOneTime.BackColor = System.Drawing.Color.White;
-            this.txtTransOneTime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTransOneTime.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtTransOneTime.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtTransOneTime.Location = new System.Drawing.Point(556, 84);
-            this.txtTransOneTime.MaxLength = 50;
-            this.txtTransOneTime.Name = "txtTransOneTime";
-            this.san_form1.Setrequiered(this.txtTransOneTime, false);
-            this.san_form1.Setserial(this.txtTransOneTime, 0);
-            this.txtTransOneTime.Size = new System.Drawing.Size(312, 23);
-            this.txtTransOneTime.TabIndex = 8;
-            // 
-            // label19
-            // 
-            this.label19.AutoSize = true;
-            this.label19.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label19.Location = new System.Drawing.Point(429, 88);
-            this.label19.Name = "label19";
-            this.san_form1.Setrequiered(this.label19, false);
-            this.san_form1.Setserial(this.label19, 0);
-            this.label19.Size = new System.Drawing.Size(123, 15);
-            this.label19.TabIndex = 132;
-            this.label19.Text = "Transpoter OneTime:";
-            // 
-            // txtTranspoter
-            // 
-            this.txtTranspoter.BackColor = System.Drawing.Color.White;
-            this.txtTranspoter.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTranspoter.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtTranspoter.Enabled = false;
-            this.txtTranspoter.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtTranspoter.Location = new System.Drawing.Point(212, 84);
-            this.txtTranspoter.MaxLength = 30;
-            this.txtTranspoter.Name = "txtTranspoter";
-            this.san_form1.Setrequiered(this.txtTranspoter, false);
-            this.san_form1.Setserial(this.txtTranspoter, 0);
-            this.txtTranspoter.Size = new System.Drawing.Size(203, 23);
-            this.txtTranspoter.TabIndex = 7;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label9.Location = new System.Drawing.Point(61, 88);
-            this.label9.Name = "label9";
-            this.san_form1.Setrequiered(this.label9, false);
-            this.san_form1.Setserial(this.label9, 0);
-            this.label9.Size = new System.Drawing.Size(73, 15);
-            this.label9.TabIndex = 132;
-            this.label9.Text = "Transpoter :";
-            // 
             // cbVehicleType
             // 
             this.cbVehicleType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cbVehicleType.FormattingEnabled = true;
-            this.cbVehicleType.Location = new System.Drawing.Point(138, 164);
+            this.cbVehicleType.Location = new System.Drawing.Point(138, 86);
             this.cbVehicleType.Name = "cbVehicleType";
             this.san_form1.Setrequiered(this.cbVehicleType, false);
             this.san_form1.Setserial(this.cbVehicleType, 0);
@@ -566,7 +399,7 @@
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(53, 168);
+            this.label12.Location = new System.Drawing.Point(53, 90);
             this.label12.Name = "label12";
             this.san_form1.Setrequiered(this.label12, false);
             this.san_form1.Setserial(this.label12, 0);
@@ -581,7 +414,7 @@
             this.txtChallanwt.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtChallanwt.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtChallanwt.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtChallanwt.Location = new System.Drawing.Point(557, 218);
+            this.txtChallanwt.Location = new System.Drawing.Point(557, 140);
             this.txtChallanwt.MaxLength = 5;
             this.txtChallanwt.Name = "txtChallanwt";
             this.txtChallanwt.ReadOnly = true;
@@ -597,7 +430,7 @@
             // 
             this.label21.AutoSize = true;
             this.label21.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label21.Location = new System.Drawing.Point(460, 222);
+            this.label21.Location = new System.Drawing.Point(460, 144);
             this.label21.Name = "label21";
             this.san_form1.Setrequiered(this.label21, false);
             this.san_form1.Setserial(this.label21, 0);
@@ -605,25 +438,13 @@
             this.label21.TabIndex = 109;
             this.label21.Text = "ChallanWeight :";
             // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label8.Location = new System.Drawing.Point(466, 115);
-            this.label8.Name = "label8";
-            this.san_form1.Setrequiered(this.label8, false);
-            this.san_form1.Setserial(this.label8, 0);
-            this.label8.Size = new System.Drawing.Size(86, 15);
-            this.label8.TabIndex = 109;
-            this.label8.Text = "DriverMobile :";
-            // 
             // txtDriverName
             // 
             this.txtDriverName.BackColor = System.Drawing.Color.White;
             this.txtDriverName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtDriverName.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtDriverName.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.txtDriverName.Location = new System.Drawing.Point(138, 111);
+            this.txtDriverName.Location = new System.Drawing.Point(138, 59);
             this.txtDriverName.MaxLength = 30;
             this.txtDriverName.Name = "txtDriverName";
             this.san_form1.Setrequiered(this.txtDriverName, false);
@@ -635,7 +456,7 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label11.Location = new System.Drawing.Point(53, 115);
+            this.label11.Location = new System.Drawing.Point(53, 63);
             this.label11.Name = "label11";
             this.san_form1.Setrequiered(this.label11, false);
             this.san_form1.Setserial(this.label11, 0);
@@ -654,7 +475,7 @@
             this.groupBox5.Controls.Add(this.label32);
             this.groupBox5.Controls.Add(this.label33);
             this.groupBox5.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
-            this.groupBox5.Location = new System.Drawing.Point(3, 324);
+            this.groupBox5.Location = new System.Drawing.Point(3, 261);
             this.groupBox5.Name = "groupBox5";
             this.san_form1.Setrequiered(this.groupBox5, false);
             this.san_form1.Setserial(this.groupBox5, 0);
@@ -752,7 +573,7 @@
             this.txtToken.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
             this.txtToken.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtToken.Font = new System.Drawing.Font("Calibri", 15F, System.Drawing.FontStyle.Bold);
-            this.txtToken.Location = new System.Drawing.Point(138, 247);
+            this.txtToken.Location = new System.Drawing.Point(138, 169);
             this.txtToken.MaxLength = 9;
             this.txtToken.Name = "txtToken";
             this.txtToken.ReadOnly = true;
@@ -765,7 +586,7 @@
             // txtTruckNo
             // 
             this.txtTruckNo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtTruckNo.Location = new System.Drawing.Point(556, 138);
+            this.txtTruckNo.Location = new System.Drawing.Point(556, 60);
             this.txtTruckNo.MaxLength = 10;
             this.txtTruckNo.Name = "txtTruckNo";
             this.san_form1.Setrequiered(this.txtTruckNo, false);
@@ -792,7 +613,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(39, 252);
+            this.label4.Location = new System.Drawing.Point(39, 174);
             this.label4.Name = "label4";
             this.san_form1.Setrequiered(this.label4, false);
             this.san_form1.Setserial(this.label4, 0);
@@ -812,21 +633,6 @@
             this.cbCompany.Size = new System.Drawing.Size(274, 23);
             this.cbCompany.TabIndex = 0;
             // 
-            // cbGate
-            // 
-            this.cbGate.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbGate.FormattingEnabled = true;
-            this.cbGate.Items.AddRange(new object[] {
-            "GATE – 1",
-            "GATE – 2"});
-            this.cbGate.Location = new System.Drawing.Point(556, 58);
-            this.cbGate.Name = "cbGate";
-            this.san_form1.Setrequiered(this.cbGate, false);
-            this.san_form1.Setserial(this.cbGate, 0);
-            this.cbGate.Size = new System.Drawing.Size(144, 23);
-            this.cbGate.TabIndex = 5;
-            this.cbGate.SelectedIndexChanged += new System.EventHandler(this.cbItem_SelectedIndexChanged);
-            // 
             // cbItem
             // 
             this.cbItem.FormattingEnabled = true;
@@ -841,7 +647,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(475, 142);
+            this.label3.Location = new System.Drawing.Point(475, 64);
             this.label3.Name = "label3";
             this.san_form1.Setrequiered(this.label3, false);
             this.san_form1.Setserial(this.label3, 0);
@@ -870,17 +676,6 @@
             this.label6.Size = new System.Drawing.Size(65, 15);
             this.label6.TabIndex = 39;
             this.label6.Text = "Company :";
-            // 
-            // label15
-            // 
-            this.label15.AutoSize = true;
-            this.label15.Location = new System.Drawing.Point(512, 62);
-            this.label15.Name = "label15";
-            this.san_form1.Setrequiered(this.label15, false);
-            this.san_form1.Setserial(this.label15, 0);
-            this.label15.Size = new System.Drawing.Size(40, 15);
-            this.label15.TabIndex = 39;
-            this.label15.Text = "Gate :";
             // 
             // label5
             // 
@@ -1095,27 +890,16 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.TextBox txtDriverName;
         private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.TextBox txtDriverMobile;
-        private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label12;
         private System.Windows.Forms.ComboBox cbVehicleType;
-        private System.Windows.Forms.TextBox txtTranspoter;
-        private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Timer timer1;
         private System.Windows.Forms.Label lblAnprTruck;
         private System.Windows.Forms.Label label20;
         private System.Windows.Forms.PictureBox PBTB;
         private System.Windows.Forms.PictureBox PBTF;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.TextBox txtDL;
-        private System.Windows.Forms.Label label10;
         private System.Windows.Forms.TextBox txtIgpNo;
         private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.TextBox txtLicenseNo;
-        private System.Windows.Forms.Label label14;
-        private System.Windows.Forms.ComboBox cbGate;
-        private System.Windows.Forms.Label label15;
-        private System.Windows.Forms.TextBox txtTrans;
         private System.Windows.Forms.TextBox txtPartyName;
         private System.Windows.Forms.Label label16;
         private System.Windows.Forms.TextBox txtPartyCode;
@@ -1125,8 +909,6 @@
         private System.Windows.Forms.Label label17;
         private System.Windows.Forms.TextBox txtSupOneTime;
         private System.Windows.Forms.Label label18;
-        private System.Windows.Forms.TextBox txtTransOneTime;
-        private System.Windows.Forms.Label label19;
         private System.Windows.Forms.CheckBox cbAnpr;
         private System.Windows.Forms.TextBox txtChallanwt;
         private System.Windows.Forms.Label label21;
