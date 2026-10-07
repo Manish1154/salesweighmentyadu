@@ -250,7 +250,7 @@ namespace CaneDevelopment
                     label11.Text = this.Text;
                     this.WindowState = FormWindowState.Maximized;
                     VibrantLib.Classes.Constr.ComPort = "COM3";
-                    Constr.EXEDate = "RD 26.09.2026";
+                    Constr.EXEDate = "RD 07.10.2026";
                     LBLUserName.Text = "Welcome:" + Constr.currentuser.Trim();
                     LBLUserName.ForeColor = Color.Red;
                     System.IO.File.WriteAllText("ErrorLog.txt", String.Empty);
@@ -1049,83 +1049,83 @@ namespace CaneDevelopment
 
 
                 #region Controller
-                ControllerIP = "";
-                if (ControllerIP.Length > 5)
-                {
-                    client_Controller = new TcpClient();
-                    int _ControllerPort = Convert.ToInt32(ControllerPort);
-                    client_Controller.Connect(ControllerIP, _ControllerPort);
-                    stream_Controller = client_Controller.GetStream();
-                    Task.Run(() =>
-                    {
-                        try
-                        {
-                            while (client_Controller != null && client_Controller.Connected)
-                            {
-                                byte[] buffer = new byte[4096];
-                                int count = stream_Controller.Read(
-                                    buffer,
-                                    0,
-                                    buffer.Length
-                                );
-                                if (count == 0)
-                                {
-                                    this.BeginInvoke(new MethodInvoker(() =>
-                                    {
-                                        toostripController.Text = "NO Data Found Controller:" + DateTime.Now.ToString("HHmmss");
-                                    }));
-                                    break;
-                                }
-                                string data = Encoding.ASCII.GetString(
-                                    buffer,
-                                    0,
-                                    count
-                                );
-                                data = data.Replace("\r", "").Replace("\n", "");
+                //ControllerIP = "";
+                //if (ControllerIP.Length > 5)
+                //{
+                //    client_Controller = new TcpClient();
+                //    int _ControllerPort = Convert.ToInt32(ControllerPort);
+                //    client_Controller.Connect(ControllerIP, _ControllerPort);
+                //    stream_Controller = client_Controller.GetStream();
+                //    Task.Run(() =>
+                //    {
+                //        try
+                //        {
+                //            while (client_Controller != null && client_Controller.Connected)
+                //            {
+                //                byte[] buffer = new byte[4096];
+                //                int count = stream_Controller.Read(
+                //                    buffer,
+                //                    0,
+                //                    buffer.Length
+                //                );
+                //                if (count == 0)
+                //                {
+                //                    this.BeginInvoke(new MethodInvoker(() =>
+                //                    {
+                //                        toostripController.Text = "NO Data Found Controller:" + DateTime.Now.ToString("HHmmss");
+                //                    }));
+                //                    break;
+                //                }
+                //                string data = Encoding.ASCII.GetString(
+                //                    buffer,
+                //                    0,
+                //                    count
+                //                );
+                //                data = data.Replace("\r", "").Replace("\n", "");
 
-                                if (data.Contains("IW") || data.Contains("OW"))
-                                {
-                                    SensorWFLGCounter = 0;
-                                    GWControl.SensorWFLG = 1;
-                                }
-                                else
-                                {
-                                    SensorWFLGCounter++;
-                                    if (SensorWFLGCounter > 20)
-                                    {
-                                        GWControl.SensorWFLG = 0;
-                                    }
-                                }
-                                if (data.Contains("%"))
-                                {
-                                    SensorGreenBTNCounter = 0;
-                                    GWControl.GreenButtonPressed = 1;
-                                }
-                                else
-                                {
-                                    SensorGreenBTNCounter++;
-                                    if (SensorGreenBTNCounter > 20)
-                                    {
-                                        GWControl.GreenButtonPressed = 0;
-                                    }
-                                }
-                                this.BeginInvoke(new MethodInvoker(() =>
-                                {
-                                    toostripController.Text = data + DateTime.Now.ToString("HHmmss");
-                                }));
-                                Thread.Sleep(200);
-                            }
+                //                if (data.Contains("IW") || data.Contains("OW"))
+                //                {
+                //                    SensorWFLGCounter = 0;
+                //                    GWControl.SensorWFLG = 1;
+                //                }
+                //                else
+                //                {
+                //                    SensorWFLGCounter++;
+                //                    if (SensorWFLGCounter > 20)
+                //                    {
+                //                        GWControl.SensorWFLG = 0;
+                //                    }
+                //                }
+                //                if (data.Contains("%"))
+                //                {
+                //                    SensorGreenBTNCounter = 0;
+                //                    GWControl.GreenButtonPressed = 1;
+                //                }
+                //                else
+                //                {
+                //                    SensorGreenBTNCounter++;
+                //                    if (SensorGreenBTNCounter > 20)
+                //                    {
+                //                        GWControl.GreenButtonPressed = 0;
+                //                    }
+                //                }
+                //                this.BeginInvoke(new MethodInvoker(() =>
+                //                {
+                //                    toostripController.Text = data + DateTime.Now.ToString("HHmmss");
+                //                }));
+                //                Thread.Sleep(200);
+                //            }
 
-                        }
-                        catch (Exception ex)
-                        {
-                            this.BeginInvoke(new MethodInvoker(() =>
-                            {
-                                toostripController.Text = ex.Message;
-                            }));
-                        }
-                    });
-                }
+                //        }
+                //        catch (Exception ex)
+                //        {
+                //            this.BeginInvoke(new MethodInvoker(() =>
+                //            {
+                //                toostripController.Text = ex.Message;
+                //            }));
+                //        }
+                //    });
+                //}
                 #endregion
 
 

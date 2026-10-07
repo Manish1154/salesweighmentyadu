@@ -403,14 +403,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="13997056">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="13996032">
       <assemblyIdentity name="Weight" version="2.0.0.2" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>jO3A0Nkh9XAKWg2vmXUvcfbpq1nrG41lUcFexEzdAL0=</dsig:DigestValue>
+        <dsig:DigestValue>Fx5Is8tHHYhREJhDr5mFCGNWQGM8a1smZ9Z9MdIzMuA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

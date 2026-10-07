@@ -465,7 +465,6 @@ namespace CaneDevelopment.Weighment.Other
                     if (SensorGreenBTNCounter > 20)
                         GWControl.GreenButtonPressed = 0;
                 }
-
                 UpdateSensorLog(data);
             }
             catch (IOException)
@@ -1141,6 +1140,8 @@ namespace CaneDevelopment.Weighment.Other
                         IsReset = true;
                         GreenBtnPrassed = false;
                         btnSave.Enabled = false;
+                        _PButtonClick = 0;
+                        GWControl.GreenButtonPressed = 0;
                         speaker.Speak(@"WAV\other\Vehicle Weighted.wav");
                         LastValueTrafficLight = 99;
                         GWControl.UHFNO1 = "";
@@ -1247,6 +1248,7 @@ namespace CaneDevelopment.Weighment.Other
         {
             #region timer code
             _PButtonClick = 0;
+            GWControl.GreenButtonPressed = 0;
             //GWControl.SensorWFLG = 0;
             if (!soundplaying && !GreenBtnPrassed)
             {

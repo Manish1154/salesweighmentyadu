@@ -111,9 +111,8 @@ namespace CaneDevelopment.Weighment
                         MessageBox.Show("TAG NOT FOUND");
                     CardNo = "";
                     return;
-                }
-             
-                string tokenNo = OracleDb.get_String("Select Oth_No from VIB_OTHER_CANE WHERE oth_card_no='"+cardnumber+"' and OTH_EXIT_FLAG=0 and oth_gross>0 and oth_tare>0 order by Oth_No desc", Constr.constr);
+                }             
+                string tokenNo = OracleDb.get_String("Select Oth_No from VIB_OTHER_CANE WHERE oth_card_no Like '%"+cardnumber+"%' and OTH_EXIT_FLAG=0 and oth_gross>0 and oth_tare>0 order by Oth_No desc", Constr.constr);
                 if (tokenNo.Trim().Length == 0)
                 {
                     MessageBox.Show("DATA NOT FOUND FOR THIS CARD " + cardnumber+ " or Gross or Tare Is pending");

@@ -182,7 +182,7 @@
             // 
             this.lblUHF.AutoSize = true;
             this.lblUHF.Font = new System.Drawing.Font("Calibri", 16F, System.Drawing.FontStyle.Bold);
-            this.lblUHF.Location = new System.Drawing.Point(340, 177);
+            this.lblUHF.Location = new System.Drawing.Point(339, 231);
             this.lblUHF.Name = "lblUHF";
             this.san_form1.Setrequiered(this.lblUHF, false);
             this.san_form1.Setserial(this.lblUHF, 0);
