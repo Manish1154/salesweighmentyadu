@@ -423,77 +423,77 @@
             // gatePassToolStripMenuItem
             // 
             this.gatePassToolStripMenuItem.Name = "gatePassToolStripMenuItem";
-            this.gatePassToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.gatePassToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.gatePassToolStripMenuItem.Text = "Gate Pass";
             this.gatePassToolStripMenuItem.Click += new System.EventHandler(this.gatePassToolStripMenuItem_Click);
             // 
             // weightToolStripMenuItem
             // 
             this.weightToolStripMenuItem.Name = "weightToolStripMenuItem";
-            this.weightToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.weightToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.weightToolStripMenuItem.Text = "Weight";
             this.weightToolStripMenuItem.Click += new System.EventHandler(this.weightToolStripMenuItem_Click);
             // 
             // allowAbnormalToolStripMenuItem1
             // 
             this.allowAbnormalToolStripMenuItem1.Name = "allowAbnormalToolStripMenuItem1";
-            this.allowAbnormalToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.allowAbnormalToolStripMenuItem1.Size = new System.Drawing.Size(164, 22);
             this.allowAbnormalToolStripMenuItem1.Text = "Allow Abnormal";
             this.allowAbnormalToolStripMenuItem1.Click += new System.EventHandler(this.allowAbnormalToolStripMenuItem1_Click);
             // 
             // itemMaterToolStripMenuItem
             // 
             this.itemMaterToolStripMenuItem.Name = "itemMaterToolStripMenuItem";
-            this.itemMaterToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.itemMaterToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.itemMaterToolStripMenuItem.Text = "Item Mater";
             this.itemMaterToolStripMenuItem.Click += new System.EventHandler(this.itemMaterToolStripMenuItem_Click);
             // 
             // cancelToolStripMenuItem1
             // 
             this.cancelToolStripMenuItem1.Name = "cancelToolStripMenuItem1";
-            this.cancelToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.cancelToolStripMenuItem1.Size = new System.Drawing.Size(164, 22);
             this.cancelToolStripMenuItem1.Text = "Cancel";
             this.cancelToolStripMenuItem1.Click += new System.EventHandler(this.cancelToolStripMenuItem1_Click);
             // 
             // reprintToolStripMenuItem
             // 
             this.reprintToolStripMenuItem.Name = "reprintToolStripMenuItem";
-            this.reprintToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.reprintToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.reprintToolStripMenuItem.Text = "Reprint";
             this.reprintToolStripMenuItem.Click += new System.EventHandler(this.reprintToolStripMenuItem_Click);
             // 
             // enquiryToolStripMenuItem2
             // 
             this.enquiryToolStripMenuItem2.Name = "enquiryToolStripMenuItem2";
-            this.enquiryToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
+            this.enquiryToolStripMenuItem2.Size = new System.Drawing.Size(164, 22);
             this.enquiryToolStripMenuItem2.Text = "Enquiry";
             this.enquiryToolStripMenuItem2.Click += new System.EventHandler(this.enquiryToolStripMenuItem2_Click);
             // 
             // abnormalRightsToolStripMenuItem1
             // 
             this.abnormalRightsToolStripMenuItem1.Name = "abnormalRightsToolStripMenuItem1";
-            this.abnormalRightsToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.abnormalRightsToolStripMenuItem1.Size = new System.Drawing.Size(164, 22);
             this.abnormalRightsToolStripMenuItem1.Text = "Abnormal Rights";
             this.abnormalRightsToolStripMenuItem1.Click += new System.EventHandler(this.abnormalRightsToolStripMenuItem1_Click);
             // 
             // exitCounterToolStripMenuItem1
             // 
             this.exitCounterToolStripMenuItem1.Name = "exitCounterToolStripMenuItem1";
-            this.exitCounterToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.exitCounterToolStripMenuItem1.Size = new System.Drawing.Size(164, 22);
             this.exitCounterToolStripMenuItem1.Text = "Exit Counter";
             this.exitCounterToolStripMenuItem1.Click += new System.EventHandler(this.exitCounterToolStripMenuItem1_Click);
             // 
             // vendorToolStripMenuItem
             // 
             this.vendorToolStripMenuItem.Name = "vendorToolStripMenuItem";
-            this.vendorToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.vendorToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.vendorToolStripMenuItem.Text = "Vendor";
             this.vendorToolStripMenuItem.Click += new System.EventHandler(this.vendorToolStripMenuItem_Click);
             // 
             // anprAllowToolStripMenuItem
             // 
             this.anprAllowToolStripMenuItem.Name = "anprAllowToolStripMenuItem";
-            this.anprAllowToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.anprAllowToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.anprAllowToolStripMenuItem.Text = "Anpr Allow";
             this.anprAllowToolStripMenuItem.Click += new System.EventHandler(this.anprAllowToolStripMenuItem_Click);
             // 
