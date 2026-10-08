@@ -1672,7 +1672,7 @@ namespace CaneDevelopment.Weighment.Other
                 sr.Close();
             }
             timer1.Interval = 100;
-            //s = "44260";
+            //s = "1000";
             if (s != null && s != "")
             {
                 CardFirst();
