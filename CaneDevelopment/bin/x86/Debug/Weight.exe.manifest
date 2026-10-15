@@ -410,7 +410,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>1GEHUAMDXVoSG2+6SvHFaCuhUDEGyygtcZBpf+zHrhw=</dsig:DigestValue>
+        <dsig:DigestValue>HZVC/eFHw0+uG7ynXpvd2v9hVP4jVIb4yKPPSBw6/eo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
