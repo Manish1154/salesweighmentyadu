@@ -119,3 +119,12 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\x
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\x86\Debug\Vibrantdblib.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\x86\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\bin\x86\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\bin\x86\Debug\Vibrantdblib.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\bin\x86\Debug\sql_san.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\bin\x86\Debug\sql_san.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.pdb

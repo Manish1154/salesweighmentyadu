@@ -96,3 +96,11 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\x86\Debug\NFCcardreader.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\x86\Debug\NFCcardreader.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\x86\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\bin\x86\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\bin\x86\Debug\NFCcardreader.pdb
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\bin\x86\Debug\VIBACR120.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\obj\x86\Debug\NFCcardreader.csprojAssemblyReference.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\obj\x86\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\obj\x86\Debug\NFCcardreader.csproj.CopyComplete
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\obj\x86\Debug\NFCcardreader.dll
+D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\NFCcardreader\obj\x86\Debug\NFCcardreader.pdb

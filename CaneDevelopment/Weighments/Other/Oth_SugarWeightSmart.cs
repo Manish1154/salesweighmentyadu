@@ -41,7 +41,7 @@ namespace CaneDevelopment.Weighment.Other
         VibrantLib.Classes.Weighment.PurTokenCaneWt token = new VibrantLib.Classes.Weighment.PurTokenCaneWt();
         SoundPlayer playingplayer = null;
         int KgWeightAllow = 0;
-
+        bool ISgreenButtonSpeak = false;
 
         #endregion
 
@@ -462,7 +462,7 @@ namespace CaneDevelopment.Weighment.Other
                 {
                     SensorGreenBTNCounter++;
 
-                    if (SensorGreenBTNCounter > 20)
+                    if (SensorGreenBTNCounter > 5)
                         GWControl.GreenButtonPressed = 0;
                 }
                 UpdateSensorLog(data);
@@ -1248,7 +1248,7 @@ namespace CaneDevelopment.Weighment.Other
         {
             #region timer code
             _PButtonClick = 0;
-            GWControl.GreenButtonPressed = 0;
+            ISgreenButtonSpeak = false;
             //GWControl.SensorWFLG = 0;
             if (!soundplaying && !GreenBtnPrassed)
             {
@@ -1270,7 +1270,7 @@ namespace CaneDevelopment.Weighment.Other
                     lblUHF.Text = "UHF=>" + GWControl.getUHFWT();
 
                     #endregion
-
+                   
                     lblError.Text = "";
                     RED_LIGHT_ON = 1;
                     string TempS = "";
@@ -1300,6 +1300,9 @@ namespace CaneDevelopment.Weighment.Other
                     {
                         panl1.Visible = true;
                     }
+                    panl1.Enabled = true;
+                    panel5.Visible = false;
+
                     if (GreenBtnPrassed)
                     {
                         return;
@@ -1339,6 +1342,14 @@ namespace CaneDevelopment.Weighment.Other
                         //min weight
                         if (Convert.ToInt32(TempS) < GWControl.SMART_MIN_WEIGHT)
                         {
+                            return;
+                        }
+                        if (GWControl.GreenButtonPressed == 1)
+                        {
+                            lblError.ForeColor = Color.Red;
+                            lblError.Text = "GREEN BUTTON NOT WORKING!!!!";
+                            speaker.Speak(@"WAV\GREEN_BUTTON_ISSUE.wav");
+                            timer1.Interval = 1000 *3;
                             return;
                         }
                         bool IsConnected = true;
@@ -1630,6 +1641,7 @@ namespace CaneDevelopment.Weighment.Other
                     if (CountSWt > 20 && Convert.ToInt32(TempS) == 0 && Wtvalue == true)
                     {
                         groupBox3.Enabled = true;
+                        panel2.Visible = true;
                         card = true;
                         AllReset();
                         txtTokenNo.Text = "";
@@ -1672,7 +1684,7 @@ namespace CaneDevelopment.Weighment.Other
                 sr.Close();
             }
             timer1.Interval = 100;
-            //s = "1000";
+            //s = "09980";
             if (s != null && s != "")
             {
                 CardFirst();
@@ -2175,7 +2187,7 @@ namespace CaneDevelopment.Weighment.Other
                 }
             }
             _PButtonClick = GWControl.GreenButtonPressed;
-            if (_PButtonClick == 1)
+            if (_PButtonClick == 1& ISgreenButtonSpeak)
             {
                 if (playingplayer != null) playingplayer.Stop();
                 speaker.Speak(@"WAV\bell.wav");
@@ -2272,6 +2284,11 @@ namespace CaneDevelopment.Weighment.Other
                     if (getVoiceFlag())
                     {
                         speaker.Speak(@"WAV\press green button for acceptance.wav");
+                        if (!ISgreenButtonSpeak)
+                        {
+                            Thread.Sleep(1000 * 2);
+                        }
+                        ISgreenButtonSpeak = true;
                     }
                 }
                 timer2.Start();
@@ -2281,6 +2298,7 @@ namespace CaneDevelopment.Weighment.Other
                 if (!soundplaying)
                 {
                     speaker.Speak(@"WAV\press green button for acceptance.wav");
+                    ISgreenButtonSpeak = true;
                 }
                 if (txtTokenNo != null && txtTokenNo.Text.Trim().Length > 0)
                 {
@@ -2351,7 +2369,7 @@ namespace CaneDevelopment.Weighment.Other
 
         private void button2_Click(object sender, EventArgs e)
         {
-            _PButtonClick = 1;
+            //_PButtonClick = 1;
         }
 
         private void label38_Click(object sender, EventArgs e)

@@ -1,11 +1,11 @@
-===Class=>login ===Method=>GetPass==== 14/10/2026 04:14:52 PM =====
+===Class=>login ===Method=>GetPass==== 23/10/2026 02:42:42 PM =====
 SELECT PASSWD3,CAST(VALIDITY_DATE AS DATE)VALIDITY_DATE,GETDATE() CURDATE,ISLogin,Machine,USER_LOGIN,isactive,USER_NAME FROM VIBUSERS where upper(USER_LOGIN)='SU'
-===Class=>login ===Method=>GetPass==== 14/10/2026 04:14:53 PM =====
+===Class=>login ===Method=>GetPass==== 23/10/2026 02:42:42 PM =====
 SELECT PASSWD3,CAST(VALIDITY_DATE AS DATE)VALIDITY_DATE,GETDATE() CURDATE,ISLogin,Machine,USER_LOGIN,isactive,USER_NAME FROM VIBUSERS where upper(USER_LOGIN)='SU'
-===Class=>GWControl ===Method=>getActionUser==== 14/10/2026 04:14:53 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>getActionUser==== 23/10/2026 02:42:43 PM =====RD 23.10.2026
 SELECT AM_CODE,AM_NAME,AU_UCODE,am_desc,(case when ISNULL(AU_UCODE,'')='' then 0 else 1 end)Active  FROM ActionMenu left outer join ActionUser on AM_CODE=AU_AMCODE 
 WHERE(AU_UCODE ='SU' OR AU_UCODE IS NULL) AND ISNULL(AM_STATUS,0)= 1  
-===Class=>GWControl ===Method=>SetData==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 select K_ID,
   K_KANTA_NAME,
   K_IP,
@@ -32,7 +32,7 @@ select K_ID,
   K_BAUDRATE,
   K_DIGITIZERTYPE, K_SPLVILL,k_SEQ_FREE,K_VOICE,K_DIGITIZER_OFFLINE,
   K_TOKWB,K_XP,K_PROCEEDBTN,K_TRAFFICLIGHTPORT,K_TRAFFIC_lIGHT,K_GRAPHICS_PRINT from kanta where k_id='2'
-===Class=>GWControl ===Method=>SetData==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 Select S_ShiftHour,S_CheDateTime,S_IMGPATH,S_URLID,S_URLPass,
  UP_SMP_EARLY_RATE,
  UP_SMP_GENERAL_RATE,
@@ -53,31 +53,15 @@ S_FONTSIZE,
 JOONA_PERCENT,
 UNITNAME,SAP_URL,SAP_Authorization
 from Season
-===Class=>GWControl ===Method=>SetData==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 SELECT CON_ID,CON_VALUE FROM WEIGHT_PARAM ORDER BY CON_ID
-===Class=>GWControl ===Method=>setLogin==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>setLogin==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 update VIBUSERS set MACHINE='DESKTOP-SLQHC1N',LAST_LOGIN_DATE=GETDATE(),ISLOGIN=1 where upper(USER_LOGIN)='SU'
-===Class=>GWControl ===Method=>setLogin==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>GWControl ===Method=>setLogin==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 INSERT INTO User_log(Usr_loginid,Usr_machine,Usr_logInDtTm)VALUES('SU','DESKTOP-SLQHC1N',GETDATE())
-===Class=>frmMain ===Method=>frmMain_Load==== 14/10/2026 04:14:55 PM =====RD 07.10.2026
+===Class=>frmMain ===Method=>frmMain_Load==== 23/10/2026 02:42:45 PM =====RD 23.10.2026
 select [K_UHFIIP], [K_UHFIIIP], [K_CONTROLLERIP], [K_UHFIPORT], [K_UHFIIPORT], [K_CONTROLLERPORT] FROM KANTA WHERE K_ID>0 and  K_ID=2
-===Class=>OtherWeightment_BL ===Method=>getItemList==== 14/10/2026 04:15:07 PM =====RD 07.10.2026
-SELECT IT_CODE,IT_DESC AS IT_DESC FROM VIB_OTHER_ITEM ORDER BY IT_CODE
-===Class=>ModeMasterCla ===Method=>GetvehicleDetails==== 14/10/2026 04:15:07 PM =====RD 07.10.2026
-Select 0 VT_CODE,'Select Vehicle Type' VT_NAME union all SELECT VT_CODE,VT_NAME FROM VehicleType ORDER BY VT_CODE
-===Class=>OtherWeightment_BL ===Method=>getCompanyList==== 14/10/2026 04:15:07 PM =====RD 07.10.2026
-SELECT C_CODE,C_NAME FROM VIB_Company ORDER BY C_CODE
-===Class=>OtherWeightment_BL ===Method=>getTruck==== 14/10/2026 04:15:11 PM =====RD 07.10.2026
-SELECT DISTINCT OTH_TRUCK  FROM VIB_OTHER_CANE ORDER BY OTH_TRUCK
-===Class=>OtherWeightment_BL ===Method=>getDriver==== 14/10/2026 04:15:11 PM =====RD 07.10.2026
-SELECT DISTINCT OTH_DRIVER  FROM VIB_OTHER_CANE ORDER BY oth_driver
-===Class=>OtherWeightment_BL ===Method=>getDriverMobile==== 14/10/2026 04:15:11 PM =====RD 07.10.2026
-SELECT DISTINCT OTH_DRIVERMOB  FROM VIB_OTHER_CANE ORDER BY OTH_DRIVERMOB
-===Class=>OtherWeightment_BL ===Method=>getOTH_TRANSPORTER==== 14/10/2026 04:15:12 PM =====RD 07.10.2026
-SELECT DISTINCT OTH_TRANSPORTER  FROM VIB_OTHER_CANE ORDER BY OTH_TRANSPORTER
-===Class=>Oth_GatePass ===Method=>Oth_GatePass_Load==== 14/10/2026 04:15:12 PM =====RD 07.10.2026
-Select K_ANPR_FIRST from KANTA where k_id=2
-===Class=>Katta ===Method=>GetData==== 14/10/2026 04:15:54 PM =====RD 07.10.2026
+===Class=>Katta ===Method=>GetData==== 23/10/2026 02:42:49 PM =====RD 23.10.2026
 Select  K_ID,K_KANTA_Name ,K_COMPUTERID ,K_IP,K_CameraI_IP, K_CameraI_User, K_CameraII_IP, K_CameraII_User,K_CAMERA_MODE,
   K_WEIGHTPORTNAME,
   K_BUTTONPORTNAME,
@@ -98,5 +82,154 @@ Select  K_ID,K_KANTA_Name ,K_COMPUTERID ,K_IP,K_CameraI_IP, K_CameraI_User, K_Ca
   K_VOICE,
   K_TRAFFIC_lIGHT,
   K_TRAFFICLIGHTPORT from Kanta order by K_ID
-===Class=>Katta ===Method=>getDataRow==== 14/10/2026 04:15:58 PM =====RD 07.10.2026
+===Class=>Katta ===Method=>getDataRow==== 23/10/2026 02:42:51 PM =====RD 23.10.2026
 Select * from Kanta where K_ID='2'
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:57 PM =====RD 23.10.2026
+select K_ID,
+  K_KANTA_NAME,
+  K_IP,
+  K_COMPUTERID,
+  K_CAMERAI_IP,
+  K_CAMERAI_USER,
+  K_CAMERAI_PASS,
+  K_CAMERAII_IP,
+  K_CAMERAII_USER,
+  K_CAMERAII_PASS,
+  K_CAMERA_MODE,
+  K_WEIGHTPORTNAME,
+  K_BUTTONPORTNAME,
+  K_LPTPURCHASE,
+  K_LPTCENTRE,
+  K_PTOKEN,
+  K_PGROSS,
+  K_PTARE,
+  K_PEXITCOUNTER,
+  K_CTOKEN,
+  K_CGROSS,
+  K_CTARE,
+  K_CEXITCOUNTER,
+  K_BAUDRATE,
+  K_DIGITIZERTYPE, K_SPLVILL,k_SEQ_FREE,K_VOICE,K_DIGITIZER_OFFLINE,
+  K_TOKWB,K_XP,K_PROCEEDBTN,K_TRAFFICLIGHTPORT,K_TRAFFIC_lIGHT,K_GRAPHICS_PRINT from kanta where k_id='2'
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:57 PM =====RD 23.10.2026
+Select S_ShiftHour,S_CheDateTime,S_IMGPATH,S_URLID,S_URLPass,
+ UP_SMP_EARLY_RATE,
+ UP_SMP_GENERAL_RATE,
+ UP_SMP_REJECTED_RATE ,
+ UP_TOT_EARLY_RATE ,
+ UP_TOT_GENERAL_RATE ,
+ UP_TOT_REJECTED_RATE,
+ BIHAR_SMP_EARLY_RATE ,
+ BIHAR_SMP_GENERAL_RATE ,
+ BIHAR_SMP_REJECTED_RATE ,
+ BIHAR_TOT_EARLY_RATE ,
+ BIHAR_TOT_GENERAL_RATE ,
+ BIHAR_TOT_REJECTED_RATE,
+S_SEASONSTARTDATE,
+S_SEASON,
+S_FONTFAMILY,
+S_FONTSIZE,
+JOONA_PERCENT,
+UNITNAME,SAP_URL,SAP_Authorization
+from Season
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:42:57 PM =====RD 23.10.2026
+SELECT CON_ID,CON_VALUE FROM WEIGHT_PARAM ORDER BY CON_ID
+===Class=>OtherWeightment_BL ===Method=>getKGLimit==== 23/10/2026 02:42:58 PM =====RD 23.10.2026
+ Select K_ALLOW_KG from Kanta where k_id =2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:42:58 PM =====RD 23.10.2026
+Select K_ANPR_FIRST from KANTA where k_id=2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:42:58 PM =====RD 23.10.2026
+Select K_ANPR_Second from KANTA where k_id=2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:42:58 PM =====RD 23.10.2026
+select [K_UHFIIP], [K_UHFIIIP], [K_CONTROLLERIP], [K_UHFIPORT], [K_UHFIIPORT], [K_CONTROLLERPORT] FROM KANTA WHERE K_ID>0 and  K_ID=2
+===Class=>ModeMasterCla ===Method=>GetvehicleDetails==== 23/10/2026 02:43:29 PM =====RD 23.10.2026
+Select 0 VT_CODE,'Select Vehicle Type' VT_NAME union all SELECT VT_CODE,VT_NAME FROM VehicleType ORDER BY VT_CODE
+===Class=>OtherWeightment_BL ===Method=>getAddress==== 23/10/2026 02:43:32 PM =====RD 23.10.2026
+SELECT DISTINCT OTH_ADD  FROM VIB_OTHER_CANE ORDER BY OTH_ADD
+===Class=>OtherWeightment_BL ===Method=>getNarretion==== 23/10/2026 02:43:32 PM =====RD 23.10.2026
+SELECT DISTINCT OTH_NARRATION  FROM VIB_OTHER_CANE ORDER BY OTH_NARRATION
+===Class=>OtherWeightment_BL ===Method=>getDriver==== 23/10/2026 02:43:33 PM =====RD 23.10.2026
+SELECT DISTINCT OTH_DRIVER  FROM VIB_OTHER_CANE ORDER BY oth_driver
+===Class=>Katta ===Method=>GetData==== 23/10/2026 02:43:40 PM =====RD 23.10.2026
+Select  K_ID,K_KANTA_Name ,K_COMPUTERID ,K_IP,K_CameraI_IP, K_CameraI_User, K_CameraII_IP, K_CameraII_User,K_CAMERA_MODE,
+  K_WEIGHTPORTNAME,
+  K_BUTTONPORTNAME,
+  K_LPTPURCHASE,
+  K_LPTCENTRE,
+  K_PTOKEN,
+  K_PGROSS,
+  K_PTARE,
+  K_PEXITCOUNTER,
+  K_CTOKEN,
+  K_CGROSS,
+  K_CTARE,
+  K_CEXITCOUNTER,
+  K_BAUDRATE,
+  K_DIGITIZERTYPE,
+  K_TOKWB,
+  K_SEQ_FREE,
+  K_VOICE,
+  K_TRAFFIC_lIGHT,
+  K_TRAFFICLIGHTPORT from Kanta order by K_ID
+===Class=>Katta ===Method=>getDataRow==== 23/10/2026 02:43:42 PM =====RD 23.10.2026
+Select * from Kanta where K_ID='1'
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:44:08 PM =====RD 23.10.2026
+select K_ID,
+  K_KANTA_NAME,
+  K_IP,
+  K_COMPUTERID,
+  K_CAMERAI_IP,
+  K_CAMERAI_USER,
+  K_CAMERAI_PASS,
+  K_CAMERAII_IP,
+  K_CAMERAII_USER,
+  K_CAMERAII_PASS,
+  K_CAMERA_MODE,
+  K_WEIGHTPORTNAME,
+  K_BUTTONPORTNAME,
+  K_LPTPURCHASE,
+  K_LPTCENTRE,
+  K_PTOKEN,
+  K_PGROSS,
+  K_PTARE,
+  K_PEXITCOUNTER,
+  K_CTOKEN,
+  K_CGROSS,
+  K_CTARE,
+  K_CEXITCOUNTER,
+  K_BAUDRATE,
+  K_DIGITIZERTYPE, K_SPLVILL,k_SEQ_FREE,K_VOICE,K_DIGITIZER_OFFLINE,
+  K_TOKWB,K_XP,K_PROCEEDBTN,K_TRAFFICLIGHTPORT,K_TRAFFIC_lIGHT,K_GRAPHICS_PRINT from kanta where k_id='2'
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+Select S_ShiftHour,S_CheDateTime,S_IMGPATH,S_URLID,S_URLPass,
+ UP_SMP_EARLY_RATE,
+ UP_SMP_GENERAL_RATE,
+ UP_SMP_REJECTED_RATE ,
+ UP_TOT_EARLY_RATE ,
+ UP_TOT_GENERAL_RATE ,
+ UP_TOT_REJECTED_RATE,
+ BIHAR_SMP_EARLY_RATE ,
+ BIHAR_SMP_GENERAL_RATE ,
+ BIHAR_SMP_REJECTED_RATE ,
+ BIHAR_TOT_EARLY_RATE ,
+ BIHAR_TOT_GENERAL_RATE ,
+ BIHAR_TOT_REJECTED_RATE,
+S_SEASONSTARTDATE,
+S_SEASON,
+S_FONTFAMILY,
+S_FONTSIZE,
+JOONA_PERCENT,
+UNITNAME,SAP_URL,SAP_Authorization
+from Season
+===Class=>GWControl ===Method=>SetData==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+SELECT CON_ID,CON_VALUE FROM WEIGHT_PARAM ORDER BY CON_ID
+===Class=>OtherWeightment_BL ===Method=>getKGLimit==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+ Select K_ALLOW_KG from Kanta where k_id =2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+Select K_ANPR_FIRST from KANTA where k_id=2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+Select K_ANPR_Second from KANTA where k_id=2
+===Class=>Oth_SugarWeightSmart ===Method=>GrossWeighment_Load==== 23/10/2026 02:44:09 PM =====RD 23.10.2026
+select [K_UHFIIP], [K_UHFIIIP], [K_CONTROLLERIP], [K_UHFIPORT], [K_UHFIIPORT], [K_CONTROLLERPORT] FROM KANTA WHERE K_ID>0 and  K_ID=2
+===Class=>ModeMasterCla ===Method=>GetvehicleDetails==== 23/10/2026 02:44:41 PM =====RD 23.10.2026
+Select 0 VT_CODE,'Select Vehicle Type' VT_NAME union all SELECT VT_CODE,VT_NAME FROM VehicleType ORDER BY VT_CODE

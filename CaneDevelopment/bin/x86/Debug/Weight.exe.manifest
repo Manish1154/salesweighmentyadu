@@ -266,7 +266,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>lSDkLr3L3JLv+gH6yogez80k5GP25/y3E/F+sISNgkQ=</dsig:DigestValue>
+        <dsig:DigestValue>+FmOLwB//7LC3I2aUFTfCcDIGlTfopwj7zsfbya7Dfc=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -290,7 +290,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>dPoqekPnGuLOSgMQ/xupsVaiwxpgFDdHKtQElPqrulQ=</dsig:DigestValue>
+        <dsig:DigestValue>0PY+ocNDQhUc7pCmasXr2FXFXPLatOKYt3gsScWyYXg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -362,7 +362,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>Ht6AWAiUrynQDIGiOPdfm1oXWcg2XVOoxCqOm1Jk1fk=</dsig:DigestValue>
+        <dsig:DigestValue>e3BZ9wiZsGS23bVHtZhcq2dUfcGiL15v7/eY7TeEbOM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -374,7 +374,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>ur0YLDrZMtN4t6tYlo1eyGYoiDcBBkPxo+AOFEXfUVY=</dsig:DigestValue>
+        <dsig:DigestValue>jqZ3r8xGuyqHF1kGZ1vh7YWGYNT1DxrG0VzNgU7nVRo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -410,7 +410,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>HZVC/eFHw0+uG7ynXpvd2v9hVP4jVIb4yKPPSBw6/eo=</dsig:DigestValue>
+        <dsig:DigestValue>xkqxu4GGCSY3acIvCfzdiIEelIck9njSneAKN3UCWMs=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

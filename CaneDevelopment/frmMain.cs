@@ -250,7 +250,7 @@ namespace CaneDevelopment
                     label11.Text = this.Text;
                     this.WindowState = FormWindowState.Maximized;
                     VibrantLib.Classes.Constr.ComPort = "COM3";
-                    Constr.EXEDate = "RD 07.10.2026";
+                    Constr.EXEDate = "RD 23.10.2026";
                     LBLUserName.Text = "Welcome:" + Constr.currentuser.Trim();
                     LBLUserName.ForeColor = Color.Red;
                     System.IO.File.WriteAllText("ErrorLog.txt", String.Empty);
