@@ -371,7 +371,6 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\ob
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.pdb
-D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.csprojAssemblyReference.cache
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources

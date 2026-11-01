@@ -290,7 +290,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>jdbkZ7nqgtXpUBMgAg34RsbCqmOdlDs9Zt5LKzRau7I=</dsig:DigestValue>
+        <dsig:DigestValue>vQpCoYDBTq6Tve+y2aPAw7AFgYnvQ0rBecv2L+0wRGw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -362,19 +362,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>PRkUdh1bIdXBeY2s3H4JzeYFY/YF7Dk0d6P+P2tYsjg=</dsig:DigestValue>
+        <dsig:DigestValue>a0C5wPBVzs5/4VSNCWrdKQ9UU3KtgGy8lhqkQiyPRgA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VibrantLib.dll" size="3789824">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VibrantLib.dll" size="3790848">
       <assemblyIdentity name="VibrantLib" version="1.0.0.0" language="neutral" processorArchitecture="amd64" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>vHb5wPTEbSD4K03TJfw2vWpte8eCZVrjaks/kYx+OZY=</dsig:DigestValue>
+        <dsig:DigestValue>GoGKWjv5zJq4l33quVlYTxuOQewy3JCBQ84h5qJ6SZw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -403,14 +403,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="14026240">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="14029824">
       <assemblyIdentity name="Weight" version="2.0.0.2" language="neutral" processorArchitecture="amd64" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>gLRMMtdpfi4Dd4X1+pJkm52bbSlTKFNF4VRh95NYZIw=</dsig:DigestValue>
+        <dsig:DigestValue>+6kNx4rfPMnHySYlnHTw1hmXMepSQ3GOGoJUJRVG7qc=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

@@ -238,7 +238,7 @@ namespace CaneDevelopment
                 //GWControl.SensorWFLG = 1;
                 GWControl.UHF_LIMIT = 100;
                 DateTime DTCurDate = Constr.getDateTimeWL();
-                if (DTCurDate < new DateTime(2026, 10, 31, 11, 30, 0))
+                if (DTCurDate < new DateTime(2028, 10, 31, 11, 30, 0))
                 {
                     this.toolstrip_message.Text = "";
                     foreach (Control ctr in this.Controls)
