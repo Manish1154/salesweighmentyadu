@@ -113,7 +113,7 @@ namespace CaneDevelopment.Weighments.Other
                             string url = string.Format(GWControl.VLCFRONT, userid, password, anpripdata[0] + ":" + Port);
                             var uri = new Uri(url);
                             var convertedURI = uri.AbsoluteUri;
-                            string rtspUrl = convertedURI;// "rtsp://admin:Vibrant@2017@192.168.2.251:554/video/live?channel=1&amp;subtype=1";
+                            string rtspUrl = convertedURI;
                             LibVLC libVLC1 = new LibVLC();
                             mediaPlayer1 = new MediaPlayer(libVLC1);
                             videoView1.MediaPlayer = mediaPlayer1;
@@ -538,6 +538,8 @@ namespace CaneDevelopment.Weighments.Other
                             txtNarration.Text = "";
                             txtAddress.Text = "";
                             txtSupOneTime.Text = "";
+                            txtChallanwt.Text=string.Empty;
+
                            // txtTransOneTime.Text = "";
                             lblUHF.Text = "";
                             cbItem.Focus();
@@ -1199,21 +1201,28 @@ namespace CaneDevelopment.Weighments.Other
                 }
             }
         }
+        internal static string GetSalesOracleConnectionString()
+        {
+            string connectionString = ConfigurationManager.AppSettings["SalesOracleConnectionString"];
+            if (string.IsNullOrWhiteSpace(connectionString))
+                throw new ConfigurationErrorsException("SalesOracleConnectionString is missing from application configuration.");
+            return connectionString;
+        }
+
         bool CheckFromDO(string DONO, int isSugar,string scode,string _ItemCode,out string TrcukNo,out decimal calWeight)
         {
             calWeight = 0;
             TrcukNo = "";
-            string COnstr = "Data Source=(DESCRIPTION=(ADDRESS_LIST=(ADDRESS=(PROTOCOL=TCP)(HOST=10.161.4.10)(PORT=1521)))(CONNECT_DATA=(SID=islmex)));User Id=view_only;password=password;  Max Pool Size=100000";
-            //try
-            //{
-            //    if (ConfigurationManager.AppSettings["OraCon"].ToString() != null)
-            //    {
-            //        COnstr = ConfigurationManager.AppSettings["OraCon"].ToString();
-            //    }
-            //}
-            //catch (Exception ex)
-            //{
-            //}
+            string COnstr;
+            try
+            {
+                COnstr = GetSalesOracleConnectionString();
+            }
+            catch (ConfigurationErrorsException ex)
+            {
+                MessageBox.Show(ex.Message);
+                return false;
+            }
             using (Oracle.ManagedDataAccess.Client.OracleConnection OraCon =
        new Oracle.ManagedDataAccess.Client.OracleConnection(COnstr))
             {
@@ -1223,11 +1232,11 @@ namespace CaneDevelopment.Weighments.Other
                     string sql = "";
                     if (isSugar == 1)
                     {
-                        sql = @"SELECT Do_trkno, Do_calwt FROM sales.view_sugdo where  fact_ID='"+cbCompany.Text+ "' and do_item ='"+scode+"'   AND Do_no = " + DONO + " ";
+                        sql = @"SELECT Do_trkno, Do_calwt FROM sales.view_sugdo where  fact_ID='" + cbCompany.Text + "' and do_item ='" + scode + "'   AND Do_no = " + DONO + " ";
                     }
                     else
                     {
-                        sql = @"SELECT Do_trkno FROM sales.view_othdo where fact_ID='"+cbCompany.Text+ "' and do_item ='"+scode+"'   AND Do_no = " + DONO + "";
+                        sql = @"SELECT Do_trkno FROM sales.view_othdo where fact_ID='" + cbCompany.Text + "' and do_item ='" + scode + "'   AND Do_no = " + DONO + "";
                     }
                     using (Oracle.ManagedDataAccess.Client.OracleCommand cm =
                            new Oracle.ManagedDataAccess.Client.OracleCommand(sql, OraCon))
