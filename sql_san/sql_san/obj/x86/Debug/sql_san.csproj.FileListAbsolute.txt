@@ -386,3 +386,35 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.helpdialog.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.SForm.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.san_grid.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.san_required.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.splace.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.information_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.Lbl_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.listboxhelp.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.sql_san.s_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.reportgrid.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.Resource.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.GenerateResource.cache
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\mandi-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\mandi-build\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\x86\Debug\sql_san.csproj.AssemblyReference.cache
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\weighbridge-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\weighbridge-build\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\parameter-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\parameter-build\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\mdi-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\mdi-build\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\camera-mode-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\camera-mode-build\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\stable-save-build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\files\stable-save-build\sql_san.pdb
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\build\sql_san.dll
+C:\Users\VIB\.copilot\session-state\5229fa9a-5b48-45db-ae48-d60f9cfd39e9\build\sql_san.pdb

@@ -1,18 +1,226 @@
 
 
-                                               Pratappur
+                                                
                                          Token No wise Store Weighment Ladger                                                    
-                                                  Season     :2022-23
-FROM DATE  :03-03-2020    TO DATE 03-04-2023 TIME :05:46
-DATE       :03-03-2023                                                                      Page No.   :1
+                                                  Season     :2026-2027
+FROM DATE  :09/12/2026    TO DATE 25/01/2027 TIME :04:02
+DATE       :25/12/2026                                                                      Page No.   :1
 =============================================================================================================================
 SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt
       Wt.Type	 Supplier                                  Token Oper  Tare Date Tare Oper.  	
 =============================================================================================================================
-   1       18  2 SUGAR                          UP16T7251  DD/01/YYYY DD/01/YYYY CD PANDEY        2.50       1.40       1.10
-      Outward    RAW SUGAR                                 CD PANDEY  DD/01/YYYY CD PANDEY 
+   1    21629 101 SUGAR                          HP72B9277  09/12/2026 09/12/2026 SUPER          22330.    7980.00   14350.00
+      Outward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 2169
+   2    21630 110 STORE ITEM INWARD              PB07BY0493 09/12/2026 09/12/2026 SUPER          2070.0    1950.00     120.00
+       Inward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 0
+   3    21631 101 SUGAR                          PB13AW8154 09/12/2026 09/12/2026 SUPER          29050.   10010.00   19040.00
+      Outward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 2170
+   4    21633 101 SUGAR                          PB07AS1118 09/12/2026 01/01/1900                  0.00    1920.00       0.00
+      Outward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 2171
+   5    21634 101 SUGAR                          HP72B9209  09/12/2026 09/12/2026 SUPER          17520.    5510.00   12010.00
+      Outward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 2172
+   6    21635 101 SUGAR                          HP24C3111  09/12/2026 10/12/2026 SUPER          22840.    7910.00   14930.00
+      Outward    ONE TIME                                  NEERAJT    09/12/2026 SUPER     
+       DO Number: 2173
+   7    21637 101 SUGAR                          PB07BG1162 10/12/2026 10/12/2026 SUPER          4270.0    2130.00    2140.00
+      Outward    ONE TIME                                  UMESHT     10/12/2026 SUPER     
+       DO Number: 2174
+   8    21638 101 SUGAR                          PB07AS0128 10/12/2026 10/12/2026 SUPER          4840.0    1830.00    3010.00
+      Outward    ONE TIME                                  UMESHT     10/12/2026 SUPER     
+       DO Number: 2175
+   9    21639 101 SUGAR                          PB07AS9911 10/12/2026 10/12/2026 SUPER          21450.    8500.00   12950.00
+      Outward    ONE TIME                                  UMESHT     10/12/2026 SUPER     
+       DO Number: 2176
+  10    21641 101 SUGAR                          PB07BG1162 10/12/2026 10/12/2026 SUPER          4580.0    4270.00     310.00
+      Outward    ONE TIME                                  UMESHT     10/12/2026 SUPER     
+       DO Number: 2178
+  11    21647 110 STORE ITEM INWARD              PB54D5199  11/12/2026 11/12/2026 SUPER          9990.0    4360.00    5630.00
+       Inward    ONE TIME                                  NEERAJT    11/12/2026 SUPER     
+       DO Number: 0
+  12    21652 101 SUGAR                          HP72B9206  11/12/2026 11/12/2026 ISL80TON       17400.    5360.00   12040.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 SUPER     
+       DO Number: 2182
+  13    21653 101 SUGAR                          PB07R3599  11/12/2026 11/12/2026 ISL80TON       6550.0    2440.00    4110.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 SUPER     
+       DO Number: 2183
+  14    21654 101 SUGAR                          HP72B9207  11/12/2026 11/12/2026 ISL80TON       19320.    5280.00   14040.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 SUPER     
+       DO Number: 2180
+  15    21655 101 SUGAR                          PB13AW8146 11/12/2026 11/12/2026 ISL80TON       20370.    5350.00   15020.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 SUPER     
+       DO Number: 2187
+  16    21656 101 SUGAR                          HP72B9209  11/12/2026 11/12/2026 ISL80TON       19540.    5500.00   14040.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 ISL80TON  
+       DO Number: 2184
+
+
+
+                                                
+                                         Token No wise Store Weighment Ladger                                                    
+                                                  Season     :2026-2027
+FROM DATE  :09/12/2026    TO DATE 25/01/2027 TIME :04:02
+DATE       :25/12/2026                                                                      Page No.   :2
+=============================================================================================================================
+SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt
+      Wt.Type	 Supplier                                  Token Oper  Tare Date Tare Oper.  	
+=============================================================================================================================
+  17    21657 101 SUGAR                          PB13AW6247 11/12/2026 01/01/1900                  0.00       0.00       0.00
+      Outward    ONE TIME                                  UMESHT     01/01/1900           
+       DO Number: 2188
+  18    21658 101 SUGAR                          PB07CC6160 11/12/2026 11/12/2026 ISL80TON       5310.0    2300.00    3010.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 ISL80TON  
+       DO Number: 2189
+  19    21659 101 SUGAR                          PB13AW8143 11/12/2026 11/12/2026 ISL80TON       19400.    5360.00   14040.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 ISL80TON  
+       DO Number: 2186
+  20    21660 101 SUGAR                          PB13AW8144 11/12/2026 11/12/2026 ISL80TON       19280.    5230.00   14050.00
+      Outward    ONE TIME                                  UMESHT     11/12/2026 ISL80TON  
+       DO Number: 2185
+  21    21661 110 STORE ITEM INWARD              PB07BY0493 11/12/2026 11/12/2026 ISL80TON       2110.0    1950.00     160.00
+       Inward    ONE TIME                                  UMESHT     11/12/2026 ISL80TON  
+       DO Number: 0
+  22    21662 112 OTHERS                         PB54D5199  12/12/2026 12/12/2026 ISL80TON       5940.0    3480.00    2460.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  23    21663 102 STORE ITEM (OUTWARD)           PB07AS5263 12/12/2026 12/12/2026 ISL80TON       2130.0    1910.00     220.00
+      Outward    ONE TIME                                  NEERAJT    12/12/2026 ISL80TON  
+       DO Number: 0
+  24    21664 105 PRESS MUD                      HR67F7723  12/12/2026 13/12/2026 ISL80TON       57270.   17420.00   39850.00
+      Outward    ONE TIME                                  NEERAJT    12/12/2026 ISL80TON  
+       DO Number: 594
+  25    21665 105 PRESS MUD                      HR67F4479  12/12/2026 13/12/2026 ISL80TON       61180.   17220.00   43960.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 595
+  26    21666 107 FLY ASH FACTORY                FLY ASH 2  12/12/2026 01/01/1900                  0.00    3720.00       0.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  27    21667 107 FLY ASH FACTORY                FLY ASH 1  12/12/2026 12/12/2026 ISL80TON       11200.    5010.00    6190.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  28    21668 102 STORE ITEM (OUTWARD)           PB07AS5263 12/12/2026 12/12/2026 ISL80TON       2100.0    1900.00     200.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 0
+  29    21670 110 STORE ITEM INWARD              HR67E9799  12/12/2026 12/12/2026 ISL80TON       15220.    6760.00    8460.00
+       Inward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 0
+  30    21671 101 SUGAR                          PB07AS3075 12/12/2026 12/12/2026 ISL80TON       4810.0    1800.00    3010.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2192
+  31    21672 101 SUGAR                          PB07U6146  12/12/2026 12/12/2026 ISL80TON       6200.0    3190.00    3010.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2191
+  32    21674 101 SUGAR                          PB13AW6283 12/12/2026 12/12/2026 ISL80TON       28910.    9860.00   19050.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2193
+
+
+
+                                                
+                                         Token No wise Store Weighment Ladger                                                    
+                                                  Season     :2026-2027
+FROM DATE  :09/12/2026    TO DATE 25/01/2027 TIME :04:02
+DATE       :25/12/2026                                                                      Page No.   :3
+=============================================================================================================================
+SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt
+      Wt.Type	 Supplier                                  Token Oper  Tare Date Tare Oper.  	
+=============================================================================================================================
+  33    21675 101 SUGAR                          HP72B9208  12/12/2026 12/12/2026 ISL80TON       18440.    5350.00   13090.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2194
+  34    21676 101 SUGAR                          HP84A7077  12/12/2026 12/12/2026 ISL80TON       6430.0    2420.00    4010.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2190
+  35    21678 107 FLY ASH FACTORY                FLY ASH 3  12/12/2026 12/12/2026 ISL80TON       11060.    4990.00    6070.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  36    21679 112 OTHERS                         PB54D5199  12/12/2026 12/12/2026 ISL80TON       5270.0    3630.00    1640.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  37    21680 101 SUGAR                          PB13AW8144 12/12/2026 12/12/2026 ISL80TON       19310.    5160.00   14150.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2195
+  38    21681 101 SUGAR                          HP72B9209  12/12/2026 12/12/2026 ISL80TON       19510.    5470.00   14040.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2198
+  39    21682 101 SUGAR                          HP72B9207  12/12/2026 12/12/2026 ISL80TON       19450.    5410.00   14040.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2197
+  40    21683 101 SUGAR                          HP72B9206  12/12/2026 12/12/2026 ISL80TON       17390.    5350.00   12040.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2200
+  41    21684 101 SUGAR                          NL01AH5570 12/12/2026 12/12/2026 ISL80TON       41340.   14070.00   27270.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2199
+  42    21685 101 SUGAR                          PB13AW8140 12/12/2026 12/12/2026 ISL80TON       18340.    5300.00   13040.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2196
+  43    21686 101 SUGAR                          PB07R3599  12/12/2026 12/12/2026 ISL80TON       6440.0    2430.00    4010.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2201
+  44    21687 101 SUGAR                          PB07BG1162 12/12/2026 12/12/2026 ISL80TON       4760.0    2130.00    2630.00
+      Outward    ONE TIME                                  UMESHT     12/12/2026 ISL80TON  
+       DO Number: 2202
+  45    21688 110 STORE ITEM INWARD              PB07BY0493 12/12/2026 12/12/2026 ISL80TON       2210.0       0.00       0.00
+       Inward    ONE TIME                                  UMESHT     01/01/1900           
+       DO Number: 0
+  46    21689 107 FLY ASH FACTORY                FLY ASH 4  12/12/2026 13/12/2026 ISL80TON       8860.0    4450.00    4410.00
+      Outward    Auto                                      ISL80TON   12/12/2026 ISL80TON  
+       DO Number: AUTO
+  47    21690 107 FLY ASH FACTORY                FLY ASH 3  13/12/2026 13/12/2026 ISL80TON       11960.    4440.00    7520.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  48    21691 107 FLY ASH FACTORY                FLY ASH 1  13/12/2026 13/12/2026 ISL80TON       11210.    4800.00    6410.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+
+
+
+                                                
+                                         Token No wise Store Weighment Ladger                                                    
+                                                  Season     :2026-2027
+FROM DATE  :09/12/2026    TO DATE 25/01/2027 TIME :04:02
+DATE       :25/12/2026                                                                      Page No.   :4
+=============================================================================================================================
+SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt
+      Wt.Type	 Supplier                                  Token Oper  Tare Date Tare Oper.  	
+=============================================================================================================================
+  49    21692 107 FLY ASH FACTORY                FLY ASH 4  13/12/2026 13/12/2026 ISL80TON       10500.    4440.00    6060.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  50    21693 107 FLY ASH FACTORY                FLY ASH 1  13/12/2026 01/01/1900                  0.00    4800.00       0.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  51    21694 107 FLY ASH FACTORY                FLY ASH 3  13/12/2026 13/12/2026 ISL80TON       12640.    4610.00    8030.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  52    21695 105 PRESS MUD                      HR67F4364  13/12/2026 01/01/1900                  0.00   17750.00       0.00
+      Outward    ONE TIME                                  UMESHT     13/12/2026 ISL80TON  
+       DO Number: 596
+  53    21696 107 FLY ASH FACTORY                FLY ASH 4  13/12/2026 01/01/1900                  0.00    4370.00       0.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  54    21697 107 FLY ASH FACTORY                FLY ASH 3  13/12/2026 14/12/2026 ISL80TON       8930.0    4700.00    4230.00
+      Outward    Auto                                      ISL80TON   13/12/2026 ISL80TON  
+       DO Number: AUTO
+  55    21698 105 PRESS MUD                      HR67F7723  13/12/2026 01/01/1900                  0.00   59420.00       0.00
+      Outward    ONE TIME                                  NEERAJT    14/12/2026 ISL80TON  
+       DO Number: 597
+  56    21699 105 PRESS MUD                      HR67F4479  13/12/2026 01/01/1900                  0.00       0.00       0.00
+      Outward    ONE TIME                                  NEERAJT    01/01/1900           
+       DO Number: 598
+  57    21700 110 STORE ITEM INWARD              PB04AF8520 14/12/2026 14/12/2026 ISL80TON       72270.       0.00       0.00
+       Inward    ONE TIME                                  NEERAJT    01/01/1900           
+       DO Number: 0
+  58    21701 107 FLY ASH FACTORY                FLY ASH 3  14/12/2026 01/01/1900                  0.00    4720.00       0.00
+      Outward    Auto                                      ISL80TON   14/12/2026 ISL80TON  
+       DO Number: AUTO
 
 =============================================================================================================================
-Grand Total:                                                                                      2.50       1.40       1.10
+Grand Total:                                                                                 789500.00  347620.00  464100.00
 =============================================================================================================================
 

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <report>
+    <page Lines="16" Purchyies="1">
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>NAVEEN MANDI STHAL LUCKNOW</Value><Row>1</Row><Column>20</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>GATE NO.-</Value><Row>2</Row><Column>28</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>GATE_ENTRY_NO</Value><Row>2</Row><Column>37</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>S. No.</Value><Row>4</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>4</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>SLIP_NO</Value><Row>4</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Vehicle No.</Value><Row>5</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>5</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>VEHICLE_NO</Value><Row>5</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Party</Value><Row>6</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>6</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>PARTY</Value><Row>6</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Material</Value><Row>7</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>7</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>MATERIAL</Value><Row>7</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Gross Weight</Value><Row>9</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>9</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>GROSS_WEIGHT</Value><Row>9</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Date :</Value><Row>9</Row><Column>39</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>GROSS_DATE</Value><Row>9</Row><Column>46</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Time :</Value><Row>9</Row><Column>59</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>GROSS_TIME</Value><Row>9</Row><Column>66</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Tare Weight</Value><Row>10</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>10</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>TARE_WEIGHT</Value><Row>10</Row><Column>21</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Date :</Value><Row>10</Row><Column>39</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>TARE_DATE</Value><Row>10</Row><Column>46</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Time :</Value><Row>10</Row><Column>59</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>TARE_TIME</Value><Row>10</Row><Column>66</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>Net Weight</Value><Row>11</Row><Column>2</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="textvalue"><Value>:</Value><Row>11</Row><Column>19</Column></ViewElement>
+      <ViewElement xsi:type="ValueElement" ViewType="columnvalue"><Value>NET_WEIGHT</Value><Row>11</Row><Column>21</Column></ViewElement>
+    </page>
+  </report>
+</root>

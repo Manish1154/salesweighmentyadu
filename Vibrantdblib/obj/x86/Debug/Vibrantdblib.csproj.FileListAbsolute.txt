@@ -128,3 +128,12 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibr
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\x86\Debug\Vibrantdblib.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\x86\Debug\Vibrantdblib.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\x86\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\x86\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csprojAssemblyReference.cache
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.csproj.CopyComplete
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\x86\Debug\Vibrantdblib.pdb

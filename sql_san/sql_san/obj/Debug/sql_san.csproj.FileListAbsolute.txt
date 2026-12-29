@@ -16,3 +16,21 @@ D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWei
 D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\Debug\sql_san.csproj.CoreCompileInputs.cache
 D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\Debug\sql_san.dll
 D:\PC Backup\DRIVE G\Weightment\bindal\Gate Weight 2425\ANPR\Bindal_Sql_SmartWeighment\sql_san\sql_san\obj\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\bin\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.csproj.AssemblyReference.cache
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.helpdialog.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.SForm.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.san_grid.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.san_required.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.splace.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.information_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.Lbl_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.listboxhelp.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.sql_san.s_panel.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.reportgrid.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.Resource.resources
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.csproj.GenerateResource.cache
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\sql_san\sql_san\obj\Debug\sql_san.pdb

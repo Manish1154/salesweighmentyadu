@@ -128,3 +128,24 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\VibrantLib\obj\Deb
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\VibrantLib\obj\Debug\VibrantLib.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\VibrantLib\obj\Debug\VibrantLib.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\VibrantLib\obj\Debug\VibrantLib.pdb
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.csproj.AssemblyReference.cache
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.pdb
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\VibrantLib.dll.config
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\VibrantLib.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\VibrantLib.pdb
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\AxInterop.AXVLC.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\EntityFramework.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\EntityFramework.SqlServer.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\Vibrantdblib.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\Vibrantdblib.pdb
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\EntityFramework.xml
+D:\YaduOther2627\YaduOther2627\VibrantLib\bin\Debug\EntityFramework.SqlServer.xml
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\Interop.AXVLC.dll
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.csproj.ResolveComReference.cache
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.Controls.headinglabel.resources
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.csproj.GenerateResource.cache
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\VibrantLib\obj\Debug\VibrantLib.csproj.Up2Date

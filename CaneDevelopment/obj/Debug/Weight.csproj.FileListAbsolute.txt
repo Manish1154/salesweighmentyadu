@@ -1255,3 +1255,5 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\ob
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.exe
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\CaneDevelopment\obj\Debug\Weight.pdb
+D:\YaduOther2627\YaduOther2627\CaneDevelopment\obj\Debug\Weight.exe
+D:\YaduOther2627\YaduOther2627\CaneDevelopment\obj\Debug\Weight.pdb

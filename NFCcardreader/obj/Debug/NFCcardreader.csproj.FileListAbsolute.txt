@@ -143,3 +143,10 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\NFCcardreader\obj\Debug\NFCcardreader.pdb
+D:\YaduOther2627\YaduOther2627\NFCcardreader\bin\Debug\NFCcardreader.dll
+D:\YaduOther2627\YaduOther2627\NFCcardreader\bin\Debug\NFCcardreader.pdb
+D:\YaduOther2627\YaduOther2627\NFCcardreader\obj\Debug\NFCcardreader.csproj.AssemblyReference.cache
+D:\YaduOther2627\YaduOther2627\NFCcardreader\obj\Debug\NFCcardreader.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\NFCcardreader\obj\Debug\NFCcardr.6FE7EED7.Up2Date
+D:\YaduOther2627\YaduOther2627\NFCcardreader\obj\Debug\NFCcardreader.dll
+D:\YaduOther2627\YaduOther2627\NFCcardreader\obj\Debug\NFCcardreader.pdb

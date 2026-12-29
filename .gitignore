@@ -1,1 +1,4 @@
 *.nupkg
+*.vsidx
+/.vs/weightBindalSql/v18
+*.resources

@@ -175,6 +175,18 @@
     </dependentAssembly>
   </dependency>
   <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="FlashControlV71.dll" size="28672">
+      <assemblyIdentity name="FlashControlV71" version="1.0.3187.32366" publicKeyToken="692FBEA5521E1304" language="neutral" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>QZCwLtoaJ4mED5uUimU0ue8ewgrd1BTGdm83fzT8/Oo=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
     <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.AXVLC.dll" size="31744">
       <assemblyIdentity name="Interop.AXVLC" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
       <hash>
@@ -182,7 +194,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>4kRrmlcXmyeRgaPA418wqmRUDQ8qZLV9wXU5KMrBKsQ=</dsig:DigestValue>
+        <dsig:DigestValue>xKbqUHwyGfMyqvuJXiG4Fpx9rh0LE3R05lQsWWGhsfo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -266,7 +278,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>zNocMJV6+BQuc5Cg2ncFKyJHVmqpkR7HuzNy7JNdowQ=</dsig:DigestValue>
+        <dsig:DigestValue>XRFVnf7yBMJoLaAJdjjho5Tqpi3q4KdiqMiue8ZtBdU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -290,19 +302,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>+1cJhE3A3lXRD5/uTNwFmpt46BWG6K41ZGN8YufD6pk=</dsig:DigestValue>
-      </hash>
-    </dependentAssembly>
-  </dependency>
-  <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="stdole.dll" size="32392">
-      <assemblyIdentity name="stdole" version="7.0.3300.0" publicKeyToken="B03F5F7F11D50A3A" language="neutral" />
-      <hash>
-        <dsig:Transforms>
-          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-        </dsig:Transforms>
-        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>IPt0bQHcNVxdlk/EVgAlYjdDLtQjUdydHQTiomo7Q1E=</dsig:DigestValue>
+        <dsig:DigestValue>pqZLliKA0CbynaXxZpHewzhVRa5na5l9cZqQEnQKOZQ=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -362,19 +362,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>CNG82zWUVsVoirbMn3t3YnDbXebwnzigTXK702HQxDk=</dsig:DigestValue>
+        <dsig:DigestValue>7uuhnXuhnWU4BdO9SiU1RxW65awl40QvLLc9FfkImjM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VibrantLib.dll" size="3791872">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VibrantLib.dll" size="3800576">
       <assemblyIdentity name="VibrantLib" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>VohBPtmUoyaF7s0kFN+02MiK+ZZxGT7bX++D68gunIE=</dsig:DigestValue>
+        <dsig:DigestValue>b3TPWZBrAevywMKYOt7YoxPjr6xSBXXbz/x+sqG0Yao=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -403,14 +403,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="13996032">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Weight.exe" size="14046720">
       <assemblyIdentity name="Weight" version="2.0.0.2" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>4kkzvzhBqVVq+ND/ria4+fFNO7KpBgpSyWwzzeKtYGI=</dsig:DigestValue>
+        <dsig:DigestValue>kHaAWQDto04hJXtdi8SUgXvBR5Y1C4f1dHLRUN5kbmI=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -4446,13 +4446,13 @@
       <dsig:DigestValue>DYjC2Txdwu8X6ThF6kIAHD2oyPVeHh3UeFurTWazN4U=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Weight.exe.config" size="3966">
+  <file name="Weight.exe.config" size="4526">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dPpIlueKzNk5bmv4Gm2MnHmnGPOHb85AOOPSratJz0g=</dsig:DigestValue>
+      <dsig:DigestValue>S7PtizKPenURN64tOAsKbm0gdHQfVgAUhhddSn6hADo=</dsig:DigestValue>
     </hash>
   </file>
   <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">

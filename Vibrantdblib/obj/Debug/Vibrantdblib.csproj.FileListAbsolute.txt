@@ -227,3 +227,12 @@ D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\D
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\Debug\Vibrantdblib.csproj.CopyComplete
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\Debug\Vibrantdblib.dll
 D:\PC Backup\DRIVE G\Weightment\Weightment 26-27\yadu\Project\Vibrantdblib\obj\Debug\Vibrantdblib.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\Debug\Vibrantdblib.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\Debug\Vibrantdblib.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\Debug\sql_san.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\bin\Debug\sql_san.pdb
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\Debug\Vibrantdblib.csproj.AssemblyReference.cache
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\Debug\Vibrantdblib.csproj.CoreCompileInputs.cache
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\Debug\Vibrantd.EBD02EB4.Up2Date
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\Debug\Vibrantdblib.dll
+D:\YaduOther2627\YaduOther2627\Vibrantdblib\obj\Debug\Vibrantdblib.pdb
