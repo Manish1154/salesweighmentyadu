@@ -229,6 +229,8 @@ namespace CaneDevelopment.Master
                     int CGross = 0;
                     int CTare = 0;
                     int CExitCounter = 0;
+                    int K_AI = 0;
+                    if (chkAI.Checked) { K_AI = 1; }
                     int K_TOKWB = 0, K_SEQ_FREE = 0, k_voice = 0,k_trafficlight=0;
                     if (cbPToken.Checked) { PToken = 1; }
                     if (cbPGross.Checked) { PGross = 1; }
@@ -271,7 +273,7 @@ namespace CaneDevelopment.Master
                     int _num = num + 1;
                     if (KattaNumber == null && userActions1.IsSaveAllowed())
                     {
-                        if (objKatta.Insertkanta(_num.ToString(), txtKattaNumber.Text.Trim(), txtmachineip.Text.Trim(), txtmachineid.Text.Trim(), txt_IP_I.Text.Trim(), txt_User_I.Text.Trim(), txt_Pass_I.Text.Trim(), txt_IP_II.Text.Trim(), txt_User_II.Text.Trim(), txt_Pass_II.Text.Trim(), ddlcameramode.SelectedIndex.ToString(), PToken, PGross, PTare, PExitCounter, CToken, CGross, CTare, CExitCounter, K_WeightPortName, K_ButtonPortName, K_LptPurchase, K_LptCentre, _BAUDRATE.ToString(), _DIGITIZERTYPE.ToString(), K_TOKWB, K_SEQ_FREE, k_voice, k_trafficlight, K_TrafficLightPort))
+                        if (objKatta.Insertkanta(_num.ToString(), txtKattaNumber.Text.Trim(), txtmachineip.Text.Trim(), txtmachineid.Text.Trim(), txt_IP_I.Text.Trim(), txt_User_I.Text.Trim(), txt_Pass_I.Text.Trim(), txt_IP_II.Text.Trim(), txt_User_II.Text.Trim(), txt_Pass_II.Text.Trim(), ddlcameramode.SelectedIndex.ToString(), PToken, PGross, PTare, PExitCounter, CToken, CGross, CTare, CExitCounter, K_WeightPortName, K_ButtonPortName, K_LptPurchase, K_LptCentre, _BAUDRATE.ToString(), _DIGITIZERTYPE.ToString(), K_TOKWB, K_SEQ_FREE, k_voice, k_trafficlight, K_TrafficLightPort, K_AI, txtAIAPIUrl.Text.Trim()))
                         {
                             MessageBox.Show("Added Successfully");
                             Reset();
@@ -281,7 +283,7 @@ namespace CaneDevelopment.Master
                     }
                     else if (userActions1.IsUpdateAllowed())
                     {
-                        if (objKatta.Updatekanta(KattaNumber, txtKattaNumber.Text.Trim(), txtmachineip.Text.Trim(), txtmachineid.Text.Trim(), txt_IP_I.Text.Trim(), txt_User_I.Text.Trim(), txt_Pass_I.Text.Trim(), txt_IP_II.Text.Trim(), txt_User_II.Text.Trim(), txt_Pass_II.Text.Trim(), ddlcameramode.SelectedIndex.ToString(), PToken, PGross, PTare, PExitCounter, CToken, CGross, CTare, CExitCounter, K_WeightPortName, K_ButtonPortName, K_LptPurchase, K_LptCentre, _BAUDRATE.ToString(), _DIGITIZERTYPE.ToString(), K_TOKWB, K_SEQ_FREE, k_voice, k_trafficlight, K_TrafficLightPort))
+                        if (objKatta.Updatekanta(KattaNumber, txtKattaNumber.Text.Trim(), txtmachineip.Text.Trim(), txtmachineid.Text.Trim(), txt_IP_I.Text.Trim(), txt_User_I.Text.Trim(), txt_Pass_I.Text.Trim(), txt_IP_II.Text.Trim(), txt_User_II.Text.Trim(), txt_Pass_II.Text.Trim(), ddlcameramode.SelectedIndex.ToString(), PToken, PGross, PTare, PExitCounter, CToken, CGross, CTare, CExitCounter, K_WeightPortName, K_ButtonPortName, K_LptPurchase, K_LptCentre, _BAUDRATE.ToString(), _DIGITIZERTYPE.ToString(), K_TOKWB, K_SEQ_FREE, k_voice, k_trafficlight, K_TrafficLightPort, K_AI, txtAIAPIUrl.Text.Trim()))
                         {
                             //new objKatta.UpdateLogData(Session["Factory"].ToString(), dtOld, dtNew, "Centre", "update", Session["WID"].ToString(), "c_code");
                             if (OLDVareitySlip != txtVarietySlip.Text.Trim())
@@ -490,6 +492,8 @@ namespace CaneDevelopment.Master
                 gv_dispaly.Columns["K_CAMERA_MODE"].HeaderText = "CAMERA MODE";
                 gv_dispaly.Columns["K_TRAFFIC_lIGHT"].HeaderText = "TRAFFIC LIGHT";
                 gv_dispaly.Columns["K_TRAFFICLIGHTPORT"].HeaderText = "TRAFFIC LIGHT PORT"; 
+                gv_dispaly.Columns["K_AI"].HeaderText = "AI";
+                gv_dispaly.Columns["K_AI_API_URL"].HeaderText = "AI API URL";
 
             }
             catch (Exception ex) { }
@@ -519,6 +523,8 @@ namespace CaneDevelopment.Master
             CbSeqFree.Checked = false;
             CbVoice.Checked = false;
             chktrafficlight.Checked = false;
+            chkAI.Checked = false;
+            txtAIAPIUrl.Text = "";
 
             cmbWeightPortName.SelectedIndex = -1;
             cmbButtonPortName.SelectedIndex = -1;
@@ -659,6 +665,8 @@ namespace CaneDevelopment.Master
                     int.TryParse(dr["k_voice"].ToString(),out Oldk_voice);
                     if (dr["K_TRAFFIC_lIGHT"].ToString() == "1") { chktrafficlight.Checked = true; }
                     int.TryParse(dr["K_TRAFFIC_lIGHT"].ToString(),out OLdTrafficLight);
+                    chkAI.Checked = dr["K_AI"].ToString() == "1";
+                    txtAIAPIUrl.Text = dr["K_AI_API_URL"].ToString();
                     if (dr["K_WeightPortName"].ToString().Trim().Length > 0) { cmbWeightPortName.Text = dr["K_WeightPortName"].ToString(); } else { cmbWeightPortName.SelectedIndex = -1; }
                     OldWeightPortName = dr["K_WeightPortName"].ToString();
                     if (dr["K_ButtonPortName"].ToString().Trim().Length > 0) { cmbButtonPortName.Text = dr["K_ButtonPortName"].ToString(); } else { cmbButtonPortName.SelectedIndex = -1; }

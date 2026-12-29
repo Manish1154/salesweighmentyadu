@@ -12,11 +12,49 @@ namespace CaneDevelopment.Report
 
     public partial class OtherWeightReport : SForm
     {
-        OtherWeightQuery obj = new OtherWeightQuery();
+        readonly OtherWeightQuery obj;
+        readonly bool isBackup;
         Alignment alig = new Alignment();
-        public OtherWeightReport()
+        public OtherWeightReport() : this(false)
         {
+        }
+
+        public OtherWeightReport(bool isBackup)
+        {
+            this.isBackup = isBackup;
+            obj = new OtherWeightQuery(isBackup);
             InitializeComponent();
+            if (isBackup)
+            {
+                Text = "Other Weighment Backup Report";
+                label3.Text = "Other Weighment Backup Report";
+            }
+        }
+
+        private string TokenNumber(object value)
+        {
+            string number = value.ToString().Trim();
+            return isBackup ? number.PadLeft(13) : alig.PutLeft(number, ' ', 8);
+        }
+
+        private string ReportFileName(string name)
+        {
+            return isBackup ? "Backup " + name : name;
+        }
+
+        private string ReportHeading(string name)
+        {
+            return isBackup ? "Backup " + name : name;
+        }
+
+        private string TokenHeading(string heading)
+        {
+            return isBackup ? heading.Replace("Token No", "Token No     ") : heading;
+        }
+
+        private string TokenExtraSpace
+        {
+            get { return isBackup ? "     " : ""; }
         }
         private void PresssMudBookingReport_Load(object sender, EventArgs e)
         {
@@ -27,6 +65,49 @@ namespace CaneDevelopment.Report
             dtpToDDate.Value = dtpToDDate.Value.AddMonths(1);
             cbWtType.SelectedIndex = 0;
             cbReportType.SelectedIndex = 0;
+        }
+
+        private void cbReportType_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            bool isItemWise = cbReportType.SelectedIndex == 1;
+            lblSelectItem.Visible = isItemWise;
+            cbSelectItem.Visible = isItemWise;
+            if (!isItemWise || cbSelectItem.DataSource != null)
+                return;
+
+            try
+            {
+                DataSet itemData = new OtherItemMst().Getdata("");
+                if (itemData == null || itemData.Tables.Count == 0)
+                {
+                    MessageBox.Show("Could not load the item master.");
+                    return;
+                }
+
+                DataTable items = new DataTable();
+                items.Columns.Add("ItemCode", typeof(string));
+                items.Columns.Add("Display", typeof(string));
+                items.Rows.Add("", "All");
+                foreach (DataRow item in itemData.Tables[0].Rows)
+                {
+                    string code = item["IT_CODE"].ToString().Trim();
+                    int itemCode;
+                    if (!int.TryParse(code, out itemCode))
+                        throw new InvalidOperationException("The item master contains an invalid item code: " + code);
+                    string direction = item["IT_INOUT"].ToString().Trim();
+                    string directionName = direction == "1" ? "Outward" : direction == "2" ? "Inward" : "Unknown";
+                    items.Rows.Add(code, code + " - " + item["IT_DESC"].ToString().Trim() + " - " + directionName);
+                }
+
+                cbSelectItem.DisplayMember = "Display";
+                cbSelectItem.ValueMember = "ItemCode";
+                cbSelectItem.DataSource = items;
+                cbSelectItem.SelectedIndex = 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading items: " + ex.Message);
+            }
         }
 
 
@@ -44,7 +125,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("".PadRight(47) + Header + "");
             strb.Append("\r\n");
-            strb.Append("".PadRight(40) + " Token No wise Store Weighment Ladger                                                    ");
+            strb.Append("".PadRight(40) + ReportHeading(" Token No wise Store Weighment Ladger                                                    "));
 
             strb.Append("\r\n");
             strb.Append("".PadRight(50) + "Season     :" + SEASON + "");
@@ -56,7 +137,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("=============================================================================================================================");
             strb.Append("\r\n");
-            strb.Append("SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt");
+            strb.Append(TokenHeading("SrNo Token No Item Code & Description           Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt"));
             strb.Append("\r\n");
             strb.Append("      Wt.Type	 Supplier                                  Token Oper  Tare Date Tare Oper.  	");
             strb.Append("\r\n");
@@ -80,12 +161,14 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("".PadRight(47) + Header + "");
             strb.Append("\r\n");
-            strb.Append("Date/Item wise Store Weighment Summary                                                  ");
+            strb.Append(ReportHeading("Date/Item wise Store Weighment Summary                                                  "));
 
             strb.Append("\r\n");
             strb.Append("".PadRight(50) + "Season     :" + SEASON + "");
             strb.Append("\r\n");
             strb.Append("FROM DATE  :" + alig.PutLeft(dtpfromDDate.Value.ToString("dd/MM/yyyy"), ' ', 10) + "    TO DATE " + alig.PutLeft(dtpToDDate.Value.ToString("dd/MM/yyyy"), ' ', 10) + " " + "TIME :" + Time + "");
+            strb.Append("\r\n");
+            strb.Append("DO Number  :" + (string.IsNullOrWhiteSpace(txtDoNumber.Text) ? "All" : txtDoNumber.Text.Trim()));
             strb.Append("\r\n");
             pageNo++;
             strb.Append("DATE       :" + DATE1 + "".PadRight(40) + "Page No.   :" + pageNo.ToString() + "");
@@ -117,7 +200,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("".PadRight(47) + Header + "");
             strb.Append("\r\n");
-            strb.Append("".PadRight(40) + " Pending Weighment Detail                                                    ");
+            strb.Append("".PadRight(40) + ReportHeading(" Pending Weighment Detail                                                    "));
 
             strb.Append("\r\n");
             strb.Append("".PadRight(50) + "Season     :" + SEASON + "");
@@ -129,7 +212,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("============================================================================================");
             strb.Append("\r\n");
-            strb.Append("SrNo Token No Item Code & Description           Truck No   Token Date   Gross Wt    Tare Wt");
+            strb.Append(TokenHeading("SrNo Token No Item Code & Description           Truck No   Token Date   Gross Wt    Tare Wt"));
             strb.Append("\r\n");
             strb.Append("      Wt.Type    Supplier                                  Token Oper               ");
             strb.Append("\r\n");
@@ -153,7 +236,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("".PadRight(47) + Header + "");
             strb.Append("\r\n");
-            strb.Append("".PadRight(40) + "Item wise Store Weighment Ladger                                                    ");
+            strb.Append("".PadRight(40) + ReportHeading("Item wise Store Weighment Ladger                                                    "));
 
             strb.Append("\r\n");
             strb.Append("".PadRight(50) + "Season     :" + SEASON + "");
@@ -167,7 +250,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("================================================================================================================");
             strb.Append("\r\n");
-            strb.Append("SrNo Token No Supplier             Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt");
+            strb.Append(TokenHeading("SrNo Token No Supplier             Truck No   Token Date Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt"));
             strb.Append("\r\n");
             strb.Append("              Wt.Type                         Token Oper  Tare Date Tare Oper.");
             strb.Append("\r\n");
@@ -190,7 +273,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("".PadRight(47) + Header + "");
             strb.Append("\r\n");
-            strb.Append("".PadRight(40) + "Date/Item wise Store Weighment Detail                                                    ");
+            strb.Append("".PadRight(40) + ReportHeading("Date/Item wise Store Weighment Detail                                                    "));
 
             strb.Append("\r\n");
             strb.Append("".PadRight(50) + "Season     :" + SEASON + "");
@@ -204,7 +287,7 @@ namespace CaneDevelopment.Report
             strb.Append("\r\n");
             strb.Append("================================================================================================================");
             strb.Append("\r\n");
-            strb.Append("SrNo Token No Supplier             Truck No   Token Oper Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt");
+            strb.Append(TokenHeading("SrNo Token No Supplier             Truck No   Token Oper Gross Date Gross Oper.  Gross Wt    Tare Wt     Net Wt"));
             strb.Append("\r\n");
             strb.Append("              Wt.Type                                     Tare Date Tare Oper.");
             strb.Append("\r\n");
@@ -221,6 +304,17 @@ namespace CaneDevelopment.Report
 
         private void btnProcess_Click(object sender, EventArgs e)
         {
+            int weightType;
+            switch (cbWtType.SelectedIndex)
+            {
+                case 0: weightType = 0; break;
+                case 1: weightType = 2; break;
+                case 2: weightType = 1; break;
+                default:
+                    MessageBox.Show("Please select a weighment type.");
+                    return;
+            }
+
             int ReportDt = 0;
             if (cbReportdt.Checked)
             {
@@ -230,7 +324,7 @@ namespace CaneDevelopment.Report
             if (cbReportType.SelectedIndex == 0)
             {
                 #region Token No wise Store Weighment Ladger
-                DataTable Set = obj.TokenNoWiseDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt,cbCancel.Checked);
+                DataTable Set = obj.TokenNoWiseDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked, weightType, txtDoNumber.Text);
                 if (Set != null && Set.Rows.Count > 0)
                 {
 
@@ -245,7 +339,7 @@ namespace CaneDevelopment.Report
 
                         if (Set.Rows.Count > 0)
                         {
-                            string OTH_NO = alig.PutLeft(Set.Rows[a]["OTH_NO"].ToString().Trim(), ' ', 8);
+                            string OTH_NO = TokenNumber(Set.Rows[a]["OTH_NO"]);
                             string IT_CODE = alig.PutLeft(Set.Rows[a]["IT_CODE"].ToString().Trim(), ' ', 3);
                             string IT_DESC = alig.PutRight(Set.Rows[a]["IT_DESC"].ToString().Trim(), ' ', 30);
                             string OTH_TRUCK = alig.PutRight(Set.Rows[a]["OTH_TRUCK"].ToString().Trim(), ' ', 10);
@@ -269,26 +363,25 @@ namespace CaneDevelopment.Report
                             TGross = TGross + _tempGross;
                             TTare = TTare + _tempTare;
                             TNet = TNet + _tempNet;
-                            srno++; row += 2;
-                            strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + IT_CODE + " " + IT_DESC + " " + OTH_TRUCK + " " + OTH_TOKEN_DATE + " " + OTH_GROSS_DATE + " " + OTH_Gross_OPER + " " + OTH_GROSS + " " + OTH_TARE + " " + NETW);
-                            strb.Append("\r\n");
-                            strb.Append(WTTYPE + "    " + VD_NAME + " " + OTH_TOKEN_OPER + " " + OTH_TARE_DATE + " " + OTH_TARE_OPER);
-                            strb.Append("\r\n");
-                            if (row > 50)
+                            if (row + 3 > 50)
                             {
                                 row = 0;
                                 pageNo++;
-                                // Call REport column Header
                                 strb.Append(TokenNoWiseDetail_Head(pageNo));
-                                // End Report column Header
                             }
+                            srno++; row += 3;
+                            strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + IT_CODE + " " + IT_DESC + " " + OTH_TRUCK + " " + OTH_TOKEN_DATE + " " + OTH_GROSS_DATE + " " + OTH_Gross_OPER + " " + OTH_GROSS + " " + OTH_TARE + " " + NETW);
+                            strb.Append("\r\n");
+                            strb.Append(WTTYPE + TokenExtraSpace + "    " + VD_NAME + " " + OTH_TOKEN_OPER + " " + OTH_TARE_DATE + " " + OTH_TARE_OPER + Set.Rows[a]["CANCEL_STATUS"].ToString());
+                            strb.Append("\r\n");
+                            strb.Append("       DO Number: " + Set.Rows[a]["OTHER_IGP"].ToString().Trim() + "\r\n");
                         }
 
                     }
                     strb.Append("\r\n");
                     strb.Append("=============================================================================================================================");
                     strb.Append("\r\n");
-                    strb.Append("Grand Total:                                                                                " + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
+                    strb.Append("Grand Total:                                                                                " + TokenExtraSpace + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("=============================================================================================================================");
                     strb.Append("\r\n");
@@ -297,13 +390,13 @@ namespace CaneDevelopment.Report
                     {
                         try
                         {
-                            FileStream fs = new FileStream("TokenNowisStoreWeighmentLadger.txt", FileMode.OpenOrCreate, FileAccess.ReadWrite);
+                            FileStream fs = new FileStream(ReportFileName("TokenNowisStoreWeighmentLadger.txt"), FileMode.OpenOrCreate, FileAccess.ReadWrite);
                             fs.SetLength(0);
                             StreamWriter sw = new StreamWriter(fs);
                             sw.Write(strb);
                             sw.Close();
                             fs.Close();
-                            frmTextReport frm = new frmTextReport("TokenNowisStoreWeighmentLadger.txt", strb.ToString());
+                            frmTextReport frm = new frmTextReport(ReportFileName("TokenNowisStoreWeighmentLadger.txt"), strb.ToString());
                             frm.ShowDialog();
                         }
                         catch (Exception ex)
@@ -322,7 +415,26 @@ namespace CaneDevelopment.Report
             else if (cbReportType.SelectedIndex == 1)
             {
                 #region Item wise Store Weighment Ladger
-                DataTable Set = obj.ItemWiseDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked);
+                if (cbSelectItem.SelectedIndex < 0 || cbSelectItem.SelectedValue == null)
+                {
+                    MessageBox.Show("Please select an item.");
+                    return;
+                }
+                string itemFrom = txtItemFrom.Text;
+                string itemTo = txtItemTo.Text;
+                string selectedItem = cbSelectItem.SelectedValue.ToString();
+                if (selectedItem.Length > 0)
+                {
+                    int itemCode;
+                    if (!int.TryParse(selectedItem, out itemCode))
+                    {
+                        MessageBox.Show("The selected item code is invalid.");
+                        return;
+                    }
+                    itemFrom = itemCode.ToString();
+                    itemTo = itemCode.ToString();
+                }
+                DataTable Set = obj.ItemWiseDetail(itemFrom, itemTo, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked, weightType, txtDoNumber.Text);
                 if (Set != null && Set.Rows.Count > 0)
                 {
                     StringBuilder strb = new StringBuilder();
@@ -339,7 +451,7 @@ namespace CaneDevelopment.Report
                     {
                         if (Set.Rows.Count > 0)
                         {
-                            string OTH_NO = alig.PutLeft(Set.Rows[a]["OTH_NO"].ToString().Trim(), ' ', 8);
+                            string OTH_NO = TokenNumber(Set.Rows[a]["OTH_NO"]);
                             string IT_CODE = alig.PutLeft(Set.Rows[a]["IT_CODE"].ToString().Trim(), ' ', 3);
                             string IT_DESC = alig.PutRight(Set.Rows[a]["IT_DESC"].ToString().Trim(), ' ', 30);
                             string OTH_TRUCK = alig.PutRight(Set.Rows[a]["OTH_TRUCK"].ToString().Trim(), ' ', 10);
@@ -372,7 +484,7 @@ namespace CaneDevelopment.Report
                             {
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
-                                strb.Append("Item  Total:                                                                   " + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
+                                strb.Append("Item  Total:                                                                   " + TokenExtraSpace + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
                                 strb.Append("\r\n");
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
@@ -388,7 +500,7 @@ namespace CaneDevelopment.Report
                             Item_TGross = Item_TGross + _tempGross;
                             Item_TTare = Item_TTare + _tempTare;
                             Item_TNet = Item_TNet + _tempNet;
-                            if (row > 50)
+                            if (row + 3 > 50)
                             {
                                 row = 0;
                                 pageNo++;
@@ -397,23 +509,24 @@ namespace CaneDevelopment.Report
                                 // End Report column Header
                             }
                             OldItemCode = ItemCode;
-                            srno++; row += 2;
+                            srno++; row += 3;
                             strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + VD_NAME + " " + OTH_TRUCK + " " + OTH_TOKEN_DATE + " " + OTH_GROSS_DATE + " " + OTH_Gross_OPER + " " + OTH_GROSS + " " + OTH_TARE + " " + NETW);
                             strb.Append("\r\n");
-                            strb.Append("        " + WTTYPE + "                         " + OTH_TOKEN_OPER + " " + OTH_TARE_DATE + " " + OTH_TARE_OPER);
+                            strb.Append("        " + WTTYPE + TokenExtraSpace + "                         " + OTH_TOKEN_OPER + " " + OTH_TARE_DATE + " " + OTH_TARE_OPER + Set.Rows[a]["CANCEL_STATUS"].ToString());
                             strb.Append("\r\n");
+                            strb.Append("       DO Number: " + Set.Rows[a]["OTHER_IGP"].ToString().Trim() + "\r\n");
                         }
 
                     }
                     strb.Append("----------------------------------------------------------------------------------------------------------------");
                     strb.Append("\r\n");
-                    strb.Append("Item  Total:                                                                   " + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
+                    strb.Append("Item  Total:                                                                   " + TokenExtraSpace + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("----------------------------------------------------------------------------------------------------------------");
                     strb.Append("\r\n");
                     strb.Append("================================================================================================================");
                     strb.Append("\r\n");
-                    strb.Append("Grand Total:                                                                   " + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
+                    strb.Append("Grand Total:                                                                   " + TokenExtraSpace + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("================================================================================================================");
                     strb.Append("\r\n");
@@ -422,13 +535,13 @@ namespace CaneDevelopment.Report
                     {
                         try
                         {
-                            FileStream fs = new FileStream("ItemwiseStoreWeighmentLadger.txt", FileMode.OpenOrCreate, FileAccess.ReadWrite);
+                            FileStream fs = new FileStream(ReportFileName("ItemwiseStoreWeighmentLadger.txt"), FileMode.OpenOrCreate, FileAccess.ReadWrite);
                             fs.SetLength(0);
                             StreamWriter sw = new StreamWriter(fs);
                             sw.Write(strb);
                             sw.Close();
                             fs.Close();
-                            frmTextReport frm = new frmTextReport("ItemWiseStoreWeighmentLadger.txt", strb.ToString());
+                            frmTextReport frm = new frmTextReport(ReportFileName("ItemwiseStoreWeighmentLadger.txt"), strb.ToString());
                             frm.ShowDialog();
                         }
                         catch (Exception ex)
@@ -447,7 +560,7 @@ namespace CaneDevelopment.Report
             else if (cbReportType.SelectedIndex == 2)
             {
                 #region Pending Weighment Detail
-                DataTable Set = obj.PendingDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked);
+                DataTable Set = obj.PendingDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked, weightType, txtDoNumber.Text);
                 if (Set != null && Set.Rows.Count > 0)
                 {
 
@@ -462,7 +575,7 @@ namespace CaneDevelopment.Report
 
                         if (Set.Rows.Count > 0)
                         {
-                            string OTH_NO = alig.PutLeft(Set.Rows[a]["OTH_NO"].ToString().Trim(), ' ', 8);
+                            string OTH_NO = TokenNumber(Set.Rows[a]["OTH_NO"]);
                             string IT_CODE = alig.PutLeft(Set.Rows[a]["IT_CODE"].ToString().Trim(), ' ', 3);
                             string IT_DESC = alig.PutRight(Set.Rows[a]["IT_DESC"].ToString().Trim(), ' ', 30);
                             string OTH_TRUCK = alig.PutRight(Set.Rows[a]["OTH_TRUCK"].ToString().Trim(), ' ', 10);
@@ -486,26 +599,25 @@ namespace CaneDevelopment.Report
                             TGross = TGross + _tempGross;
                             TTare = TTare + _tempTare;
                             TNet = TNet + _tempNet;
-                            srno++; row += 2;
-                            strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + IT_CODE + " " + IT_DESC + " " + OTH_TRUCK + " " + OTH_TOKEN_DATE + " " + OTH_GROSS + " " + OTH_TARE);
-                            strb.Append("\r\n");
-                            strb.Append(WTTYPE + "    " + VD_NAME + " " + OTH_TOKEN_OPER);
-                            strb.Append("\r\n");
-                            if (row > 50)
+                            if (row + 3 > 50)
                             {
                                 row = 0;
                                 pageNo++;
-                                // Call REport column Header
                                 strb.Append(Pending_Head(pageNo));
-                                // End Report column Header
                             }
+                            srno++; row += 3;
+                            strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + IT_CODE + " " + IT_DESC + " " + OTH_TRUCK + " " + OTH_TOKEN_DATE + " " + OTH_GROSS + " " + OTH_TARE);
+                            strb.Append("\r\n");
+                            strb.Append(WTTYPE + TokenExtraSpace + "    " + VD_NAME + " " + OTH_TOKEN_OPER + Set.Rows[a]["CANCEL_STATUS"].ToString());
+                            strb.Append("\r\n");
+                            strb.Append("       DO Number: " + Set.Rows[a]["OTHER_IGP"].ToString().Trim() + "\r\n");
                         }
 
                     }
                     strb.Append("\r\n");
                     strb.Append("============================================================================================");
                     strb.Append("\r\n");
-                    strb.Append("Grand Total:                                                 " + alig.PutLeft(TGross.ToString(), ' ', 19) + " " + alig.PutLeft(TTare.ToString(), ' ', 10));
+                    strb.Append("Grand Total:                                                 " + TokenExtraSpace + alig.PutLeft(TGross.ToString(), ' ', 19) + " " + alig.PutLeft(TTare.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("============================================================================================");
                     strb.Append("\r\n");
@@ -514,13 +626,13 @@ namespace CaneDevelopment.Report
                     {
                         try
                         {
-                            FileStream fs = new FileStream("Pending Weighment Detail.txt", FileMode.OpenOrCreate, FileAccess.ReadWrite);
+                            FileStream fs = new FileStream(ReportFileName("Pending Weighment Detail.txt"), FileMode.OpenOrCreate, FileAccess.ReadWrite);
                             fs.SetLength(0);
                             StreamWriter sw = new StreamWriter(fs);
                             sw.Write(strb);
                             sw.Close();
                             fs.Close();
-                            frmTextReport frm = new frmTextReport("Pending Weighment Detail.txt", strb.ToString());
+                            frmTextReport frm = new frmTextReport(ReportFileName("Pending Weighment Detail.txt"), strb.ToString());
                             frm.ShowDialog();
                         }
                         catch (Exception ex)
@@ -539,7 +651,7 @@ namespace CaneDevelopment.Report
             else if (cbReportType.SelectedIndex == 3)
             {
                 #region Date/Item wise Store Weighment Detail
-                DataTable Set = obj.DateWiseItemWiseDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked);
+                DataTable Set = obj.DateWiseItemWiseDetail(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked, weightType, txtDoNumber.Text);
                 if (Set != null && Set.Rows.Count > 0)
                 {
                     StringBuilder strb = new StringBuilder();
@@ -556,7 +668,7 @@ namespace CaneDevelopment.Report
                     {
                         if (Set.Rows.Count > 0)
                         {
-                            string OTH_NO = alig.PutLeft(Set.Rows[a]["OTH_NO"].ToString().Trim(), ' ', 8);
+                            string OTH_NO = TokenNumber(Set.Rows[a]["OTH_NO"]);
                             string IT_CODE = alig.PutLeft(Set.Rows[a]["IT_CODE"].ToString().Trim(), ' ', 3);
                             string IT_DESC = alig.PutRight(Set.Rows[a]["IT_DESC"].ToString().Trim(), ' ', 30);
                             string OTH_TRUCK = alig.PutRight(Set.Rows[a]["OTH_TRUCK"].ToString().Trim(), ' ', 10);
@@ -596,7 +708,7 @@ namespace CaneDevelopment.Report
                             {
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
-                                strb.Append("Date  Total:                                                                   " + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
+                                strb.Append("Date  Total:                                                                   " + TokenExtraSpace + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
                                 strb.Append("\r\n");
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
@@ -613,7 +725,7 @@ namespace CaneDevelopment.Report
                             {
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
-                                strb.Append("Item  Total:                                                                   " + alig.PutLeft(Date_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Date_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Date_TNet.ToString(), ' ', 10));
+                                strb.Append("Item  Total:                                                                   " + TokenExtraSpace + alig.PutLeft(Date_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Date_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Date_TNet.ToString(), ' ', 10));
                                 strb.Append("\r\n");
                                 strb.Append("----------------------------------------------------------------------------------------------------------------");
                                 strb.Append("\r\n");
@@ -633,7 +745,7 @@ namespace CaneDevelopment.Report
                             Date_TGross = Date_TGross + _tempGross;
                             Date_TTare = Date_TTare + _tempTare;
                             Date_TNet = Date_TNet + _tempNet;
-                            if (row > 50)
+                            if (row + 3 > 50)
                             {
                                 row = 0;
                                 pageNo++;
@@ -643,22 +755,23 @@ namespace CaneDevelopment.Report
                             }
                             OldItemCode = ItemCode;
                             OldDate = OTH_TOKEN_DATE;
-                            srno++; row += 2;
+                            srno++; row += 3;
                             strb.Append(alig.PutLeft(srno.ToString(), ' ', 4) + " " + OTH_NO + " " + VD_NAME + " " + OTH_TRUCK + " " + OTH_TARE_OPER + " " + OTH_GROSS_DATE + " " + OTH_Gross_OPER + " " + OTH_GROSS + " " + OTH_TARE + " " + NETW);
                             strb.Append("\r\n");
-                            strb.Append("        " + WTTYPE + "                                    " + OTH_TARE_DATE + " " + OTH_TARE_OPER);
+                            strb.Append("        " + WTTYPE + TokenExtraSpace + "                                    " + OTH_TARE_DATE + " " + OTH_TARE_OPER + Set.Rows[a]["CANCEL_STATUS"].ToString());
                             strb.Append("\r\n");
+                            strb.Append("       DO Number: " + Set.Rows[a]["OTHER_IGP"].ToString().Trim() + "\r\n");
                         }
                     }
                     strb.Append("----------------------------------------------------------------------------------------------------------------");
                     strb.Append("\r\n");
-                    strb.Append("Item  Total:                                                                   " + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
+                    strb.Append("Item  Total:                                                                   " + TokenExtraSpace + alig.PutLeft(Item_TGross.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TTare.ToString(), ' ', 10) + " " + alig.PutLeft(Item_TNet.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("----------------------------------------------------------------------------------------------------------------");
                     strb.Append("\r\n");
                     strb.Append("================================================================================================================");
                     strb.Append("\r\n");
-                    strb.Append("Grand Total:                                                                   " + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
+                    strb.Append("Grand Total:                                                                   " + TokenExtraSpace + alig.PutLeft(TGross.ToString(), ' ', 10) + " " + alig.PutLeft(TTare.ToString(), ' ', 10) + " " + alig.PutLeft(TNet.ToString(), ' ', 10));
                     strb.Append("\r\n");
                     strb.Append("================================================================================================================");
                     strb.Append("\r\n");
@@ -667,13 +780,13 @@ namespace CaneDevelopment.Report
                     {
                         try
                         {
-                            FileStream fs = new FileStream("Date_Item wise Store Weighment Detail.txt", FileMode.OpenOrCreate, FileAccess.ReadWrite);
+                            FileStream fs = new FileStream(ReportFileName("Date_Item wise Store Weighment Detail.txt"), FileMode.OpenOrCreate, FileAccess.ReadWrite);
                             fs.SetLength(0);
                             StreamWriter sw = new StreamWriter(fs);
                             sw.Write(strb);
                             sw.Close();
                             fs.Close();
-                            frmTextReport frm = new frmTextReport("Date_Item wise Store Weighment Detail.txt", strb.ToString());
+                            frmTextReport frm = new frmTextReport(ReportFileName("Date_Item wise Store Weighment Detail.txt"), strb.ToString());
                             frm.ShowDialog();
                         }
                         catch (Exception ex)
@@ -692,7 +805,7 @@ namespace CaneDevelopment.Report
             else if (cbReportType.SelectedIndex == 4)
             {
                 #region Date/Item wise Store Weighment Summary
-                DataTable Set = obj.Summary(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value,ReportDt, cbCancel.Checked);
+                DataTable Set = obj.Summary(txtItemFrom.Text, txtItemTo.Text, dtpfromDDate.Value, dtpToDDate.Value, ReportDt, cbCancel.Checked, weightType, txtDoNumber.Text);
                 if (Set != null && Set.Rows.Count > 0)
                 {
 
@@ -796,13 +909,13 @@ namespace CaneDevelopment.Report
                     {
                         try
                         {
-                            FileStream fs = new FileStream("Date_ItemWiseStoreWeighmentSummary.txt", FileMode.OpenOrCreate, FileAccess.ReadWrite);
+                            FileStream fs = new FileStream(ReportFileName("Date_ItemWiseStoreWeighmentSummary.txt"), FileMode.OpenOrCreate, FileAccess.ReadWrite);
                             fs.SetLength(0);
                             StreamWriter sw = new StreamWriter(fs);
                             sw.Write(strb);
                             sw.Close();
                             fs.Close();
-                            frmTextReport frm = new frmTextReport("Date_ItemWiseStoreWeighmentSummary.txt", strb.ToString());
+                            frmTextReport frm = new frmTextReport(ReportFileName("Date_ItemWiseStoreWeighmentSummary.txt"), strb.ToString());
                             frm.ShowDialog();
                         }
                         catch (Exception ex)
@@ -861,8 +974,7 @@ namespace CaneDevelopment.Report
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string q = @"select * from VIB_OTHER_CANE ";
-            DataTable dt = VibrantLib.Classes.oracle.OracleDb.get_Table(q, Constr.constr);
+            DataTable dt = obj.Export(txtDoNumber.Text);
 
 
             //if (dt != null && dt.Rows.Count > 0)
@@ -893,7 +1005,7 @@ namespace CaneDevelopment.Report
                 SaveFileDialog sfd = new SaveFileDialog();
                 sfd.Filter = "Excel XML|*.xml";
                 sfd.Title = "Save Excel File";
-                sfd.FileName = "ExportData.xml";
+                sfd.FileName = ReportFileName("ExportData.xml");
 
                 if (sfd.ShowDialog() == DialogResult.OK)
                 {

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="forgetpasswordbutton2" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\forgetpasswordbutton2.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="logoutbutton" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\logoutbutton.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="remove" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\remove.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="check" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\check.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="login_panel" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\login-panel.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="new_small" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\new_small.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="login_button" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\login_button.png;System.Drawing.Bitmap, System.Drawing</value></data>
+  <data name="User_group_256" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>..\Resources\User-group-256.png;System.Drawing.Bitmap, System.Drawing</value></data>
+</root>

@@ -18,6 +18,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NFCcardreader", "NFCcardrea
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sql_san", "sql_san\sql_san\sql_san.csproj", "{91E901C0-6FD0-4CF8-9E5C-AF16CAC15A82}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MandiWeighment", "MandiWeighment\MandiWeighment.csproj", "{54C5D264-5D1A-49D8-8F89-74DA89568E7E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,6 +32,22 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|Any CPU.Build.0 = Debug|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|Mixed Platforms.ActiveCfg = Debug|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|Mixed Platforms.Build.0 = Debug|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|x64.ActiveCfg = Debug|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|x64.Build.0 = Debug|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|x86.ActiveCfg = Debug|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Debug|x86.Build.0 = Debug|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|Any CPU.ActiveCfg = Release|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|Any CPU.Build.0 = Release|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|Mixed Platforms.Build.0 = Release|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|x64.ActiveCfg = Release|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|x64.Build.0 = Release|x64
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|x86.ActiveCfg = Release|x86
+		{54C5D264-5D1A-49D8-8F89-74DA89568E7E}.Release|x86.Build.0 = Release|x86
 		{CEC2C885-AB92-4385-9985-8E3949E550C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{CEC2C885-AB92-4385-9985-8E3949E550C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CEC2C885-AB92-4385-9985-8E3949E550C0}.Debug|Mixed Platforms.ActiveCfg = Debug|x64

@@ -88,6 +88,8 @@ namespace VibrantLib.Classes
         public static string KANTA_TRAFFICLIGHT_PORT { get; set; }
         public static int KANTA_TRAFFIC_LIGHT_IMPLEMENT { get; set; }
         public static int KANTA_GRAPHICS_PRINT { get; set; }
+        public static int KANTA_AI { get; set; }
+        public static string KANTA_AI_API_URL { get; set; }
 
         #endregion
 
@@ -390,6 +392,8 @@ namespace VibrantLib.Classes
         public static int OTHER_SENSOR_IMPLEMENT { get; set; }//383
 
         public static int OTHER_ANPR_ALLOW { get; set; }//384
+        public static int SALES_GROSS_AI_IMPLEMENT { get; set; } //704
+        public static int SALES_TARE_AI_IMPLEMENT { get; set; } //705
         //
         //
 
@@ -472,7 +476,7 @@ namespace VibrantLib.Classes
   K_CEXITCOUNTER,
   K_BAUDRATE,
   K_DIGITIZERTYPE, K_SPLVILL,k_SEQ_FREE,K_VOICE,K_DIGITIZER_OFFLINE,
-  K_TOKWB,K_XP,K_PROCEEDBTN,K_TRAFFICLIGHTPORT,K_TRAFFIC_lIGHT,K_GRAPHICS_PRINT from kanta where k_id='" + _KID + "'";
+  K_TOKWB,K_XP,K_PROCEEDBTN,K_TRAFFICLIGHTPORT,K_TRAFFIC_lIGHT,K_GRAPHICS_PRINT,K_AI,K_AI_API_URL from kanta where k_id='" + _KID + "'";
                     DataRow drKanta = oracle.OracleDb.get_DataRow(Query, Constr.constr);
                     if (drKanta == null)
                     {
@@ -521,6 +525,8 @@ namespace VibrantLib.Classes
                     KANTA_TRAFFICLIGHT_PORT = drKanta["K_TRAFFICLIGHTPORT"].ToString();
                     KANTA_TRAFFIC_LIGHT_IMPLEMENT = Convert.ToInt32(drKanta["K_TRAFFIC_lIGHT"].ToString());
                     KANTA_GRAPHICS_PRINT = Convert.ToInt32(drKanta["K_GRAPHICS_PRINT"].ToString());
+                    KANTA_AI = Convert.ToInt32(string.IsNullOrEmpty(drKanta["K_AI"].ToString()) ? "0" : drKanta["K_AI"].ToString());
+                    KANTA_AI_API_URL = drKanta["K_AI_API_URL"].ToString();
 
                 }
                 #endregion
@@ -875,6 +881,8 @@ from Season";
                         case 382: TRAFFIC_LIGHT_IMPLEMENT = Value; break;
                         case 383: OTHER_SENSOR_IMPLEMENT = Value; break;
                         case 384: OTHER_ANPR_ALLOW = Value; break;
+                        case 704: SALES_GROSS_AI_IMPLEMENT = Value; break;
+                        case 705: SALES_TARE_AI_IMPLEMENT = Value; break;
                         #endregion
 
                         #region PURCHY IMPORT
@@ -2129,13 +2137,15 @@ WHERE(AU_UCODE ='" + User + "' OR AU_UCODE IS NULL) AND ISNULL(AM_STATUS,0)= 1  
             objList.Add(new ParameterLimit { PID = 510, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 511, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 512, MinValue = 0, MaxValue = 1 });
-            objList.Add(new ParameterLimit { PID = 513, MinValue = 1, MaxValue = 100 });
+            objList.Add(new ParameterLimit { PID = 513, MinValue = 706, MaxValue = 708 });
             objList.Add(new ParameterLimit { PID = 514, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 515, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 516, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 517, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 518, MinValue = 0, MaxValue = 1 });
             objList.Add(new ParameterLimit { PID = 519, MinValue = 0, MaxValue = 1 });
+            objList.Add(new ParameterLimit { PID = 704, MinValue = 0, MaxValue = 1 });
+            objList.Add(new ParameterLimit { PID = 705, MinValue = 0, MaxValue = 1 });
         }
         #endregion
 

@@ -457,6 +457,10 @@ namespace CaneDevelopment
                             }
                         }
                     }
+                    else
+                    {
+                        otherWeighmentBackupReportToolStripMenuItem.Visible = true;
+                    }
                     #region Default Show
                     //changePasswordToolStripMenuItem.Visible = true;
                     #endregion
@@ -2723,6 +2727,18 @@ namespace CaneDevelopment
             callform(otherWeightmwntReportToolStripMenuItem);
         }
 
+        private void otherWeighmentBackupToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm = new Weighments.Other.OtherWeighmentBackup();
+            callform(otherWeighmentBackupToolStripMenuItem);
+        }
+
+        private void otherWeighmentBackupReportToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm = new Report.OtherWeightBackupReport();
+            callform(otherWeighmentBackupReportToolStripMenuItem);
+        }
+
         private void abnormalRightsToolStripMenuItem1_Click(object sender, EventArgs e)
         {
             frm = new CaneDevelopment.Weighments.Oth_AbnormalRights();
@@ -3038,6 +3054,12 @@ namespace CaneDevelopment
         {
             frm = new CaneDevelopment.Report.OtherWeightReportXML();
             callform(reportToolStripMenuItem1);
+        }
+
+        private void autoTokenToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm = new CaneDevelopment.Weighments.Other.Oth_AutoToken();
+            callform(autoTokenToolStripMenuItem);
         }
 
         private void cardMappingToolStripMenuItem_Click(object sender, EventArgs e)

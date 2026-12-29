@@ -22,6 +22,9 @@ using LibVLCSharp.Shared;
 using CaneDevelopment.Weighments;
 using ReaderB;
 using System.Net.Sockets;
+using System.Net.Http;
+using System.Configuration;
+using Newtonsoft.Json;
 
 namespace CaneDevelopment.Weighment.Other
 {
@@ -36,6 +39,7 @@ namespace CaneDevelopment.Weighment.Other
         HttpCam httpCam = new HttpCam();
         SerialPort port = new SerialPort();
         OtherWeightment_BL objBL = new OtherWeightment_BL();
+        AutoToken_BL objAutoToken = new AutoToken_BL();
         VibrantLib.Server.Command cmd = new VibrantLib.Server.Command();
         Speaker speaker = new Speaker();
         VibrantLib.Classes.Weighment.PurTokenCaneWt token = new VibrantLib.Classes.Weighment.PurTokenCaneWt();
@@ -69,6 +73,7 @@ namespace CaneDevelopment.Weighment.Other
         public static bool IsProceedPress = false;
         string FImagName = ""; string BImagName = "";
         string CardNo = "";
+        string autoTokenError = "";
         static int WFirst_Second = 0;
         static int TranType = 0;
         static string Gweight = "0", Tweight = "0";
@@ -453,7 +458,7 @@ namespace CaneDevelopment.Weighment.Other
                 }
 
                 // Green button
-                if (data.Contains("%"))
+                if (data.Contains("%") && !data.Contains("?"))
                 {
                     SensorGreenBTNCounter = 0;
                     GWControl.GreenButtonPressed = 1;
@@ -979,7 +984,7 @@ namespace CaneDevelopment.Weighment.Other
                             }
                         }
                     }
-                    bool CheckVehicle = false;
+                    bool CheckVehicle = string.Equals(drtemp["OTHER_license"].ToString().Trim(), "AUTO_TOKEN", StringComparison.OrdinalIgnoreCase);
                     if (txtTruckNo.Text.Trim() == lblANPR1.Text.Trim())
                     {
                         CheckVehicle = true;
@@ -1010,14 +1015,18 @@ namespace CaneDevelopment.Weighment.Other
                         return;
                     }
                     DateTime TDate = VibrantLib.Classes.Constr.getDateTime();
+                    bool aiCheckRequired = GWControl.KANTA_AI == 1 &&
+                        ((TranType == 2 && GWControl.SALES_GROSS_AI_IMPLEMENT == 1) ||
+                         (TranType == 3 && GWControl.SALES_TARE_AI_IMPLEMENT == 1));
+                    string imageSuffix = aiCheckRequired ? "_" + Guid.NewGuid().ToString("N").Substring(0, 8) : "";
                     #region Image Save
                     FImagName = " "; BImagName = " ";
-                    if (Retry == 0)
+                    if (Retry == 0 || aiCheckRequired)
                     {
                         if (CameraMode == 1 || CameraMode == 3)
                         {
                             string[] anpripdata = GWControl.KANTA_CameraI_IP.Split(new Char[] { ':' });
-                            FImagName = txtTokenNo.Text + "-" + TDate.ToString("yyyyMMdd_HHmmss") + "OTHF.bmp";
+                            FImagName = txtTokenNo.Text + "-" + TDate.ToString("yyyyMMdd_HHmmss") + imageSuffix + "OTHF.bmp";
                             //string OurResponse = httpCam.CaptureScreenCPWebRequest(FImagName, anpripdata[0], GWControl.KANTA_CameraI_User, GWControl.KANTA_CameraI_Pass);
                             string OurResponse = "";
                             SaveToPictures(mediaPlayer1, FImagName, out OurResponse);
@@ -1044,7 +1053,7 @@ namespace CaneDevelopment.Weighment.Other
                         }
                         if (CameraMode == 2 || CameraMode == 3)
                         {
-                            BImagName = txtTokenNo.Text + "-" + TDate.ToString("yyyyMMdd_HHmmss") + "OTHB.bmp";
+                            BImagName = txtTokenNo.Text + "-" + TDate.ToString("yyyyMMdd_HHmmss") + imageSuffix + "OTHB.bmp";
                             string[] anpripdata = GWControl.KANTA_CameraII_IP.Split(new Char[] { ':' });
                             // string OurResponse = httpCam.CaptureScreenCPWebRequest(BImagName, anpripdata[0], GWControl.KANTA_CameraII_User, GWControl.KANTA_CameraII_Pass);
                             string OurResponse = "";
@@ -1072,6 +1081,8 @@ namespace CaneDevelopment.Weighment.Other
                         }
                     }
                     #endregion
+                    if (aiCheckRequired && !CheckSalesAi(TranType))
+                        return;
                     TDate = VibrantLib.Classes.Constr.getDateTime();
                     if (GWControl.OTH_CRUSHING_DATE_IMPLEMENT == 1)
                     {
@@ -1123,6 +1134,17 @@ namespace CaneDevelopment.Weighment.Other
                             timer1willstart = 1;
                             timer1.Start();
                             return;
+                        }
+                        try
+                        {
+                            SyncSalesWeighment(drtemp, twt, TranType == 3, TDate, Narretion);
+                        }
+                        catch (Exception ex)
+                        {
+                            MessageBox.Show("Weighment token " + txtTokenNo.Text.Trim() +
+                                " was saved locally, but the Oracle sales update failed. " +
+                                "Reconcile it manually; do not weigh the vehicle again.\n\n" + ex.Message,
+                                "Oracle sales update failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                         UpdateLastData();
                         Retry = 0;
@@ -1182,6 +1204,112 @@ namespace CaneDevelopment.Weighment.Other
                     timer1.Stop();
                 MessageBox.Show(ex.ToString() + " Retry Times" + Retry);
             }
+        }
+
+        private bool CheckSalesAi(int transactionType)
+        {
+            bool isGross = transactionType == 2;
+            string reason = isGross ? "5" : "6";
+            string tokenNo = txtTokenNo.Text.Trim().Replace("'", "''");
+            try
+            {
+                if (GWControl.CheckAbnormalStatus_OTH(tokenNo, reason))
+                    return RejectSalesAi("AI " + (isGross ? "GROSS" : "TARE") + " IS AWAITING APPROVAL (" + reason + ")");
+                if (GWControl.CheckAbnormalAllow_Oth(tokenNo, reason))
+                    return true;
+                if (GWControl.CheckAbnormal_OTH(tokenNo, reason))
+                    return RejectSalesAi("AI " + (isGross ? "GROSS" : "TARE") + " IS NOT APPROVED (" + reason + ")");
+                if (CameraMode < 1 || CameraMode > 3)
+                    return RejectSalesAi("AI CHECK REQUIRES A CONFIGURED CAMERA");
+
+                string imageDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ImgFileBackup");
+                string frontImage = CameraMode == 1 || CameraMode == 3 ? Path.Combine(imageDirectory, FImagName) : "";
+                string backImage = CameraMode == 2 || CameraMode == 3 ? Path.Combine(imageDirectory, BImagName) : "";
+                lblError.ForeColor = Color.Red;
+                lblError.Text = "AI CHECK IN PROGRESS";
+                lblError.Refresh();
+                SalesAiResult result = SalesWeighmentAi.CheckAsync(isGross ? "GROSS" : "TARE", frontImage, backImage)
+                    .GetAwaiter().GetResult();
+                if (result.IsSafe)
+                    return true;
+
+                string remark = string.IsNullOrWhiteSpace(result.Remark) ? "AI marked transaction unsafe" : result.Remark.Trim();
+                if (remark.Length > 50)
+                    remark = remark.Substring(0, 50);
+                bool inserted = GWControl.InsertAbnormal_Oth(tokenNo, "0",
+                    txtTruckNo.Text.Trim().Replace("'", "''"), GWControl.KANTA_COUNTERNO.ToString(),
+                    "0", reason, remark.Replace("'", "''"));
+                if (!inserted)
+                    return RejectSalesAi("AI UNSAFE: FAILED TO RECORD ABNORMAL REASON " + reason);
+                return RejectSalesAi("AI " + (isGross ? "GROSS" : "TARE") + " UNSAFE; APPROVAL REQUIRED (" + reason + "): " + remark);
+            }
+            catch (Exception ex) when (ex is HttpRequestException || ex is TaskCanceledException ||
+                ex is IOException || ex is UnauthorizedAccessException || ex is JsonException ||
+                ex is InvalidOperationException || ex is ArgumentException || ex is FormatException ||
+                ex is ConfigurationErrorsException)
+            {
+                return RejectSalesAi("AI CHECK FAILED: " + ex.Message);
+            }
+        }
+
+        private bool RejectSalesAi(string message)
+        {
+            lblError.ForeColor = Color.Red;
+            lblError.Text = message;
+            if (timer2.Enabled)
+                timer2.Stop();
+            GreenBtnPrassed = false;
+            card = true;
+            soundlavel = 0;
+            Retry = 0;
+            timer1.Interval = 1000 * 2;
+            timer1willstart = 1;
+            timer1.Start();
+            return false;
+        }
+
+        private void SyncSalesWeighment(DataRow tokenData, decimal weight, bool isTare, DateTime date, string narration)
+        {
+            bool isAutoToken = string.Equals(tokenData["OTHER_license"].ToString().Trim(), "AUTO_TOKEN", StringComparison.OrdinalIgnoreCase);
+            string unit = tokenData["OTH_UNIT"].ToString().Trim();
+            DataTable companies = objBL.getCompanyList();
+            string factory = null;
+            if (companies != null)
+            {
+                foreach (DataRow company in companies.Rows)
+                {
+                    if (string.Equals(company["C_CODE"].ToString().Trim(), unit, StringComparison.OrdinalIgnoreCase))
+                    {
+                        if (factory != null)
+                            throw new InvalidOperationException("Multiple companies match unit " + unit + ".");
+                        factory = company["C_NAME"].ToString().Trim();
+                    }
+                }
+            }
+            if (string.IsNullOrEmpty(factory))
+                throw new InvalidOperationException("Company not found for unit " + unit + ".");
+
+            string itemCode = tokenData["IT_CODE"].ToString().Trim();
+            string item = objBL.getSCode(itemCode);
+            if (string.IsNullOrWhiteSpace(item))
+                throw new InvalidOperationException("Oracle item code is missing for item " + tokenData["IT_CODE"] + ".");
+            bool isSugar = false;
+            bool hasDeliveryOrder = false;
+            if (!isAutoToken)
+            {
+                string sugarFlag = tokenData["IT_SUGAR_FLAG"].ToString().Trim();
+                string igpFlag = objBL.getISIGPFLG(itemCode);
+                if (sugarFlag != "0" && sugarFlag != "1")
+                    throw new InvalidOperationException("Invalid sugar flag for item " + itemCode + ".");
+                if (igpFlag != null)
+                    igpFlag = igpFlag.Trim();
+                if (igpFlag != "0" && igpFlag != "1")
+                    throw new InvalidOperationException("Invalid IGP flag for item " + itemCode + ".");
+                isSugar = sugarFlag == "1";
+                hasDeliveryOrder = igpFlag == "1";
+            }
+            SalesOracleWeighmentSync.Record(tokenData, factory, item, isSugar, hasDeliveryOrder,
+                decimal.Round(weight / 100m, 2, MidpointRounding.AwayFromZero), isTare, date, narration, Constr.currentuser);
         }
 
 
@@ -1355,6 +1483,12 @@ namespace CaneDevelopment.Weighment.Other
                         bool IsConnected = true;
                         //string _cardnumber = smCard.getCardNumber(out IsConnected);
                         string _cardnumber = GWControl.getUHFWT();
+                        if (autoTokenError.Length > 0)
+                        {
+                            lblError.ForeColor = Color.Red;
+                            lblError.Text = autoTokenError;
+                            return;
+                        }
                         if (IsConnected && txtTokenNo.Text == "")
                         {
                             string cardnumber = _cardnumber;
@@ -1378,6 +1512,25 @@ namespace CaneDevelopment.Weighment.Other
                                     //}
                                     #endregion
                                     string CNo = objBL.checkTokenvalid(_CardNo);
+                                    if (string.IsNullOrEmpty(CNo))
+                                    {
+                                        try
+                                        {
+                                            CNo = CreateAutoTokenForDetectedUhf(out _CardNo);
+                                            if (!string.IsNullOrEmpty(CNo))
+                                            {
+                                                CardNo = _CardNo;
+                                            }
+                                        }
+                                        catch (Exception ex)
+                                        {
+                                            autoTokenError = "AUTO TOKEN ERROR: " + ex.Message + " - CLEAR THE WEIGHBRIDGE BEFORE RETRYING";
+                                            lblError.ForeColor = Color.Red;
+                                            lblError.Text = autoTokenError;
+                                            CardNo = "";
+                                            return;
+                                        }
+                                    }
                                     if (CNo == null || CNo == "")
                                     {
                                         speaker.Speak(@"WAV\CardAllRaedyWT.wav");
@@ -1640,6 +1793,7 @@ namespace CaneDevelopment.Weighment.Other
                     }
                     if (CountSWt > 20 && Convert.ToInt32(TempS) == 0 && Wtvalue == true)
                     {
+                        autoTokenError = "";
                         groupBox3.Enabled = true;
                         panel2.Visible = true;
                         card = true;
@@ -1673,6 +1827,84 @@ namespace CaneDevelopment.Weighment.Other
             #endregion
         }
         #endregion
+
+        private string CreateAutoTokenForDetectedUhf(out string uhfId)
+        {
+            uhfId = "";
+            DataRow registration = null;
+            string[] readings = { GWControl.UHFNO1, GWControl.UHFNO2 };
+            foreach (string reading in readings)
+            {
+                if (string.IsNullOrEmpty(reading))
+                    continue;
+
+                registration = objAutoToken.GetAutoTokenByUHF(reading);
+                if (registration != null)
+                {
+                    uhfId = reading;
+                    break;
+                }
+
+                if (reading.Length > 26)
+                {
+                    for (int position = 0; position + 26 <= reading.Length; position += 26)
+                    {
+                        string candidate = reading.Substring(position, 26);
+                        registration = objAutoToken.GetAutoTokenByUHF(candidate);
+                        if (registration != null)
+                        {
+                            uhfId = candidate;
+                            break;
+                        }
+                    }
+                    if (registration != null)
+                        break;
+                }
+            }
+
+            if (registration == null)
+                return "";
+
+            string pendingToken = objBL.checkTokenvalid(uhfId);
+            if (!string.IsNullOrEmpty(pendingToken))
+                return pendingToken;
+
+            string vehicleNo = registration["AT_VEHICLE_NO"].ToString().Trim();
+            string itemCode = registration["AT_ITEM_CODE"].ToString().Trim();
+            if (vehicleNo.Length == 0 || itemCode.Length == 0)
+                throw new InvalidOperationException("The registration has no vehicle or item");
+
+            string direction = objBL.getItemInOutFLG(itemCode).Trim();
+            if (direction != "1" && direction != "2")
+                throw new InvalidOperationException("The registered item has an invalid transaction direction");
+
+            DateTime transactionDate = Constr.getDateTime();
+            string time = transactionDate.ToString("HHmm");
+            if (GWControl.OTH_CRUSHING_DATE_IMPLEMENT == 1 && transactionDate.TimeOfDay < GWControl.CheDateTime)
+                transactionDate = transactionDate.AddDays(-1);
+
+            string result = objBL.Proc_Call(
+                "1", itemCode, vehicleNo, transactionDate, time, 1, direction,
+                "9999999999", "NA", "NA", "0", GWControl.KANTA_COUNTERNO.ToString(),
+                Constr.currentuser, 0, PressmudRef: "0", Driver: "AUTO TOKEN",
+                DriverDl: "NA", CardNo: uhfId);
+
+            int tokenNumber;
+            if (!int.TryParse(result, out tokenNumber) || tokenNumber <= 0)
+                throw new InvalidOperationException("Token creation failed: " + result);
+
+            string supplier = direction == "1" ? "AutoOut" : "AutoIn";
+            string query = "update VIB_OTHER_CANE set OTHER_IGP='AUTO',OTHER_license='AUTO_TOKEN',oth_gate='GATE – 1',oth_trans='1',OTH_ADD='AUTO TOKEN REGISTRATION',OTH_PARTY_NAME='AUTO TOKEN VEHICLE',OTH_SUPPLIER='" + supplier + "',oth_GateRemark='AUTOMATICALLY CREATED FROM AUTO TOKEN',OTH_OT_CUSTOMER='AUTO',OTH_OT_TRANS='NA',OTH_CHALLANWT='0' where OTH_NO=" + tokenNumber;
+            if (OracleDb.ExecuteNonQuery(query, Constr.constr) != 1)
+                throw new InvalidOperationException("Could not update auto token " + tokenNumber);
+
+            pendingToken = objBL.checkTokenvalid(uhfId);
+            int validatedTokenNumber;
+            if (!int.TryParse(pendingToken, out validatedTokenNumber) || validatedTokenNumber != tokenNumber)
+                throw new InvalidOperationException("Created token " + tokenNumber + " could not be revalidated for UHF " + uhfId);
+
+            return pendingToken;
+        }
 
         #region SimpleEvent
         private void WeightRead_Tick(object sender, EventArgs e)

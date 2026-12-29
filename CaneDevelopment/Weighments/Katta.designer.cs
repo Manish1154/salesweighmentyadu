@@ -98,6 +98,10 @@
             this.san_form1 = new sql_san.san_form(this.components);
             this.userActions1 = new CaneDevelopment.UserManagement.UserActions(this.components);
             this.cmbTrafficLight = new System.Windows.Forms.ComboBox();
+            this.groupBox7 = new System.Windows.Forms.GroupBox();
+            this.chkAI = new System.Windows.Forms.CheckBox();
+            this.label22 = new System.Windows.Forms.Label();
+            this.txtAIAPIUrl = new System.Windows.Forms.TextBox();
             this.p_main.SuspendLayout();
             this.panel2.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -155,6 +159,7 @@
             // 
             this.panel2.BackColor = System.Drawing.SystemColors.Control;
             this.panel2.Controls.Add(this.btnDelete);
+            this.panel2.Controls.Add(this.groupBox7);
             this.panel2.Controls.Add(this.groupBox6);
             this.panel2.Controls.Add(this.groupBox4);
             this.panel2.Controls.Add(this.groupBox3);
@@ -176,12 +181,49 @@
             this.panel2.Size = new System.Drawing.Size(948, 617);
             this.panel2.TabIndex = 0;
             // 
+            // groupBox7
+            // 
+            this.groupBox7.Controls.Add(this.label22);
+            this.groupBox7.Controls.Add(this.txtAIAPIUrl);
+            this.groupBox7.Controls.Add(this.chkAI);
+            this.groupBox7.Location = new System.Drawing.Point(357, 270);
+            this.groupBox7.Name = "groupBox7";
+            this.groupBox7.Size = new System.Drawing.Size(506, 56);
+            this.groupBox7.TabIndex = 8;
+            this.groupBox7.TabStop = false;
+            this.groupBox7.Text = "AI Settings";
+            // 
+            // chkAI
+            // 
+            this.chkAI.AutoSize = true;
+            this.chkAI.Location = new System.Drawing.Point(10, 21);
+            this.chkAI.Name = "chkAI";
+            this.chkAI.Size = new System.Drawing.Size(78, 19);
+            this.chkAI.TabIndex = 0;
+            this.chkAI.Text = "AI Enable";
+            this.chkAI.UseVisualStyleBackColor = true;
+            // 
+            // label22
+            // 
+            this.label22.AutoSize = true;
+            this.label22.Location = new System.Drawing.Point(110, 25);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(56, 15);
+            this.label22.TabIndex = 1;
+            this.label22.Text = "API URL:";
+            // 
+            // txtAIAPIUrl
+            // 
+            this.txtAIAPIUrl.Location = new System.Drawing.Point(170, 22);
+            this.txtAIAPIUrl.Name = "txtAIAPIUrl";
+            this.txtAIAPIUrl.Size = new System.Drawing.Size(326, 23);
+            this.txtAIAPIUrl.TabIndex = 2;
             // btnDelete
             // 
             this.btnDelete.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDelete.Image = global::CaneDevelopment.Properties.Resources.remove;
             this.btnDelete.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDelete.Location = new System.Drawing.Point(586, 281);
+            this.btnDelete.Location = new System.Drawing.Point(586, 333);
             this.btnDelete.Name = "btnDelete";
             this.btnDelete.Padding = new System.Windows.Forms.Padding(10, 0, 1, 0);
             this.san_form1.Setrequiered(this.btnDelete, false);
@@ -856,7 +898,7 @@
             this.button3.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.Image = global::CaneDevelopment.Properties.Resources.new_small;
             this.button3.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.button3.Location = new System.Drawing.Point(391, 281);
+            this.button3.Location = new System.Drawing.Point(391, 333);
             this.button3.Margin = new System.Windows.Forms.Padding(4);
             this.button3.Name = "button3";
             this.button3.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
@@ -896,13 +938,13 @@
             this.gv_dispaly.AllowUserToResizeRows = false;
             this.gv_dispaly.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.gv_dispaly.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
-            this.gv_dispaly.Location = new System.Drawing.Point(101, 343);
+            this.gv_dispaly.Location = new System.Drawing.Point(101, 383);
             this.gv_dispaly.Name = "gv_dispaly";
             this.san_form1.Setrequiered(this.gv_dispaly, false);
             this.gv_dispaly.RowHeadersVisible = false;
             this.gv_dispaly.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.san_form1.Setserial(this.gv_dispaly, 0);
-            this.gv_dispaly.Size = new System.Drawing.Size(762, 257);
+            this.gv_dispaly.Size = new System.Drawing.Size(762, 217);
             this.gv_dispaly.TabIndex = 4;
             this.gv_dispaly.TabStop = false;
             this.gv_dispaly.UserDeletingRow += new System.Windows.Forms.DataGridViewRowCancelEventHandler(this.gv_dispaly_UserDeletingRow);
@@ -913,7 +955,7 @@
             this.btnSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSave.Image = global::CaneDevelopment.Properties.Resources.check;
             this.btnSave.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSave.Location = new System.Drawing.Point(489, 281);
+            this.btnSave.Location = new System.Drawing.Point(489, 333);
             this.btnSave.Margin = new System.Windows.Forms.Padding(4);
             this.btnSave.Name = "btnSave";
             this.btnSave.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
@@ -1087,5 +1129,9 @@
         private System.Windows.Forms.CheckBox chktrafficlight;
         private System.Windows.Forms.Label label21;
         private System.Windows.Forms.ComboBox cmbTrafficLight;
+        private System.Windows.Forms.GroupBox groupBox7;
+        private System.Windows.Forms.CheckBox chkAI;
+        private System.Windows.Forms.Label label22;
+        private System.Windows.Forms.TextBox txtAIAPIUrl;
     }
 }

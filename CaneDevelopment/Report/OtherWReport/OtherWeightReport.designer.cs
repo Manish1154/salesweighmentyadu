@@ -40,6 +40,10 @@
             this.cbReportdt = new System.Windows.Forms.CheckBox();
             this.cbReportType = new System.Windows.Forms.ComboBox();
             this.label6 = new System.Windows.Forms.Label();
+            this.cbSelectItem = new System.Windows.Forms.ComboBox();
+            this.lblSelectItem = new System.Windows.Forms.Label();
+            this.txtDoNumber = new System.Windows.Forms.TextBox();
+            this.lblDoNumber = new System.Windows.Forms.Label();
             this.cbWtType = new System.Windows.Forms.ComboBox();
             this.label5 = new System.Windows.Forms.Label();
             this.dtpToDDate = new System.Windows.Forms.DateTimePicker();
@@ -91,7 +95,7 @@
             this.p_main.Name = "p_main";
             this.san_form1.Setrequiered(this.p_main, false);
             this.san_form1.Setserial(this.p_main, 0);
-            this.p_main.Size = new System.Drawing.Size(401, 295);
+            this.p_main.Size = new System.Drawing.Size(401, 351);
             this.p_main.TabIndex = 8;
             // 
             // label3
@@ -110,10 +114,14 @@
             // GrpBoxEnquiry
             // 
             this.GrpBoxEnquiry.BackColor = System.Drawing.SystemColors.Control;
+            this.GrpBoxEnquiry.Controls.Add(this.txtDoNumber);
+            this.GrpBoxEnquiry.Controls.Add(this.lblDoNumber);
             this.GrpBoxEnquiry.Controls.Add(this.cbCancel);
             this.GrpBoxEnquiry.Controls.Add(this.cbReportdt);
             this.GrpBoxEnquiry.Controls.Add(this.cbReportType);
             this.GrpBoxEnquiry.Controls.Add(this.label6);
+            this.GrpBoxEnquiry.Controls.Add(this.cbSelectItem);
+            this.GrpBoxEnquiry.Controls.Add(this.lblSelectItem);
             this.GrpBoxEnquiry.Controls.Add(this.cbWtType);
             this.GrpBoxEnquiry.Controls.Add(this.label5);
             this.GrpBoxEnquiry.Controls.Add(this.txtItemTo);
@@ -132,31 +140,31 @@
             this.GrpBoxEnquiry.Name = "GrpBoxEnquiry";
             this.san_form1.Setrequiered(this.GrpBoxEnquiry, false);
             this.san_form1.Setserial(this.GrpBoxEnquiry, 0);
-            this.GrpBoxEnquiry.Size = new System.Drawing.Size(398, 246);
+            this.GrpBoxEnquiry.Size = new System.Drawing.Size(398, 302);
             this.GrpBoxEnquiry.TabIndex = 0;
             this.GrpBoxEnquiry.TabStop = false;
             // 
             // cbCancel
             // 
             this.cbCancel.AutoSize = true;
-            this.cbCancel.Location = new System.Drawing.Point(248, 128);
+            this.cbCancel.Location = new System.Drawing.Point(248, 188);
             this.cbCancel.Name = "cbCancel";
             this.san_form1.Setrequiered(this.cbCancel, false);
             this.san_form1.Setserial(this.cbCancel, 0);
             this.cbCancel.Size = new System.Drawing.Size(103, 19);
-            this.cbCancel.TabIndex = 50;
+            this.cbCancel.TabIndex = 9;
             this.cbCancel.Text = "Include Cancel";
             this.cbCancel.UseVisualStyleBackColor = true;
             // 
             // cbReportdt
             // 
             this.cbReportdt.AutoSize = true;
-            this.cbReportdt.Location = new System.Drawing.Point(149, 127);
+            this.cbReportdt.Location = new System.Drawing.Point(149, 187);
             this.cbReportdt.Name = "cbReportdt";
             this.san_form1.Setrequiered(this.cbReportdt, false);
             this.san_form1.Setserial(this.cbReportdt, 0);
             this.cbReportdt.Size = new System.Drawing.Size(93, 19);
-            this.cbReportdt.TabIndex = 50;
+            this.cbReportdt.TabIndex = 8;
             this.cbReportdt.Text = "Report Date";
             this.cbReportdt.UseVisualStyleBackColor = true;
             // 
@@ -175,7 +183,8 @@
             this.san_form1.Setrequiered(this.cbReportType, false);
             this.san_form1.Setserial(this.cbReportType, 0);
             this.cbReportType.Size = new System.Drawing.Size(236, 23);
-            this.cbReportType.TabIndex = 0;
+            this.cbReportType.TabIndex = 5;
+            this.cbReportType.SelectedIndexChanged += new System.EventHandler(this.cbReportType_SelectedIndexChanged);
             // 
             // label6
             // 
@@ -187,6 +196,42 @@
             this.label6.Size = new System.Drawing.Size(81, 15);
             this.label6.TabIndex = 49;
             this.label6.Text = "Report Type :";
+            //
+            // cbSelectItem
+            //
+            this.cbSelectItem.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbSelectItem.DropDownWidth = 400;
+            this.cbSelectItem.FormattingEnabled = true;
+            this.cbSelectItem.Location = new System.Drawing.Point(149, 127);
+            this.cbSelectItem.Name = "cbSelectItem";
+            this.cbSelectItem.Size = new System.Drawing.Size(236, 23);
+            this.cbSelectItem.TabIndex = 6;
+            this.cbSelectItem.Visible = false;
+            //
+            // lblSelectItem
+            //
+            this.lblSelectItem.AutoSize = true;
+            this.lblSelectItem.Location = new System.Drawing.Point(68, 131);
+            this.lblSelectItem.Name = "lblSelectItem";
+            this.lblSelectItem.Size = new System.Drawing.Size(75, 15);
+            this.lblSelectItem.Text = "Select Item :";
+            this.lblSelectItem.Visible = false;
+            //
+            // txtDoNumber
+            //
+            this.txtDoNumber.Location = new System.Drawing.Point(149, 156);
+            this.txtDoNumber.Name = "txtDoNumber";
+            this.san_form1.Setrequiered(this.txtDoNumber, false);
+            this.san_form1.Setserial(this.txtDoNumber, 0);
+            this.txtDoNumber.Size = new System.Drawing.Size(236, 23);
+            this.txtDoNumber.TabIndex = 7;
+            //
+            // lblDoNumber
+            //
+            this.lblDoNumber.AutoSize = true;
+            this.lblDoNumber.Location = new System.Drawing.Point(68, 160);
+            this.lblDoNumber.Name = "lblDoNumber";
+            this.lblDoNumber.Text = "DO Number :";
             // 
             // cbWtType
             // 
@@ -295,13 +340,13 @@
             this.btnExit.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
             this.btnExit.Image = global::CaneDevelopment.Properties.Resources.remove;
             this.btnExit.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnExit.Location = new System.Drawing.Point(216, 153);
+            this.btnExit.Location = new System.Drawing.Point(216, 213);
             this.btnExit.Name = "btnExit";
             this.btnExit.Padding = new System.Windows.Forms.Padding(10, 0, 1, 0);
             this.san_form1.Setrequiered(this.btnExit, false);
             this.san_form1.Setserial(this.btnExit, 0);
             this.btnExit.Size = new System.Drawing.Size(96, 32);
-            this.btnExit.TabIndex = 6;
+            this.btnExit.TabIndex = 11;
             this.btnExit.Text = "&Exit";
             this.btnExit.UseVisualStyleBackColor = true;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
@@ -311,14 +356,14 @@
             this.btnProcess.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
             this.btnProcess.Image = global::CaneDevelopment.Properties.Resources.check;
             this.btnProcess.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnProcess.Location = new System.Drawing.Point(74, 153);
+            this.btnProcess.Location = new System.Drawing.Point(74, 213);
             this.btnProcess.Margin = new System.Windows.Forms.Padding(4);
             this.btnProcess.Name = "btnProcess";
             this.btnProcess.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
             this.san_form1.Setrequiered(this.btnProcess, false);
             this.san_form1.Setserial(this.btnProcess, 0);
             this.btnProcess.Size = new System.Drawing.Size(96, 32);
-            this.btnProcess.TabIndex = 5;
+            this.btnProcess.TabIndex = 10;
             this.btnProcess.Text = "&Process";
             this.btnProcess.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnProcess.UseVisualStyleBackColor = true;
@@ -355,14 +400,14 @@
             this.button1.Font = new System.Drawing.Font("Calibri", 9.75F, System.Drawing.FontStyle.Bold);
             this.button1.Image = global::CaneDevelopment.Properties.Resources.check;
             this.button1.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.button1.Location = new System.Drawing.Point(146, 193);
+            this.button1.Location = new System.Drawing.Point(146, 253);
             this.button1.Margin = new System.Windows.Forms.Padding(4);
             this.button1.Name = "button1";
             this.button1.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
             this.san_form1.Setrequiered(this.button1, false);
             this.san_form1.Setserial(this.button1, 0);
             this.button1.Size = new System.Drawing.Size(138, 32);
-            this.button1.TabIndex = 5;
+            this.button1.TabIndex = 12;
             this.button1.Text = "Export In Excel";
             this.button1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button1.UseVisualStyleBackColor = true;
@@ -410,6 +455,10 @@
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.ComboBox cbReportType;
         private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.ComboBox cbSelectItem;
+        private System.Windows.Forms.Label lblSelectItem;
+        private System.Windows.Forms.TextBox txtDoNumber;
+        private System.Windows.Forms.Label lblDoNumber;
         private System.Windows.Forms.CheckBox cbReportdt;
         private System.Windows.Forms.CheckBox cbCancel;
         private System.Windows.Forms.Button button1;

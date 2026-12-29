@@ -324,6 +324,7 @@
     <Compile Include="Classes\Varity.cs" />
     <Compile Include="Classes\Village.cs" />
     <Compile Include="Classes\Weighment\BorderTransLoder.cs" />
+    <Compile Include="Classes\Weighment\AutoToken_BL.cs" />
     <Compile Include="Classes\Weighment\Cancel.cs" />
     <Compile Include="Classes\Weighment\CentrePurchase.cs" />
     <Compile Include="Classes\Weighment\GatePurchase.cs" />

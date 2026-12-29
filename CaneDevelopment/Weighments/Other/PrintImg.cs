@@ -38,9 +38,9 @@ namespace CaneDevelopment.Weighments
            
             lblVehicaleNo.Text = dr["oth_truck"].ToString();
             lblItemName.Text = dr["IT_DESC"].ToString();
-            lblGross.Text = dr["oth_gross"].ToString() +" Kg";
-            lblTare.Text = dr["oth_tare"].ToString() + " Kg"; 
-            LblNet.Text = dr["NetW"].ToString() + " Kg";            
+            lblGross.Text = dr["oth_gross"].ToString() +" Qtl";
+            lblTare.Text = dr["oth_tare"].ToString() + " Qtl"; 
+            LblNet.Text = dr["NetW"].ToString() + " Qtl";            
             LblWeightType.Text = dr["WtType"].ToString();
             lblGatePassTime.Text = dr["OTH_TOKENDATETIME"].ToString();
             lblGDT.Text = dr["OTH_GROSSDATETIME"].ToString();

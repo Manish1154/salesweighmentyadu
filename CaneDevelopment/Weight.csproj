@@ -178,6 +178,7 @@
     <Reference Include="System.Core" />
     <Reference Include="System.Design" />
     <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
     <Reference Include="System.Speech" />
     <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
       <HintPath>..\packages\System.ValueTuple.4.5.0\lib\netstandard1.0\System.ValueTuple.dll</HintPath>
@@ -481,6 +482,9 @@
     <Compile Include="Report\OtherWReport\OtherWeightReport.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Report\OtherWReport\OtherWeightBackupReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Report\OtherWReport\OtherWeightReport.designer.cs">
       <DependentUpon>OtherWeightReport.cs</DependentUpon>
     </Compile>
@@ -677,6 +681,12 @@
     </Compile>
     <Compile Include="Weighments\Other\CardReissuance.designer.cs">
       <DependentUpon>CardReissuance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_AutoToken.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\Oth_AutoToken.Designer.cs">
+      <DependentUpon>Oth_AutoToken.cs</DependentUpon>
     </Compile>
     <Compile Include="Weighments\Other\Oth_CardMST.cs">
       <SubType>Form</SubType>
@@ -887,12 +897,20 @@
     <Compile Include="Weighments\Other\Oth_Cancel.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Weighments\Other\OtherWeighmentBackup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weighments\Other\OtherWeighmentBackup.Designer.cs">
+      <DependentUpon>OtherWeighmentBackup.cs</DependentUpon>
+    </Compile>
     <Compile Include="Weighments\Other\Oth_Cancel.designer.cs">
       <DependentUpon>Oth_Cancel.cs</DependentUpon>
     </Compile>
     <Compile Include="Weighments\Other\Oth_SugarWeightSmart.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Weighments\Other\SalesOracleWeighmentSync.cs" />
+    <Compile Include="Weighments\Other\SalesWeighmentAi.cs" />
     <Compile Include="Weighments\Other\Oth_SugarWeightSmart.designer.cs">
       <DependentUpon>Oth_SugarWeightSmart.cs</DependentUpon>
     </Compile>
@@ -1547,6 +1565,10 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Weighments\Other\CardReissuance.resx">
       <DependentUpon>CardReissuance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weighments\Other\Oth_AutoToken.resx">
+      <DependentUpon>Oth_AutoToken.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Weighments\Other\Oth_CardMST.resx">
       <DependentUpon>Oth_CardMST.cs</DependentUpon>
